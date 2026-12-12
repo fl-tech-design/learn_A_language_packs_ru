@@ -1,0 +1,2308 @@
+{
+  "language": "ru",
+  "category": "nouns",
+  "level": "a1",
+  "entries": [
+    {
+      "id": "people_01",
+      "group": "people",
+      "word": "мужчина",
+      "plural": "мужчины",
+      "note": "no article",
+      "examples": [
+        "Мужчина высокий.",
+        "Я знаю этого мужчину."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_muzhchina_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_muzhchina_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_muzhchiny_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_muzhchiny_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_muzhchina_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_muzhchina_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_muzhchina_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_muzhchina_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_02",
+      "group": "people",
+      "word": "женщина",
+      "plural": "женщины",
+      "note": "no article",
+      "examples": [
+        "Женщина — учительница.",
+        "Женщина живёт здесь."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_zhenshchina_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_zhenshchina_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_zhenshchiny_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_zhenshchiny_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_zhenshchina_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_zhenshchina_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_zhenshchina_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_zhenshchina_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_03",
+      "group": "people",
+      "word": "ребёнок",
+      "plural": "дети",
+      "note": "no article; irregular plural",
+      "examples": [
+        "Ребёнок играет в саду.",
+        "Я вижу ребёнка."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_rebyonok_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_rebyonok_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_deti_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_deti_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_rebyonok_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_rebyonok_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_rebyonok_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_rebyonok_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_04",
+      "group": "people",
+      "word": "семья",
+      "plural": "семьи",
+      "note": "no article",
+      "examples": [
+        "Моя семья большая.",
+        "Семья живёт в Берлине."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_semya_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_semya_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_semi_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_semi_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_semya_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_semya_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_semya_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_semya_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_05",
+      "group": "people",
+      "word": "друг",
+      "plural": "друзья",
+      "note": "no article; irregular plural",
+      "examples": [
+        "Это мой друг.",
+        "Мой друг из Испании."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_drug_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_drug_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_druzya_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_druzya_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_drug_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_drug_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_drug_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_drug_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_06",
+      "group": "people",
+      "word": "подруга",
+      "plural": "подруги",
+      "note": "no article",
+      "examples": [
+        "Мою подругу зовут Анна.",
+        "Я встречаю подругу."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_podruga_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_podruga_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_podrugi_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_podrugi_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_podruga_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_podruga_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_podruga_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_podruga_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_07",
+      "group": "people",
+      "word": "отец",
+      "plural": "отцы",
+      "note": "no article",
+      "examples": [
+        "Мой отец много работает.",
+        "Отец сегодня готовит."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_otets_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_otets_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_ottsy_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_ottsy_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_otets_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_otets_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_otets_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_otets_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_08",
+      "group": "people",
+      "word": "мать",
+      "plural": "матери",
+      "note": "no article",
+      "examples": [
+        "Моя мать — врач.",
+        "Мать читает книгу."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_mat_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_mat_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_materi_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_materi_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_mat_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_mat_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_mat_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_mat_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_09",
+      "group": "people",
+      "word": "брат",
+      "plural": "братья",
+      "note": "no article; irregular plural",
+      "examples": [
+        "Моему брату десять лет.",
+        "У меня есть брат."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_brat_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_brat_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_bratya_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_bratya_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_brat_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_brat_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_brat_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_brat_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_10",
+      "group": "people",
+      "word": "сестра",
+      "plural": "сёстры",
+      "note": "no article",
+      "examples": [
+        "Моя сестра живёт в Гамбурге.",
+        "Я люблю сестру."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_sestra_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_sestra_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_syostry_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_syostry_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_sestra_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_sestra_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_sestra_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_sestra_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_11",
+      "group": "people",
+      "word": "сын",
+      "plural": "сыновья",
+      "note": "no article; irregular plural",
+      "examples": [
+        "Сын играет в футбол.",
+        "Это мой сын."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_syn_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_syn_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_synovya_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_synovya_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_syn_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_syn_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_syn_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_syn_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_12",
+      "group": "people",
+      "word": "дочь",
+      "plural": "дочери",
+      "note": "no article",
+      "examples": [
+        "Моя дочь ходит в школу.",
+        "У неё есть дочь."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_doch_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_doch_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_docheri_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_docheri_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_doch_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_doch_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_doch_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_doch_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_13",
+      "group": "people",
+      "word": "мальчик",
+      "plural": "мальчики",
+      "note": "no article",
+      "examples": [
+        "Мальчик очень милый.",
+        "Мальчик любит играть."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_malchik_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_malchik_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_malchiki_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_malchiki_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_malchik_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_malchik_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_malchik_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_malchik_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_14",
+      "group": "people",
+      "word": "девочка",
+      "plural": "девочки",
+      "note": "no article",
+      "examples": [
+        "Девочка красиво поёт.",
+        "Я знаю эту девочку."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_devochka_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_devochka_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_devochki_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_devochki_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_devochka_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_devochka_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_devochka_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_devochka_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "people_15",
+      "group": "people",
+      "word": "сосед",
+      "plural": "соседи",
+      "note": "no article",
+      "examples": [
+        "Мой сосед дружелюбный.",
+        "Сосед мне помогает."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_sosed_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_sosed_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_sosedi_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_sosedi_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_sosed_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_sosed_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_sosed_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_sosed_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_01",
+      "group": "home",
+      "word": "квартира",
+      "plural": "квартиры",
+      "note": "no article",
+      "examples": [
+        "Квартира маленькая.",
+        "Я ищу квартиру."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_kvartira_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_kvartira_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_kvartiry_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_kvartiry_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_kvartira_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_kvartira_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_kvartira_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_kvartira_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_02",
+      "group": "home",
+      "word": "дом",
+      "plural": "дома",
+      "note": "no article; plural irregular",
+      "examples": [
+        "Дом старый.",
+        "У нас есть дом."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_dom_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_dom_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_doma_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_doma_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_dom_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_dom_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_dom_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_dom_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_03",
+      "group": "home",
+      "word": "комната",
+      "plural": "комнаты",
+      "note": "no article",
+      "examples": [
+        "Моя комната большая.",
+        "В комнате есть окно."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_komnata_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_komnata_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_komnaty_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_komnaty_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_komnata_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_komnata_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_komnata_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_komnata_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_04",
+      "group": "home",
+      "word": "кухня",
+      "plural": "кухни",
+      "note": "no article",
+      "examples": [
+        "Кухня современная.",
+        "Я готовлю на кухне."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_kukhnya_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_kukhnya_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_kukhni_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_kukhni_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_kukhnya_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_kukhnya_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_kukhnya_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_kukhnya_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_05",
+      "group": "home",
+      "word": "ванная",
+      "plural": "ванные",
+      "note": "no article",
+      "examples": [
+        "Ванная чистая.",
+        "Я убираю ванную."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_vannaya_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_vannaya_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_vannye_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_vannye_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_vannaya_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_vannaya_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_vannaya_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_vannaya_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_06",
+      "group": "home",
+      "word": "спальня",
+      "plural": "спальни",
+      "note": "no article",
+      "examples": [
+        "Спальня наверху.",
+        "Я сплю в спальне."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_spalnya_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_spalnya_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_spalni_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_spalni_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_spalnya_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_spalnya_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_spalnya_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_spalnya_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_07",
+      "group": "home",
+      "word": "гостиная",
+      "plural": "гостиные",
+      "note": "no article",
+      "examples": [
+        "В гостиной стоит диван.",
+        "Мы сидим в гостиной."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_gostinaya_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_gostinaya_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_gostinye_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_gostinye_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_gostinaya_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_gostinaya_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_gostinaya_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_gostinaya_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_08",
+      "group": "home",
+      "word": "стол",
+      "plural": "столы",
+      "note": "no article",
+      "examples": [
+        "Стол большой.",
+        "Книга лежит на столе."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_stol_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_stol_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_stoly_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_stoly_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_stol_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_stol_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_stol_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_stol_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_09",
+      "group": "home",
+      "word": "стул",
+      "plural": "стулья",
+      "note": "no article; irregular plural",
+      "examples": [
+        "Стул удобный.",
+        "Я сижу на стуле."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_stul_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_stul_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_stulya_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_stulya_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_stul_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_stul_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_stul_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_stul_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_10",
+      "group": "home",
+      "word": "кровать",
+      "plural": "кровати",
+      "note": "no article",
+      "examples": [
+        "Кровать мягкая.",
+        "Я иду в кровать."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_krovat_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_krovat_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_krovati_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_krovati_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_krovat_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_krovat_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_krovat_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_krovat_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_11",
+      "group": "home",
+      "word": "шкаф",
+      "plural": "шкафы",
+      "note": "no article",
+      "examples": [
+        "Шкаф новый.",
+        "Одежда в шкафу."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_shkaf_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_shkaf_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_shkafy_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_shkafy_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_shkaf_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_shkaf_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_shkaf_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_shkaf_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_12",
+      "group": "home",
+      "word": "диван",
+      "plural": "диваны",
+      "note": "no article",
+      "examples": [
+        "Диван серый.",
+        "Мы сидим на диване."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_divan_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_divan_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_divany_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_divany_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_divan_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_divan_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_divan_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_divan_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_13",
+      "group": "home",
+      "word": "лампа",
+      "plural": "лампы",
+      "note": "no article",
+      "examples": [
+        "Лампа сломана.",
+        "Лампа стоит на столе."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_lampa_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_lampa_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_lampy_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_lampy_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_lampa_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_lampa_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_lampa_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_lampa_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_14",
+      "group": "home",
+      "word": "дверь",
+      "plural": "двери",
+      "note": "no article",
+      "examples": [
+        "Дверь открыта.",
+        "Пожалуйста, закрой дверь."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_dver_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_dver_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_dveri_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_dveri_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_dver_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_dver_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_dver_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_dver_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_15",
+      "group": "home",
+      "word": "окно",
+      "plural": "окна",
+      "note": "no article",
+      "examples": [
+        "Окно большое.",
+        "Пожалуйста, открой окно."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_okno_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_okno_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_okna_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_okna_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_okno_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_okno_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_okno_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_okno_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_16",
+      "group": "home",
+      "word": "балкон",
+      "plural": "балконы",
+      "note": "no article",
+      "examples": [
+        "У нас есть балкон.",
+        "Я люблю сидеть на балконе."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_balkon_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_balkon_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_balkony_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_balkony_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_balkon_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_balkon_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_balkon_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_balkon_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_17",
+      "group": "home",
+      "word": "сад",
+      "plural": "сады",
+      "note": "no article",
+      "examples": [
+        "Сад красивый.",
+        "Дети играют в саду."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_sad_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_sad_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_sady_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_sady_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_sad_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_sad_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_sad_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_sad_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "home_18",
+      "group": "home",
+      "word": "аренда",
+      "plural": "аренды",
+      "note": "no article",
+      "examples": [
+        "Аренда дорогая.",
+        "Я плачу аренду в конце месяца."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_arenda_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_arenda_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_arendy_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_arendy_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_arenda_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_arenda_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_arenda_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_arenda_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_01",
+      "group": "food",
+      "word": "хлеб",
+      "plural": null,
+      "note": "no article; usually singular",
+      "examples": [
+        "Хлеб свежий.",
+        "Я покупаю хлеб в пекарне."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_khleb_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_khleb_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_khleb_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_khleb_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_khleb_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_khleb_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_02",
+      "group": "food",
+      "word": "сыр",
+      "plural": "сыры",
+      "note": "no article",
+      "examples": [
+        "Сыр вкусный.",
+        "Я ем хлеб с сыром."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_syr_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_syr_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_syry_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_syry_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_syr_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_syr_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_syr_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_syr_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_03",
+      "group": "food",
+      "word": "яблоко",
+      "plural": "яблоки",
+      "note": "no article",
+      "examples": [
+        "Яблоко красное.",
+        "Я ем яблоко каждый день."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_yabloko_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_yabloko_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_yabloki_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_yabloki_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_yabloko_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_yabloko_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_yabloko_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_yabloko_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_04",
+      "group": "food",
+      "word": "банан",
+      "plural": "бананы",
+      "note": "no article",
+      "examples": [
+        "Банан жёлтый.",
+        "Я покупаю три банана."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_banan_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_banan_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_banany_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_banany_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_banan_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_banan_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_banan_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_banan_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_05",
+      "group": "food",
+      "word": "вода",
+      "plural": null,
+      "note": "no article; usually singular",
+      "examples": [
+        "Вода холодная.",
+        "Я пью много воды."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_voda_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_voda_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_voda_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_voda_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_voda_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_voda_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_06",
+      "group": "food",
+      "word": "кофе",
+      "plural": null,
+      "note": "no article; usually singular",
+      "examples": [
+        "Кофе горячий.",
+        "Я хотел бы кофе, пожалуйста."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_kofe_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_kofe_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_kofe_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_kofe_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_kofe_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_kofe_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_07",
+      "group": "food",
+      "word": "чай",
+      "plural": "чаи",
+      "note": "no article",
+      "examples": [
+        "Чай вкусный.",
+        "Я люблю пить чай."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_chay_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_chay_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_chai_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_chai_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_chay_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_chay_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_chay_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_chay_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_08",
+      "group": "food",
+      "word": "молоко",
+      "plural": null,
+      "note": "no article; usually no plural",
+      "examples": [
+        "Молоко свежее.",
+        "Мне нужно молоко для торта."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_moloko_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_moloko_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_moloko_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_moloko_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_moloko_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_moloko_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_09",
+      "group": "food",
+      "word": "яйцо",
+      "plural": "яйца",
+      "note": "no article",
+      "examples": [
+        "Яйцо варёное.",
+        "Я ем два яйца на завтрак."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_yaytso_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_yaytso_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_yaytsa_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_yaytsa_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_yaytso_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_yaytso_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_yaytso_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_yaytso_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_10",
+      "group": "food",
+      "word": "рыба",
+      "plural": "рыбы",
+      "note": "no article",
+      "examples": [
+        "Рыба вкусная.",
+        "Я люблю есть рыбу."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_ryba_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_ryba_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_ryby_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_ryby_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_ryba_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_ryba_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_ryba_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_ryba_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_11",
+      "group": "food",
+      "word": "мясо",
+      "plural": null,
+      "note": "no article; usually singular",
+      "examples": [
+        "Мясо дорогое.",
+        "Я не ем мясо."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_myaso_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_myaso_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_myaso_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_myaso_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_myaso_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_myaso_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_12",
+      "group": "food",
+      "word": "салат",
+      "plural": "салаты",
+      "note": "no article",
+      "examples": [
+        "Салат свежий.",
+        "Я возьму салат."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_salat_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_salat_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_salaty_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_salaty_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_salat_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_salat_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_salat_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_salat_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_13",
+      "group": "food",
+      "word": "суп",
+      "plural": "супы",
+      "note": "no article",
+      "examples": [
+        "Суп горячий.",
+        "Суп вкусный."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_sup_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_sup_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_supy_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_supy_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_sup_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_sup_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_sup_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_sup_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_14",
+      "group": "food",
+      "word": "торт",
+      "plural": "торты",
+      "note": "no article",
+      "examples": [
+        "Торт сладкий.",
+        "Я пеку торт."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_tort_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_tort_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_torty_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_torty_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_tort_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_tort_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_tort_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_tort_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_15",
+      "group": "food",
+      "word": "мороженое",
+      "plural": null,
+      "note": "no article; usually singular",
+      "examples": [
+        "Мороженое холодное.",
+        "Я хотел бы мороженое, пожалуйста."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_morozhenoe_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_morozhenoe_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_morozhenoe_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_morozhenoe_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_morozhenoe_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_morozhenoe_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_16",
+      "group": "food",
+      "word": "фрукты",
+      "plural": null,
+      "note": "no article; usually plural",
+      "examples": [
+        "Фрукты свежие.",
+        "Я ем много фруктов."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_frukty_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_frukty_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_frukty_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_frukty_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_frukty_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_frukty_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_17",
+      "group": "food",
+      "word": "овощи",
+      "plural": null,
+      "note": "no article; usually plural",
+      "examples": [
+        "Овощи полезные.",
+        "Я покупаю овощи на рынке."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_ovoshchi_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_ovoshchi_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_ovoshchi_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_ovoshchi_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_ovoshchi_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_ovoshchi_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "food_18",
+      "group": "food",
+      "word": "сок",
+      "plural": "соки",
+      "note": "no article",
+      "examples": [
+        "Сок сладкий.",
+        "Я пью сок."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_sok_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_sok_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_soki_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_soki_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_sok_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_sok_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_sok_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_sok_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_01",
+      "group": "work",
+      "word": "работа",
+      "plural": "работы",
+      "note": "no article",
+      "examples": [
+        "Работа мне нравится.",
+        "Я иду на работу."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_rabota_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_rabota_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_raboty_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_raboty_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_rabota_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_rabota_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_rabota_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_rabota_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_02",
+      "group": "work",
+      "word": "профессия",
+      "plural": "профессии",
+      "note": "no article",
+      "examples": [
+        "Какая у тебя профессия?",
+        "Моя профессия — учитель."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_professiya_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_professiya_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_professii_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_professii_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_professiya_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_professiya_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_professiya_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_professiya_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_03",
+      "group": "work",
+      "word": "офис",
+      "plural": "офисы",
+      "note": "no article",
+      "examples": [
+        "Офис на третьем этаже.",
+        "Я работаю в офисе."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_ofis_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_ofis_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_ofisy_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_ofisy_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_ofis_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_ofis_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_ofis_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_ofis_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_04",
+      "group": "work",
+      "word": "встреча",
+      "plural": "встречи",
+      "note": "no article",
+      "examples": [
+        "У меня встреча в 10 часов.",
+        "Встреча важная."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_vstrecha_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_vstrecha_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_vstrechi_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_vstrechi_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_vstrecha_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_vstrecha_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_vstrecha_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_vstrecha_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_05",
+      "group": "work",
+      "word": "перерыв",
+      "plural": "перерывы",
+      "note": "no article",
+      "examples": [
+        "Мы делаем перерыв.",
+        "Перерыв в 12 часов."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_pereryv_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_pereryv_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_pereryvy_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_pereryvy_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_pereryv_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_pereryv_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_pereryv_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_pereryv_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_06",
+      "group": "work",
+      "word": "компьютер",
+      "plural": "компьютеры",
+      "note": "no article",
+      "examples": [
+        "Компьютер новый.",
+        "Я работаю за компьютером."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_kompyuter_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_kompyuter_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_kompyutery_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_kompyutery_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_kompyuter_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_kompyuter_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_kompyuter_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_kompyuter_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_07",
+      "group": "work",
+      "word": "телефон",
+      "plural": "телефоны",
+      "note": "no article",
+      "examples": [
+        "Телефон звонит.",
+        "Мой телефон сломан."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_telefon_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_telefon_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_telefony_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_telefony_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_telefon_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_telefon_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_telefon_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_telefon_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_08",
+      "group": "work",
+      "word": "электронная почта",
+      "plural": "электронные почты",
+      "note": "no article",
+      "examples": [
+        "Я пишу электронное письмо.",
+        "Я получил электронное письмо."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_elektronnaya_pochta_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_elektronnaya_pochta_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_elektronnye_pochty_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_elektronnye_pochty_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_elektronnaya_pochta_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_elektronnaya_pochta_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_elektronnaya_pochta_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_elektronnaya_pochta_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_09",
+      "group": "work",
+      "word": "день",
+      "plural": "дни",
+      "note": "no article",
+      "examples": [
+        "День хороший.",
+        "У меня хороший день."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_den_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_den_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_dni_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_dni_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_den_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_den_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_den_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_den_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_10",
+      "group": "work",
+      "word": "неделя",
+      "plural": "недели",
+      "note": "no article",
+      "examples": [
+        "Неделя длинная.",
+        "Я работаю пять дней в неделю."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_nedelya_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_nedelya_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_nedeli_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_nedeli_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_nedelya_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_nedelya_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_nedelya_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_nedelya_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_11",
+      "group": "work",
+      "word": "месяц",
+      "plural": "месяцы",
+      "note": "no article",
+      "examples": [
+        "Месяц почти закончился.",
+        "Я плачу аренду каждый месяц."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_mesyats_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_mesyats_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_mesyatsy_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_mesyatsy_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_mesyats_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_mesyats_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_mesyats_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_mesyats_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_12",
+      "group": "work",
+      "word": "год",
+      "plural": "годы",
+      "note": "no article",
+      "examples": [
+        "В году двенадцать месяцев.",
+        "Я учу немецкий год."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_god_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_god_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_gody_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_gody_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_god_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_god_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_god_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_god_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_13",
+      "group": "work",
+      "word": "часы",
+      "plural": null,
+      "note": "no article; usually plural",
+      "examples": [
+        "Часы сломаны.",
+        "Который час?"
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_chasy_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_chasy_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_chasy_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_chasy_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_chasy_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_chasy_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_14",
+      "group": "work",
+      "word": "утро",
+      "plural": "утра",
+      "note": "no article",
+      "examples": [
+        "Утро спокойное.",
+        "Утром я пью кофе."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_utro_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_utro_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_utra_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_utra_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_utro_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_utro_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_utro_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_utro_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "work_15",
+      "group": "work",
+      "word": "вечер",
+      "plural": "вечера",
+      "note": "no article",
+      "examples": [
+        "Вечер красивый.",
+        "Вечером я смотрю телевизор."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_vecher_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_vecher_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_vechera_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_vechera_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_vecher_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_vecher_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_vecher_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_vecher_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_01",
+      "group": "leisure",
+      "word": "спорт",
+      "plural": null,
+      "note": "no article; usually singular",
+      "examples": [
+        "Спорт полезен.",
+        "Я занимаюсь спортом каждый день."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_sport_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_sport_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_sport_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_sport_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_sport_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_sport_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_02",
+      "group": "leisure",
+      "word": "кино",
+      "plural": "кино",
+      "note": "no article; plural same",
+      "examples": [
+        "Кино новое.",
+        "Мы идём в кино."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_kino_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_kino_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_kino_pl_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_kino_pl_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_kino_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_kino_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_kino_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_kino_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_03",
+      "group": "leisure",
+      "word": "музыка",
+      "plural": null,
+      "note": "no article; usually singular",
+      "examples": [
+        "Музыка громкая.",
+        "Я люблю слушать музыку."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_muzyka_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_muzyka_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_muzyka_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_muzyka_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_muzyka_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_muzyka_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_04",
+      "group": "leisure",
+      "word": "парк",
+      "plural": "парки",
+      "note": "no article",
+      "examples": [
+        "Парк большой.",
+        "Мы идём в парк."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_park_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_park_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_parki_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_parki_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_park_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_park_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_park_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_park_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_05",
+      "group": "leisure",
+      "word": "погода",
+      "plural": null,
+      "note": "no article; usually singular",
+      "examples": [
+        "Погода хорошая.",
+        "Какая сегодня погода?"
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_pogoda_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_pogoda_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_pogoda_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_pogoda_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_pogoda_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_pogoda_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_06",
+      "group": "leisure",
+      "word": "книга",
+      "plural": "книги",
+      "note": "no article",
+      "examples": [
+        "Книга интересная.",
+        "Я читаю книгу."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_kniga_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_kniga_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_knigi_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_knigi_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_kniga_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_kniga_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_kniga_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_kniga_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_07",
+      "group": "leisure",
+      "word": "фильм",
+      "plural": "фильмы",
+      "note": "no article",
+      "examples": [
+        "Фильм хороший.",
+        "Я смотрю фильм."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_film_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_film_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_filmy_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_filmy_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_film_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_film_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_film_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_film_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_08",
+      "group": "leisure",
+      "word": "игра",
+      "plural": "игры",
+      "note": "no article",
+      "examples": [
+        "Игра весёлая.",
+        "Мы играем в игру."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_igra_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_igra_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_igry_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_igry_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_igra_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_igra_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_igra_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_igra_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_09",
+      "group": "leisure",
+      "word": "мяч",
+      "plural": "мячи",
+      "note": "no article",
+      "examples": [
+        "Мяч круглый.",
+        "Дети играют с мячом."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_myach_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_myach_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_myachi_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_myachi_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_myach_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_myach_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_myach_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_myach_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_10",
+      "group": "leisure",
+      "word": "велосипед",
+      "plural": "велосипеды",
+      "note": "no article",
+      "examples": [
+        "Велосипед новый.",
+        "Я еду на велосипеде."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_velosiped_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_velosiped_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_velosipedy_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_velosipedy_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_velosiped_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_velosiped_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_velosiped_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_velosiped_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_11",
+      "group": "leisure",
+      "word": "озеро",
+      "plural": "озёра",
+      "note": "no article",
+      "examples": [
+        "Озеро глубокое.",
+        "Мы плаваем в озере."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_ozero_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_ozero_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_ozyora_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_ozyora_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_ozero_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_ozero_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_ozero_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_ozero_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_12",
+      "group": "leisure",
+      "word": "гора",
+      "plural": "горы",
+      "note": "no article",
+      "examples": [
+        "Гора высокая.",
+        "Мы гуляем в горах."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_gora_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_gora_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_gory_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_gory_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_gora_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_gora_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_gora_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_gora_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_13",
+      "group": "leisure",
+      "word": "город",
+      "plural": "города",
+      "note": "no article",
+      "examples": [
+        "Город большой.",
+        "Я живу в маленьком городе."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_gorod_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_gorod_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_goroda_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_goroda_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_gorod_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_gorod_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_gorod_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_gorod_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_14",
+      "group": "leisure",
+      "word": "страна",
+      "plural": "страны",
+      "note": "no article",
+      "examples": [
+        "Страна красивая.",
+        "Я из тёплой страны."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_strana_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_strana_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_strany_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_strany_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_strana_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_strana_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_strana_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_strana_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "leisure_15",
+      "group": "leisure",
+      "word": "улица",
+      "plural": "улицы",
+      "note": "no article",
+      "examples": [
+        "Улица длинная.",
+        "Я живу на этой улице."
+      ],
+      "audio": {
+        "male": "audio/ru/nouns/ru_noun_ulitsa_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_ulitsa_f.mp3"
+      },
+      "plural_audio": {
+        "male": "audio/ru/nouns/ru_noun_ulitsy_m.mp3",
+        "female": "audio/ru/nouns/ru_noun_ulitsy_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/nouns/ru_noun_ulitsa_ex1_m.mp3",
+          "audio/ru/nouns/ru_noun_ulitsa_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/nouns/ru_noun_ulitsa_ex1_f.mp3",
+          "audio/ru/nouns/ru_noun_ulitsa_ex2_f.mp3"
+        ]
+      }
+    }
+  ]
+}

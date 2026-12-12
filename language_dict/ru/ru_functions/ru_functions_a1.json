@@ -1,0 +1,2955 @@
+{
+  "language": "ru",
+  "category": "functions",
+  "level": "a1",
+  "entries": [
+    {
+      "id": "num_01",
+      "group": "numbers",
+      "word": "ноль",
+      "examples": [
+        "У меня ноль ошибок.",
+        "Температура — ноль градусов."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_nol_m.mp3",
+        "female": "audio/ru/functions/ru_func_nol_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_nol_ex1_m.mp3",
+          "audio/ru/functions/ru_func_nol_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_nol_ex1_f.mp3",
+          "audio/ru/functions/ru_func_nol_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_02",
+      "group": "numbers",
+      "word": "один",
+      "note": "перед существительным: один/одна/одно",
+      "examples": [
+        "Один, два, три!",
+        "Один плюс один — два."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_odin_m.mp3",
+        "female": "audio/ru/functions/ru_func_odin_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_odin_ex1_m.mp3",
+          "audio/ru/functions/ru_func_odin_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_odin_ex1_f.mp3",
+          "audio/ru/functions/ru_func_odin_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_03",
+      "group": "numbers",
+      "word": "два",
+      "examples": [
+        "У меня два ребёнка.",
+        "Два кофе, пожалуйста."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_dva_m.mp3",
+        "female": "audio/ru/functions/ru_func_dva_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_dva_ex1_m.mp3",
+          "audio/ru/functions/ru_func_dva_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_dva_ex1_f.mp3",
+          "audio/ru/functions/ru_func_dva_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_04",
+      "group": "numbers",
+      "word": "три",
+      "examples": [
+        "Нас три человека.",
+        "Я живу в комнате номер три."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_tri_m.mp3",
+        "female": "audio/ru/functions/ru_func_tri_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_tri_ex1_m.mp3",
+          "audio/ru/functions/ru_func_tri_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_tri_ex1_f.mp3",
+          "audio/ru/functions/ru_func_tri_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_05",
+      "group": "numbers",
+      "word": "четыре",
+      "examples": [
+        "У стола четыре ножки.",
+        "Я приду в четыре."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_chetyre_m.mp3",
+        "female": "audio/ru/functions/ru_func_chetyre_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_chetyre_ex1_m.mp3",
+          "audio/ru/functions/ru_func_chetyre_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_chetyre_ex1_f.mp3",
+          "audio/ru/functions/ru_func_chetyre_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_06",
+      "group": "numbers",
+      "word": "пять",
+      "examples": [
+        "Я работаю пять дней в неделю.",
+        "Это стоит пять евро."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_pyat_m.mp3",
+        "female": "audio/ru/functions/ru_func_pyat_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_pyat_ex1_m.mp3",
+          "audio/ru/functions/ru_func_pyat_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_pyat_ex1_f.mp3",
+          "audio/ru/functions/ru_func_pyat_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_07",
+      "group": "numbers",
+      "word": "шесть",
+      "examples": [
+        "Моему ребёнку шесть лет.",
+        "Я встаю в шесть."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_shest_m.mp3",
+        "female": "audio/ru/functions/ru_func_shest_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_shest_ex1_m.mp3",
+          "audio/ru/functions/ru_func_shest_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_shest_ex1_f.mp3",
+          "audio/ru/functions/ru_func_shest_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_08",
+      "group": "numbers",
+      "word": "семь",
+      "examples": [
+        "В неделе семь дней.",
+        "Я встаю в семь."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_sem_m.mp3",
+        "female": "audio/ru/functions/ru_func_sem_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_sem_ex1_m.mp3",
+          "audio/ru/functions/ru_func_sem_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_sem_ex1_f.mp3",
+          "audio/ru/functions/ru_func_sem_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_09",
+      "group": "numbers",
+      "word": "восемь",
+      "examples": [
+        "Курс начинается в восемь.",
+        "Я работаю восемь часов."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_vosem_m.mp3",
+        "female": "audio/ru/functions/ru_func_vosem_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_vosem_ex1_m.mp3",
+          "audio/ru/functions/ru_func_vosem_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_vosem_ex1_f.mp3",
+          "audio/ru/functions/ru_func_vosem_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_10",
+      "group": "numbers",
+      "word": "девять",
+      "examples": [
+        "Магазин открывается в девять.",
+        "Девять часов — это слишком поздно."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_devyat_m.mp3",
+        "female": "audio/ru/functions/ru_func_devyat_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_devyat_ex1_m.mp3",
+          "audio/ru/functions/ru_func_devyat_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_devyat_ex1_f.mp3",
+          "audio/ru/functions/ru_func_devyat_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_11",
+      "group": "numbers",
+      "word": "десять",
+      "examples": [
+        "Я считаю до десяти.",
+        "Десять минут, пожалуйста."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_desyat_m.mp3",
+        "female": "audio/ru/functions/ru_func_desyat_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_desyat_ex1_m.mp3",
+          "audio/ru/functions/ru_func_desyat_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_desyat_ex1_f.mp3",
+          "audio/ru/functions/ru_func_desyat_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_12",
+      "group": "numbers",
+      "word": "одиннадцать",
+      "examples": [
+        "Сейчас одиннадцать часов.",
+        "Здесь одиннадцать детей."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_odinnadtsat_m.mp3",
+        "female": "audio/ru/functions/ru_func_odinnadtsat_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_odinnadtsat_ex1_m.mp3",
+          "audio/ru/functions/ru_func_odinnadtsat_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_odinnadtsat_ex1_f.mp3",
+          "audio/ru/functions/ru_func_odinnadtsat_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_13",
+      "group": "numbers",
+      "word": "двенадцать",
+      "examples": [
+        "В году двенадцать месяцев.",
+        "Сейчас двенадцать часов."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_dvenadtsat_m.mp3",
+        "female": "audio/ru/functions/ru_func_dvenadtsat_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_dvenadtsat_ex1_m.mp3",
+          "audio/ru/functions/ru_func_dvenadtsat_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_dvenadtsat_ex1_f.mp3",
+          "audio/ru/functions/ru_func_dvenadtsat_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_14",
+      "group": "numbers",
+      "word": "тринадцать",
+      "examples": [
+        "Моему сыну тринадцать лет.",
+        "Нас тринадцать человек."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_trinadtsat_m.mp3",
+        "female": "audio/ru/functions/ru_func_trinadtsat_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_trinadtsat_ex1_m.mp3",
+          "audio/ru/functions/ru_func_trinadtsat_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_trinadtsat_ex1_f.mp3",
+          "audio/ru/functions/ru_func_trinadtsat_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_15",
+      "group": "numbers",
+      "word": "двадцать",
+      "examples": [
+        "Это стоит двадцать евро.",
+        "Мне двадцать лет."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_dvadtsat_m.mp3",
+        "female": "audio/ru/functions/ru_func_dvadtsat_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_dvadtsat_ex1_m.mp3",
+          "audio/ru/functions/ru_func_dvadtsat_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_dvadtsat_ex1_f.mp3",
+          "audio/ru/functions/ru_func_dvadtsat_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_16",
+      "group": "numbers",
+      "word": "тридцать",
+      "examples": [
+        "В месяце тридцать дней.",
+        "Мне нужно тридцать минут."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_tridtsat_m.mp3",
+        "female": "audio/ru/functions/ru_func_tridtsat_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_tridtsat_ex1_m.mp3",
+          "audio/ru/functions/ru_func_tridtsat_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_tridtsat_ex1_f.mp3",
+          "audio/ru/functions/ru_func_tridtsat_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_17",
+      "group": "numbers",
+      "word": "сто",
+      "examples": [
+        "Это стоит сто евро.",
+        "Я считаю до ста."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_sto_m.mp3",
+        "female": "audio/ru/functions/ru_func_sto_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_sto_ex1_m.mp3",
+          "audio/ru/functions/ru_func_sto_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_sto_ex1_f.mp3",
+          "audio/ru/functions/ru_func_sto_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_18",
+      "group": "numbers",
+      "word": "тысяча",
+      "examples": [
+        "Это стоит тысячу евро.",
+        "Тысяча благодарностей!"
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_tysyacha_m.mp3",
+        "female": "audio/ru/functions/ru_func_tysyacha_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_tysyacha_ex1_m.mp3",
+          "audio/ru/functions/ru_func_tysyacha_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_tysyacha_ex1_f.mp3",
+          "audio/ru/functions/ru_func_tysyacha_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_19",
+      "group": "numbers",
+      "word": "первый",
+      "note": "порядковое, склоняется",
+      "examples": [
+        "Это мой первый день.",
+        "Первое января — праздник."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_pervyy_m.mp3",
+        "female": "audio/ru/functions/ru_func_pervyy_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_pervyy_ex1_m.mp3",
+          "audio/ru/functions/ru_func_pervyy_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_pervyy_ex1_f.mp3",
+          "audio/ru/functions/ru_func_pervyy_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "num_20",
+      "group": "numbers",
+      "word": "второй",
+      "note": "порядковое, склоняется",
+      "examples": [
+        "Я живу на втором этаже.",
+        "Это второй вопрос."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_vtoroy_m.mp3",
+        "female": "audio/ru/functions/ru_func_vtoroy_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_vtoroy_ex1_m.mp3",
+          "audio/ru/functions/ru_func_vtoroy_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_vtoroy_ex1_f.mp3",
+          "audio/ru/functions/ru_func_vtoroy_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_01",
+      "group": "time",
+      "word": "Который час?",
+      "examples": [
+        "Который час?",
+        "Который сейчас час?"
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_kotoryy_chas_m.mp3",
+        "female": "audio/ru/functions/ru_func_kotoryy_chas_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_kotoryy_chas_ex1_m.mp3",
+          "audio/ru/functions/ru_func_kotoryy_chas_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_kotoryy_chas_ex1_f.mp3",
+          "audio/ru/functions/ru_func_kotoryy_chas_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_02",
+      "group": "time",
+      "word": "восемь часов",
+      "examples": [
+        "Сейчас восемь часов.",
+        "Поезд приходит в восемь часов."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_vosem_chasov_m.mp3",
+        "female": "audio/ru/functions/ru_func_vosem_chasov_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_vosem_chasov_ex1_m.mp3",
+          "audio/ru/functions/ru_func_vosem_chasov_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_vosem_chasov_ex1_f.mp3",
+          "audio/ru/functions/ru_func_vosem_chasov_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_03",
+      "group": "time",
+      "word": "полдевятого",
+      "note": "полдевятого = 8:30",
+      "examples": [
+        "Сейчас полдевятого.",
+        "Я приду в полдевятого."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_poldevyatogo_m.mp3",
+        "female": "audio/ru/functions/ru_func_poldevyatogo_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_poldevyatogo_ex1_m.mp3",
+          "audio/ru/functions/ru_func_poldevyatogo_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_poldevyatogo_ex1_f.mp3",
+          "audio/ru/functions/ru_func_poldevyatogo_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_04",
+      "group": "time",
+      "word": "четверть девятого",
+      "note": "= 8:15",
+      "examples": [
+        "Сейчас четверть девятого.",
+        "Курс начинается в четверть девятого."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_chetvert_devyatogo_m.mp3",
+        "female": "audio/ru/functions/ru_func_chetvert_devyatogo_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_chetvert_devyatogo_ex1_m.mp3",
+          "audio/ru/functions/ru_func_chetvert_devyatogo_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_chetvert_devyatogo_ex1_f.mp3",
+          "audio/ru/functions/ru_func_chetvert_devyatogo_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_05",
+      "group": "time",
+      "word": "без четверти девять",
+      "note": "= 8:45",
+      "examples": [
+        "Сейчас без четверти девять.",
+        "Мы встречаемся без четверти девять."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_bez_chetverti_devyat_m.mp3",
+        "female": "audio/ru/functions/ru_func_bez_chetverti_devyat_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_bez_chetverti_devyat_ex1_m.mp3",
+          "audio/ru/functions/ru_func_bez_chetverti_devyat_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_bez_chetverti_devyat_ex1_f.mp3",
+          "audio/ru/functions/ru_func_bez_chetverti_devyat_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_06",
+      "group": "time",
+      "word": "ровно в восемь",
+      "note": "точно 8:00",
+      "examples": [
+        "Встреча ровно в восемь.",
+        "Поезд отправляется ровно в восемь."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_rovno_v_vosem_m.mp3",
+        "female": "audio/ru/functions/ru_func_rovno_v_vosem_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_rovno_v_vosem_ex1_m.mp3",
+          "audio/ru/functions/ru_func_rovno_v_vosem_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_rovno_v_vosem_ex1_f.mp3",
+          "audio/ru/functions/ru_func_rovno_v_vosem_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_07",
+      "group": "time",
+      "word": "чуть позже восьми",
+      "note": "ок. 8:05",
+      "examples": [
+        "Сейчас чуть позже восьми.",
+        "Я приду чуть позже восьми."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_chut_pozzhe_vosmi_m.mp3",
+        "female": "audio/ru/functions/ru_func_chut_pozzhe_vosmi_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_chut_pozzhe_vosmi_ex1_m.mp3",
+          "audio/ru/functions/ru_func_chut_pozzhe_vosmi_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_chut_pozzhe_vosmi_ex1_f.mp3",
+          "audio/ru/functions/ru_func_chut_pozzhe_vosmi_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_08",
+      "group": "time",
+      "word": "чуть раньше восьми",
+      "note": "ок. 7:55",
+      "examples": [
+        "Сейчас чуть раньше восьми.",
+        "Мы будем там чуть раньше восьми."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_chut_ranshe_vosmi_m.mp3",
+        "female": "audio/ru/functions/ru_func_chut_ranshe_vosmi_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_chut_ranshe_vosmi_ex1_m.mp3",
+          "audio/ru/functions/ru_func_chut_ranshe_vosmi_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_chut_ranshe_vosmi_ex1_f.mp3",
+          "audio/ru/functions/ru_func_chut_ranshe_vosmi_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_09",
+      "group": "time",
+      "word": "полдень",
+      "examples": [
+        "Сейчас полдень.",
+        "Мы обедаем в полдень."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_polden_m.mp3",
+        "female": "audio/ru/functions/ru_func_polden_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_polden_ex1_m.mp3",
+          "audio/ru/functions/ru_func_polden_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_polden_ex1_f.mp3",
+          "audio/ru/functions/ru_func_polden_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_10",
+      "group": "time",
+      "word": "полночь",
+      "examples": [
+        "Сейчас полночь.",
+        "Поезд отправляется в полночь."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_polnoch_m.mp3",
+        "female": "audio/ru/functions/ru_func_polnoch_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_polnoch_ex1_m.mp3",
+          "audio/ru/functions/ru_func_polnoch_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_polnoch_ex1_f.mp3",
+          "audio/ru/functions/ru_func_polnoch_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_11",
+      "group": "time",
+      "word": "утром",
+      "note": "рано утром",
+      "examples": [
+        "Я встаю в семь утра.",
+        "Утром я пью кофе."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_utrom_m.mp3",
+        "female": "audio/ru/functions/ru_func_utrom_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_utrom_ex1_m.mp3",
+          "audio/ru/functions/ru_func_utrom_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_utrom_ex1_f.mp3",
+          "audio/ru/functions/ru_func_utrom_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_12",
+      "group": "time",
+      "word": "утром",
+      "note": "до обеда",
+      "examples": [
+        "Курс утром.",
+        "Я работаю утром."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_utrom_time_12_m.mp3",
+        "female": "audio/ru/functions/ru_func_utrom_time_12_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_utrom_time_12_ex1_m.mp3",
+          "audio/ru/functions/ru_func_utrom_time_12_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_utrom_time_12_ex1_f.mp3",
+          "audio/ru/functions/ru_func_utrom_time_12_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_13",
+      "group": "time",
+      "word": "в полдень",
+      "examples": [
+        "Мы обедаем в полдень.",
+        "В полдень улица полна."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_v_polden_m.mp3",
+        "female": "audio/ru/functions/ru_func_v_polden_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_v_polden_ex1_m.mp3",
+          "audio/ru/functions/ru_func_v_polden_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_v_polden_ex1_f.mp3",
+          "audio/ru/functions/ru_func_v_polden_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_14",
+      "group": "time",
+      "word": "днём",
+      "examples": [
+        "Днём у меня есть время.",
+        "Я учу немецкий днём."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_dnyom_m.mp3",
+        "female": "audio/ru/functions/ru_func_dnyom_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_dnyom_ex1_m.mp3",
+          "audio/ru/functions/ru_func_dnyom_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_dnyom_ex1_f.mp3",
+          "audio/ru/functions/ru_func_dnyom_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_15",
+      "group": "time",
+      "word": "вечером",
+      "note": "начало вечера",
+      "examples": [
+        "Вечером я смотрю телевизор.",
+        "Мы встречаемся вечером."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_vecherom_m.mp3",
+        "female": "audio/ru/functions/ru_func_vecherom_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_vecherom_ex1_m.mp3",
+          "audio/ru/functions/ru_func_vecherom_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_vecherom_ex1_f.mp3",
+          "audio/ru/functions/ru_func_vecherom_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_16",
+      "group": "time",
+      "word": "ночью",
+      "note": "поздняя ночь",
+      "examples": [
+        "Ночью тихо.",
+        "Я работаю ночью."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_nochyu_m.mp3",
+        "female": "audio/ru/functions/ru_func_nochyu_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_nochyu_ex1_m.mp3",
+          "audio/ru/functions/ru_func_nochyu_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_nochyu_ex1_f.mp3",
+          "audio/ru/functions/ru_func_nochyu_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_17",
+      "group": "time",
+      "word": "рано",
+      "examples": [
+        "Я встаю рано.",
+        "Утром ещё рано."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_rano_m.mp3",
+        "female": "audio/ru/functions/ru_func_rano_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_rano_ex1_m.mp3",
+          "audio/ru/functions/ru_func_rano_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_rano_ex1_f.mp3",
+          "audio/ru/functions/ru_func_rano_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "time_18",
+      "group": "time",
+      "word": "поздно",
+      "examples": [
+        "Уже поздно.",
+        "Я прихожу домой поздно."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_pozdno_m.mp3",
+        "female": "audio/ru/functions/ru_func_pozdno_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_pozdno_ex1_m.mp3",
+          "audio/ru/functions/ru_func_pozdno_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_pozdno_ex1_f.mp3",
+          "audio/ru/functions/ru_func_pozdno_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "weekday_01",
+      "group": "days",
+      "word": "понедельник",
+      "examples": [
+        "Сегодня понедельник.",
+        "В понедельник у меня встреча."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_ponedelnik_m.mp3",
+        "female": "audio/ru/functions/ru_func_ponedelnik_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_ponedelnik_ex1_m.mp3",
+          "audio/ru/functions/ru_func_ponedelnik_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_ponedelnik_ex1_f.mp3",
+          "audio/ru/functions/ru_func_ponedelnik_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "weekday_02",
+      "group": "days",
+      "word": "вторник",
+      "examples": [
+        "Завтра вторник.",
+        "Во вторник я работаю."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_vtornik_m.mp3",
+        "female": "audio/ru/functions/ru_func_vtornik_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_vtornik_ex1_m.mp3",
+          "audio/ru/functions/ru_func_vtornik_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_vtornik_ex1_f.mp3",
+          "audio/ru/functions/ru_func_vtornik_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "weekday_03",
+      "group": "days",
+      "word": "среда",
+      "examples": [
+        "Сегодня среда.",
+        "В среду есть курс."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_sreda_m.mp3",
+        "female": "audio/ru/functions/ru_func_sreda_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_sreda_ex1_m.mp3",
+          "audio/ru/functions/ru_func_sreda_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_sreda_ex1_f.mp3",
+          "audio/ru/functions/ru_func_sreda_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "weekday_04",
+      "group": "days",
+      "word": "четверг",
+      "examples": [
+        "Встреча в четверг.",
+        "В четверг я иду плавать."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_chetverg_m.mp3",
+        "female": "audio/ru/functions/ru_func_chetverg_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_chetverg_ex1_m.mp3",
+          "audio/ru/functions/ru_func_chetverg_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_chetverg_ex1_f.mp3",
+          "audio/ru/functions/ru_func_chetverg_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "weekday_05",
+      "group": "days",
+      "word": "пятница",
+      "examples": [
+        "В пятницу я заканчиваю работу.",
+        "Пятница — мой любимый день."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_pyatnitsa_m.mp3",
+        "female": "audio/ru/functions/ru_func_pyatnitsa_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_pyatnitsa_ex1_m.mp3",
+          "audio/ru/functions/ru_func_pyatnitsa_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_pyatnitsa_ex1_f.mp3",
+          "audio/ru/functions/ru_func_pyatnitsa_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "weekday_06",
+      "group": "days",
+      "word": "суббота",
+      "examples": [
+        "В субботу я делаю покупки.",
+        "По субботам я долго сплю."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_subbota_m.mp3",
+        "female": "audio/ru/functions/ru_func_subbota_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_subbota_ex1_m.mp3",
+          "audio/ru/functions/ru_func_subbota_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_subbota_ex1_f.mp3",
+          "audio/ru/functions/ru_func_subbota_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "weekday_07",
+      "group": "days",
+      "word": "воскресенье",
+      "examples": [
+        "В воскресенье я навещаю семью.",
+        "По воскресеньям всё закрыто."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_voskresene_m.mp3",
+        "female": "audio/ru/functions/ru_func_voskresene_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_voskresene_ex1_m.mp3",
+          "audio/ru/functions/ru_func_voskresene_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_voskresene_ex1_f.mp3",
+          "audio/ru/functions/ru_func_voskresene_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "weekday_08",
+      "group": "days",
+      "word": "выходные",
+      "examples": [
+        "На выходных я свободен.",
+        "Хороших выходных!"
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_vykhodnye_m.mp3",
+        "female": "audio/ru/functions/ru_func_vykhodnye_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_vykhodnye_ex1_m.mp3",
+          "audio/ru/functions/ru_func_vykhodnye_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_vykhodnye_ex1_f.mp3",
+          "audio/ru/functions/ru_func_vykhodnye_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "weekday_09",
+      "group": "days",
+      "word": "рабочий день",
+      "examples": [
+        "В рабочие дни я работаю.",
+        "В рабочие дни здесь шумно."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_rabochiy_den_m.mp3",
+        "female": "audio/ru/functions/ru_func_rabochiy_den_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_rabochiy_den_ex1_m.mp3",
+          "audio/ru/functions/ru_func_rabochiy_den_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_rabochiy_den_ex1_f.mp3",
+          "audio/ru/functions/ru_func_rabochiy_den_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "weekday_10",
+      "group": "days",
+      "word": "праздник",
+      "note": "официальный выходной",
+      "examples": [
+        "Сегодня праздник.",
+        "В праздник я свободен."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_prazdnik_m.mp3",
+        "female": "audio/ru/functions/ru_func_prazdnik_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_prazdnik_ex1_m.mp3",
+          "audio/ru/functions/ru_func_prazdnik_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_prazdnik_ex1_f.mp3",
+          "audio/ru/functions/ru_func_prazdnik_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "weekday_11",
+      "group": "days",
+      "word": "повседневная жизнь",
+      "examples": [
+        "В повседневной жизни у меня мало времени.",
+        "Повседневная жизнь иногда напряжённая."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_povsednevnaya_zhizn_m.mp3",
+        "female": "audio/ru/functions/ru_func_povsednevnaya_zhizn_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_povsednevnaya_zhizn_ex1_m.mp3",
+          "audio/ru/functions/ru_func_povsednevnaya_zhizn_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_povsednevnaya_zhizn_ex1_f.mp3",
+          "audio/ru/functions/ru_func_povsednevnaya_zhizn_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "month_01",
+      "group": "months",
+      "word": "январь",
+      "examples": [
+        "В январе холодно.",
+        "Мой день рождения в январе."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_yanvar_m.mp3",
+        "female": "audio/ru/functions/ru_func_yanvar_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_yanvar_ex1_m.mp3",
+          "audio/ru/functions/ru_func_yanvar_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_yanvar_ex1_f.mp3",
+          "audio/ru/functions/ru_func_yanvar_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "month_02",
+      "group": "months",
+      "word": "февраль",
+      "examples": [
+        "В феврале карнавал.",
+        "В феврале 28 дней."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_fevral_m.mp3",
+        "female": "audio/ru/functions/ru_func_fevral_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_fevral_ex1_m.mp3",
+          "audio/ru/functions/ru_func_fevral_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_fevral_ex1_f.mp3",
+          "audio/ru/functions/ru_func_fevral_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "month_03",
+      "group": "months",
+      "word": "март",
+      "examples": [
+        "В марте начинается весна.",
+        "Мой курс начинается в марте."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_mart_m.mp3",
+        "female": "audio/ru/functions/ru_func_mart_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_mart_ex1_m.mp3",
+          "audio/ru/functions/ru_func_mart_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_mart_ex1_f.mp3",
+          "audio/ru/functions/ru_func_mart_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "month_04",
+      "group": "months",
+      "word": "апрель",
+      "examples": [
+        "В апреле часто идёт дождь.",
+        "Первое апреля!"
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_aprel_m.mp3",
+        "female": "audio/ru/functions/ru_func_aprel_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_aprel_ex1_m.mp3",
+          "audio/ru/functions/ru_func_aprel_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_aprel_ex1_f.mp3",
+          "audio/ru/functions/ru_func_aprel_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "month_05",
+      "group": "months",
+      "word": "май",
+      "examples": [
+        "В мае красиво.",
+        "В мае 31 день."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_may_m.mp3",
+        "female": "audio/ru/functions/ru_func_may_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_may_ex1_m.mp3",
+          "audio/ru/functions/ru_func_may_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_may_ex1_f.mp3",
+          "audio/ru/functions/ru_func_may_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "month_06",
+      "group": "months",
+      "word": "июнь",
+      "examples": [
+        "В июне приходит лето.",
+        "Мой отпуск в июне."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_iyun_m.mp3",
+        "female": "audio/ru/functions/ru_func_iyun_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_iyun_ex1_m.mp3",
+          "audio/ru/functions/ru_func_iyun_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_iyun_ex1_f.mp3",
+          "audio/ru/functions/ru_func_iyun_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "month_07",
+      "group": "months",
+      "word": "июль",
+      "examples": [
+        "В июле жарко.",
+        "Каникулы в июле."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_iyul_m.mp3",
+        "female": "audio/ru/functions/ru_func_iyul_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_iyul_ex1_m.mp3",
+          "audio/ru/functions/ru_func_iyul_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_iyul_ex1_f.mp3",
+          "audio/ru/functions/ru_func_iyul_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "month_08",
+      "group": "months",
+      "word": "август",
+      "examples": [
+        "В августе мы едем на море.",
+        "Август тёплый."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_avgust_m.mp3",
+        "female": "audio/ru/functions/ru_func_avgust_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_avgust_ex1_m.mp3",
+          "audio/ru/functions/ru_func_avgust_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_avgust_ex1_f.mp3",
+          "audio/ru/functions/ru_func_avgust_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "month_09",
+      "group": "months",
+      "word": "сентябрь",
+      "examples": [
+        "В сентябре начинается школа.",
+        "Осень начинается в сентябре."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_sentyabr_m.mp3",
+        "female": "audio/ru/functions/ru_func_sentyabr_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_sentyabr_ex1_m.mp3",
+          "audio/ru/functions/ru_func_sentyabr_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_sentyabr_ex1_f.mp3",
+          "audio/ru/functions/ru_func_sentyabr_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "month_10",
+      "group": "months",
+      "word": "октябрь",
+      "examples": [
+        "В октябре Октоберфест.",
+        "В октябре падают листья."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_oktyabr_m.mp3",
+        "female": "audio/ru/functions/ru_func_oktyabr_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_oktyabr_ex1_m.mp3",
+          "audio/ru/functions/ru_func_oktyabr_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_oktyabr_ex1_f.mp3",
+          "audio/ru/functions/ru_func_oktyabr_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "month_11",
+      "group": "months",
+      "word": "ноябрь",
+      "examples": [
+        "В ноябре серо.",
+        "Ноябрь холодный."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_noyabr_m.mp3",
+        "female": "audio/ru/functions/ru_func_noyabr_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_noyabr_ex1_m.mp3",
+          "audio/ru/functions/ru_func_noyabr_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_noyabr_ex1_f.mp3",
+          "audio/ru/functions/ru_func_noyabr_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "month_12",
+      "group": "months",
+      "word": "декабрь",
+      "examples": [
+        "В декабре Рождество.",
+        "Декабрь — мой любимый месяц."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_dekabr_m.mp3",
+        "female": "audio/ru/functions/ru_func_dekabr_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_dekabr_ex1_m.mp3",
+          "audio/ru/functions/ru_func_dekabr_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_dekabr_ex1_f.mp3",
+          "audio/ru/functions/ru_func_dekabr_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "season_01",
+      "group": "seasons",
+      "word": "весна",
+      "examples": [
+        "Весна пришла.",
+        "Весной цветут цветы."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_vesna_m.mp3",
+        "female": "audio/ru/functions/ru_func_vesna_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_vesna_ex1_m.mp3",
+          "audio/ru/functions/ru_func_vesna_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_vesna_ex1_f.mp3",
+          "audio/ru/functions/ru_func_vesna_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "season_02",
+      "group": "seasons",
+      "word": "лето",
+      "examples": [
+        "Лето жаркое.",
+        "Летом мы идём купаться."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_leto_m.mp3",
+        "female": "audio/ru/functions/ru_func_leto_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_leto_ex1_m.mp3",
+          "audio/ru/functions/ru_func_leto_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_leto_ex1_f.mp3",
+          "audio/ru/functions/ru_func_leto_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "season_03",
+      "group": "seasons",
+      "word": "осень",
+      "examples": [
+        "Осень красочная.",
+        "Осенью часто идёт дождь."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_osen_m.mp3",
+        "female": "audio/ru/functions/ru_func_osen_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_osen_ex1_m.mp3",
+          "audio/ru/functions/ru_func_osen_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_osen_ex1_f.mp3",
+          "audio/ru/functions/ru_func_osen_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "season_04",
+      "group": "seasons",
+      "word": "зима",
+      "examples": [
+        "Зима холодная.",
+        "Зимой идёт снег."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_zima_m.mp3",
+        "female": "audio/ru/functions/ru_func_zima_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_zima_ex1_m.mp3",
+          "audio/ru/functions/ru_func_zima_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_zima_ex1_f.mp3",
+          "audio/ru/functions/ru_func_zima_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "season_05",
+      "group": "seasons",
+      "word": "весной",
+      "note": "наречие времени",
+      "examples": [
+        "Весной тепло.",
+        "Весной цветут деревья."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_vesnoy_m.mp3",
+        "female": "audio/ru/functions/ru_func_vesnoy_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_vesnoy_ex1_m.mp3",
+          "audio/ru/functions/ru_func_vesnoy_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_vesnoy_ex1_f.mp3",
+          "audio/ru/functions/ru_func_vesnoy_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "season_06",
+      "group": "seasons",
+      "word": "летом",
+      "note": "наречие времени",
+      "examples": [
+        "Летом мы едем на море.",
+        "Летом очень жарко."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_letom_m.mp3",
+        "female": "audio/ru/functions/ru_func_letom_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_letom_ex1_m.mp3",
+          "audio/ru/functions/ru_func_letom_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_letom_ex1_f.mp3",
+          "audio/ru/functions/ru_func_letom_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "season_07",
+      "group": "seasons",
+      "word": "осенью",
+      "note": "наречие времени",
+      "examples": [
+        "Осенью листья разноцветные.",
+        "Осенью становится холодно."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_osenyu_m.mp3",
+        "female": "audio/ru/functions/ru_func_osenyu_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_osenyu_ex1_m.mp3",
+          "audio/ru/functions/ru_func_osenyu_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_osenyu_ex1_f.mp3",
+          "audio/ru/functions/ru_func_osenyu_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "season_08",
+      "group": "seasons",
+      "word": "зимой",
+      "note": "наречие времени",
+      "examples": [
+        "Зимой темнеет рано.",
+        "Зимой я ношу куртку."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_zimoy_m.mp3",
+        "female": "audio/ru/functions/ru_func_zimoy_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_zimoy_ex1_m.mp3",
+          "audio/ru/functions/ru_func_zimoy_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_zimoy_ex1_f.mp3",
+          "audio/ru/functions/ru_func_zimoy_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "color_01",
+      "group": "colors",
+      "word": "красный",
+      "note": "прилагательное, склоняется по роду/числу",
+      "examples": [
+        "Роза красная.",
+        "Я люблю красные розы."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_krasnyy_m.mp3",
+        "female": "audio/ru/functions/ru_func_krasnyy_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_krasnyy_ex1_m.mp3",
+          "audio/ru/functions/ru_func_krasnyy_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_krasnyy_ex1_f.mp3",
+          "audio/ru/functions/ru_func_krasnyy_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "color_02",
+      "group": "colors",
+      "word": "синий",
+      "note": "прилагательное, склоняется",
+      "examples": [
+        "Небо синее.",
+        "Я люблю синие джинсы."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_siniy_m.mp3",
+        "female": "audio/ru/functions/ru_func_siniy_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_siniy_ex1_m.mp3",
+          "audio/ru/functions/ru_func_siniy_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_siniy_ex1_f.mp3",
+          "audio/ru/functions/ru_func_siniy_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "color_03",
+      "group": "colors",
+      "word": "жёлтый",
+      "note": "прилагательное, склоняется",
+      "examples": [
+        "Солнце жёлтое.",
+        "У меня жёлтая машина."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_zhyoltyy_m.mp3",
+        "female": "audio/ru/functions/ru_func_zhyoltyy_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_zhyoltyy_ex1_m.mp3",
+          "audio/ru/functions/ru_func_zhyoltyy_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_zhyoltyy_ex1_f.mp3",
+          "audio/ru/functions/ru_func_zhyoltyy_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "color_04",
+      "group": "colors",
+      "word": "зелёный",
+      "note": "прилагательное, склоняется",
+      "examples": [
+        "Трава зелёная.",
+        "Я люблю зелёный чай."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_zelyonyy_m.mp3",
+        "female": "audio/ru/functions/ru_func_zelyonyy_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_zelyonyy_ex1_m.mp3",
+          "audio/ru/functions/ru_func_zelyonyy_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_zelyonyy_ex1_f.mp3",
+          "audio/ru/functions/ru_func_zelyonyy_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "color_05",
+      "group": "colors",
+      "word": "чёрный",
+      "note": "прилагательное, склоняется",
+      "examples": [
+        "Кофе чёрный.",
+        "Я ношу чёрные туфли."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_chyornyy_m.mp3",
+        "female": "audio/ru/functions/ru_func_chyornyy_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_chyornyy_ex1_m.mp3",
+          "audio/ru/functions/ru_func_chyornyy_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_chyornyy_ex1_f.mp3",
+          "audio/ru/functions/ru_func_chyornyy_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "color_06",
+      "group": "colors",
+      "word": "белый",
+      "note": "прилагательное, склоняется",
+      "examples": [
+        "Снег белый.",
+        "У меня белая рубашка."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_belyy_m.mp3",
+        "female": "audio/ru/functions/ru_func_belyy_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_belyy_ex1_m.mp3",
+          "audio/ru/functions/ru_func_belyy_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_belyy_ex1_f.mp3",
+          "audio/ru/functions/ru_func_belyy_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "color_07",
+      "group": "colors",
+      "word": "серый",
+      "note": "прилагательное, склоняется",
+      "examples": [
+        "Небо серое.",
+        "Мышь серая."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_seryy_m.mp3",
+        "female": "audio/ru/functions/ru_func_seryy_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_seryy_ex1_m.mp3",
+          "audio/ru/functions/ru_func_seryy_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_seryy_ex1_f.mp3",
+          "audio/ru/functions/ru_func_seryy_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "color_08",
+      "group": "colors",
+      "word": "коричневый",
+      "note": "прилагательное, склоняется",
+      "examples": [
+        "Стол коричневый.",
+        "Я люблю коричневые туфли."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_korichnevyy_m.mp3",
+        "female": "audio/ru/functions/ru_func_korichnevyy_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_korichnevyy_ex1_m.mp3",
+          "audio/ru/functions/ru_func_korichnevyy_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_korichnevyy_ex1_f.mp3",
+          "audio/ru/functions/ru_func_korichnevyy_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "color_09",
+      "group": "colors",
+      "word": "оранжевый",
+      "note": "прилагательное, склоняется",
+      "examples": [
+        "Апельсин оранжевый.",
+        "Я люблю оранжевые цветы."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_oranzhevyy_m.mp3",
+        "female": "audio/ru/functions/ru_func_oranzhevyy_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_oranzhevyy_ex1_m.mp3",
+          "audio/ru/functions/ru_func_oranzhevyy_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_oranzhevyy_ex1_f.mp3",
+          "audio/ru/functions/ru_func_oranzhevyy_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "color_10",
+      "group": "colors",
+      "word": "розовый",
+      "note": "прилагательное, склоняется",
+      "examples": [
+        "Платье розовое.",
+        "Ей нравятся розовые цвета."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_rozovyy_m.mp3",
+        "female": "audio/ru/functions/ru_func_rozovyy_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_rozovyy_ex1_m.mp3",
+          "audio/ru/functions/ru_func_rozovyy_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_rozovyy_ex1_f.mp3",
+          "audio/ru/functions/ru_func_rozovyy_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "color_11",
+      "group": "colors",
+      "word": "фиолетовый",
+      "note": "прилагательное, склоняется",
+      "examples": [
+        "Цветок фиолетовый.",
+        "Я люблю фиолетовые носки."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_fioletovyy_m.mp3",
+        "female": "audio/ru/functions/ru_func_fioletovyy_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_fioletovyy_ex1_m.mp3",
+          "audio/ru/functions/ru_func_fioletovyy_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_fioletovyy_ex1_f.mp3",
+          "audio/ru/functions/ru_func_fioletovyy_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "color_12",
+      "group": "colors",
+      "word": "цвет",
+      "examples": [
+        "Какой цвет тебе нравится?",
+        "Синий — мой любимый цвет."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_tsvet_m.mp3",
+        "female": "audio/ru/functions/ru_func_tsvet_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_tsvet_ex1_m.mp3",
+          "audio/ru/functions/ru_func_tsvet_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_tsvet_ex1_f.mp3",
+          "audio/ru/functions/ru_func_tsvet_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_01",
+      "group": "prepositions",
+      "word": "в",
+      "note": "внутри (предложный падеж)",
+      "examples": [
+        "Я в школе.",
+        "Я живу в Берлине."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_v_m.mp3",
+        "female": "audio/ru/functions/ru_func_v_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_v_ex1_m.mp3",
+          "audio/ru/functions/ru_func_v_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_v_ex1_f.mp3",
+          "audio/ru/functions/ru_func_v_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_02",
+      "group": "prepositions",
+      "word": "на",
+      "note": "на вертикальной поверхности",
+      "examples": [
+        "Картина висит на стене.",
+        "Я живу на Эльбе."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_na_m.mp3",
+        "female": "audio/ru/functions/ru_func_na_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_na_ex1_m.mp3",
+          "audio/ru/functions/ru_func_na_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_na_ex1_f.mp3",
+          "audio/ru/functions/ru_func_na_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_03",
+      "group": "prepositions",
+      "word": "на",
+      "note": "на поверхности сверху",
+      "examples": [
+        "Книга лежит на столе.",
+        "Я выхожу на улицу."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_na_prep_03_m.mp3",
+        "female": "audio/ru/functions/ru_func_na_prep_03_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_na_prep_03_ex1_m.mp3",
+          "audio/ru/functions/ru_func_na_prep_03_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_na_prep_03_ex1_f.mp3",
+          "audio/ru/functions/ru_func_na_prep_03_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_04",
+      "group": "prepositions",
+      "word": "под",
+      "note": "под чем-то",
+      "examples": [
+        "Кошка под столом.",
+        "Я ставлю корзину под стол."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_pod_m.mp3",
+        "female": "audio/ru/functions/ru_func_pod_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_pod_ex1_m.mp3",
+          "audio/ru/functions/ru_func_pod_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_pod_ex1_f.mp3",
+          "audio/ru/functions/ru_func_pod_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_05",
+      "group": "prepositions",
+      "word": "над",
+      "note": "над чем-то",
+      "examples": [
+        "Лампа висит над столом.",
+        "Я летаю над городом."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_nad_m.mp3",
+        "female": "audio/ru/functions/ru_func_nad_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_nad_ex1_m.mp3",
+          "audio/ru/functions/ru_func_nad_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_nad_ex1_f.mp3",
+          "audio/ru/functions/ru_func_nad_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_06",
+      "group": "prepositions",
+      "word": "перед",
+      "note": "перед чем-то",
+      "examples": [
+        "Я стою перед дверью.",
+        "Машина стоит перед домом."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_pered_m.mp3",
+        "female": "audio/ru/functions/ru_func_pered_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_pered_ex1_m.mp3",
+          "audio/ru/functions/ru_func_pered_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_pered_ex1_f.mp3",
+          "audio/ru/functions/ru_func_pered_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_07",
+      "group": "prepositions",
+      "word": "за",
+      "note": "позади чего-то",
+      "examples": [
+        "Сад за домом.",
+        "Я прячусь за деревом."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_za_m.mp3",
+        "female": "audio/ru/functions/ru_func_za_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_za_ex1_m.mp3",
+          "audio/ru/functions/ru_func_za_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_za_ex1_f.mp3",
+          "audio/ru/functions/ru_func_za_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_08",
+      "group": "prepositions",
+      "word": "рядом с",
+      "note": "рядом с чем-то",
+      "examples": [
+        "Скамейка рядом с деревом.",
+        "Я сижу рядом с другом."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_ryadom_s_m.mp3",
+        "female": "audio/ru/functions/ru_func_ryadom_s_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_ryadom_s_ex1_m.mp3",
+          "audio/ru/functions/ru_func_ryadom_s_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_ryadom_s_ex1_f.mp3",
+          "audio/ru/functions/ru_func_ryadom_s_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_09",
+      "group": "prepositions",
+      "word": "между",
+      "note": "между чем-то",
+      "examples": [
+        "Книга между CD.",
+        "Я сижу между Томом и Анной."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_mezhdu_m.mp3",
+        "female": "audio/ru/functions/ru_func_mezhdu_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_mezhdu_ex1_m.mp3",
+          "audio/ru/functions/ru_func_mezhdu_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_mezhdu_ex1_f.mp3",
+          "audio/ru/functions/ru_func_mezhdu_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_10",
+      "group": "prepositions",
+      "word": "с",
+      "note": "сопровождение (творительный падеж)",
+      "examples": [
+        "Я иду в кино с другом.",
+        "Я пью кофе с молоком."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_s_m.mp3",
+        "female": "audio/ru/functions/ru_func_s_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_s_ex1_m.mp3",
+          "audio/ru/functions/ru_func_s_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_s_ex1_f.mp3",
+          "audio/ru/functions/ru_func_s_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_11",
+      "group": "prepositions",
+      "word": "без",
+      "note": "отсутствие (родительный падеж)",
+      "examples": [
+        "Я пью кофе без сахара.",
+        "Я иду без тебя."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_bez_m.mp3",
+        "female": "audio/ru/functions/ru_func_bez_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_bez_ex1_m.mp3",
+          "audio/ru/functions/ru_func_bez_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_bez_ex1_f.mp3",
+          "audio/ru/functions/ru_func_bez_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_12",
+      "group": "prepositions",
+      "word": "у",
+      "note": "у кого-то (родительный падеж) / в компании",
+      "examples": [
+        "Я живу у родителей.",
+        "Я работаю в Сименсе."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_u_m.mp3",
+        "female": "audio/ru/functions/ru_func_u_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_u_ex1_m.mp3",
+          "audio/ru/functions/ru_func_u_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_u_ex1_f.mp3",
+          "audio/ru/functions/ru_func_u_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_13",
+      "group": "prepositions",
+      "word": "к",
+      "note": "по направлению к (дательный падеж)",
+      "examples": [
+        "Я иду пешком.",
+        "Я иду к маме."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_k_m.mp3",
+        "female": "audio/ru/functions/ru_func_k_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_k_ex1_m.mp3",
+          "audio/ru/functions/ru_func_k_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_k_ex1_f.mp3",
+          "audio/ru/functions/ru_func_k_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_14",
+      "group": "prepositions",
+      "word": "с / от",
+      "note": "откуда (родительный падеж)",
+      "examples": [
+        "Я иду с работы.",
+        "Книга от Анны."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_s_ot_m.mp3",
+        "female": "audio/ru/functions/ru_func_s_ot_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_s_ot_ex1_m.mp3",
+          "audio/ru/functions/ru_func_s_ot_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_s_ot_ex1_f.mp3",
+          "audio/ru/functions/ru_func_s_ot_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_15",
+      "group": "prepositions",
+      "word": "в / после",
+      "note": "в (города/страны), после (время)",
+      "examples": [
+        "Я еду в Берлин.",
+        "После еды мы идём гулять."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_v_posle_m.mp3",
+        "female": "audio/ru/functions/ru_func_v_posle_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_v_posle_ex1_m.mp3",
+          "audio/ru/functions/ru_func_v_posle_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_v_posle_ex1_f.mp3",
+          "audio/ru/functions/ru_func_v_posle_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_16",
+      "group": "prepositions",
+      "word": "из",
+      "note": "откуда (родительный падеж)",
+      "examples": [
+        "Я из Испании.",
+        "Я пью из стакана."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_iz_m.mp3",
+        "female": "audio/ru/functions/ru_func_iz_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_iz_ex1_m.mp3",
+          "audio/ru/functions/ru_func_iz_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_iz_ex1_f.mp3",
+          "audio/ru/functions/ru_func_iz_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_17",
+      "group": "prepositions",
+      "word": "уже / с",
+      "note": "уже + длительность / с + момент",
+      "examples": [
+        "Я учу немецкий уже год.",
+        "Я болею со вчерашнего дня."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_uzhe_s_m.mp3",
+        "female": "audio/ru/functions/ru_func_uzhe_s_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_uzhe_s_ex1_m.mp3",
+          "audio/ru/functions/ru_func_uzhe_s_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_uzhe_s_ex1_f.mp3",
+          "audio/ru/functions/ru_func_uzhe_s_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "prep_18",
+      "group": "prepositions",
+      "word": "для / за",
+      "note": "для (кому), за (за что благодарят)",
+      "examples": [
+        "Подарок для тебя.",
+        "Я благодарю тебя за помощь."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_dlya_za_m.mp3",
+        "female": "audio/ru/functions/ru_func_dlya_za_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_dlya_za_ex1_m.mp3",
+          "audio/ru/functions/ru_func_dlya_za_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_dlya_za_ex1_f.mp3",
+          "audio/ru/functions/ru_func_dlya_za_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "qword_01",
+      "group": "question_words",
+      "word": "кто",
+      "note": "люди",
+      "examples": [
+        "Кто это?",
+        "Кто с нами?"
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_kto_m.mp3",
+        "female": "audio/ru/functions/ru_func_kto_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_kto_ex1_m.mp3",
+          "audio/ru/functions/ru_func_kto_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_kto_ex1_f.mp3",
+          "audio/ru/functions/ru_func_kto_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "qword_02",
+      "group": "question_words",
+      "word": "что",
+      "note": "вещи",
+      "examples": [
+        "Что это?",
+        "Что ты делаешь?"
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_chto_m.mp3",
+        "female": "audio/ru/functions/ru_func_chto_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_chto_ex1_m.mp3",
+          "audio/ru/functions/ru_func_chto_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_chto_ex1_f.mp3",
+          "audio/ru/functions/ru_func_chto_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "qword_03",
+      "group": "question_words",
+      "word": "где",
+      "note": "место",
+      "examples": [
+        "Где ты живёшь?",
+        "Где вокзал?"
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_gde_m.mp3",
+        "female": "audio/ru/functions/ru_func_gde_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_gde_ex1_m.mp3",
+          "audio/ru/functions/ru_func_gde_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_gde_ex1_f.mp3",
+          "audio/ru/functions/ru_func_gde_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "qword_04",
+      "group": "question_words",
+      "word": "когда",
+      "note": "время",
+      "examples": [
+        "Когда ты придёшь?",
+        "Когда начинается курс?"
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_kogda_m.mp3",
+        "female": "audio/ru/functions/ru_func_kogda_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_kogda_ex1_m.mp3",
+          "audio/ru/functions/ru_func_kogda_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_kogda_ex1_f.mp3",
+          "audio/ru/functions/ru_func_kogda_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "qword_05",
+      "group": "question_words",
+      "word": "как",
+      "note": "образ действия",
+      "examples": [
+        "Как дела?",
+        "Как тебя зовут?"
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_kak_m.mp3",
+        "female": "audio/ru/functions/ru_func_kak_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_kak_ex1_m.mp3",
+          "audio/ru/functions/ru_func_kak_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_kak_ex1_f.mp3",
+          "audio/ru/functions/ru_func_kak_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "qword_06",
+      "group": "question_words",
+      "word": "почему",
+      "note": "причина",
+      "examples": [
+        "Почему ты учишь немецкий?",
+        "Почему это так дорого?"
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_pochemu_m.mp3",
+        "female": "audio/ru/functions/ru_func_pochemu_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_pochemu_ex1_m.mp3",
+          "audio/ru/functions/ru_func_pochemu_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_pochemu_ex1_f.mp3",
+          "audio/ru/functions/ru_func_pochemu_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "qword_07",
+      "group": "question_words",
+      "word": "откуда",
+      "note": "происхождение",
+      "examples": [
+        "Откуда ты?",
+        "Откуда ты это знаешь?"
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_otkuda_m.mp3",
+        "female": "audio/ru/functions/ru_func_otkuda_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_otkuda_ex1_m.mp3",
+          "audio/ru/functions/ru_func_otkuda_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_otkuda_ex1_f.mp3",
+          "audio/ru/functions/ru_func_otkuda_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "qword_08",
+      "group": "question_words",
+      "word": "куда",
+      "note": "направление",
+      "examples": [
+        "Куда ты идёшь?",
+        "Куда мы едем в отпуск?"
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_kuda_m.mp3",
+        "female": "audio/ru/functions/ru_func_kuda_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_kuda_ex1_m.mp3",
+          "audio/ru/functions/ru_func_kuda_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_kuda_ex1_f.mp3",
+          "audio/ru/functions/ru_func_kuda_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "qword_09",
+      "group": "question_words",
+      "word": "сколько",
+      "note": "количество (с ед. ч. и с деньгами/временем)",
+      "examples": [
+        "Сколько это стоит?",
+        "Который час?"
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_skolko_m.mp3",
+        "female": "audio/ru/functions/ru_func_skolko_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_skolko_ex1_m.mp3",
+          "audio/ru/functions/ru_func_skolko_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_skolko_ex1_f.mp3",
+          "audio/ru/functions/ru_func_skolko_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "qword_10",
+      "group": "question_words",
+      "word": "сколько",
+      "note": "количество (с мн. ч.)",
+      "examples": [
+        "Сколько у тебя детей?",
+        "Сколько языков ты знаешь?"
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_skolko_qword_10_m.mp3",
+        "female": "audio/ru/functions/ru_func_skolko_qword_10_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_skolko_qword_10_ex1_m.mp3",
+          "audio/ru/functions/ru_func_skolko_qword_10_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_skolko_qword_10_ex1_f.mp3",
+          "audio/ru/functions/ru_func_skolko_qword_10_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "qword_11",
+      "group": "question_words",
+      "word": "какой",
+      "note": "выбор (склоняется)",
+      "examples": [
+        "Какой поезд идёт в Берлин?",
+        "Какой сегодня день?"
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_kakoy_m.mp3",
+        "female": "audio/ru/functions/ru_func_kakoy_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_kakoy_ex1_m.mp3",
+          "audio/ru/functions/ru_func_kakoy_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_kakoy_ex1_f.mp3",
+          "audio/ru/functions/ru_func_kakoy_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "qword_12",
+      "group": "question_words",
+      "word": "как долго",
+      "note": "длительность",
+      "examples": [
+        "Как долго ты учишь немецкий?",
+        "Как долго идёт фильм?"
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_kak_dolgo_m.mp3",
+        "female": "audio/ru/functions/ru_func_kak_dolgo_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_kak_dolgo_ex1_m.mp3",
+          "audio/ru/functions/ru_func_kak_dolgo_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_kak_dolgo_ex1_f.mp3",
+          "audio/ru/functions/ru_func_kak_dolgo_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "qword_13",
+      "group": "question_words",
+      "word": "как часто",
+      "note": "частота",
+      "examples": [
+        "Как часто ты ходишь в кино?",
+        "Как часто ты пьёшь кофе?"
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_kak_chasto_m.mp3",
+        "female": "audio/ru/functions/ru_func_kak_chasto_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_kak_chasto_ex1_m.mp3",
+          "audio/ru/functions/ru_func_kak_chasto_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_kak_chasto_ex1_f.mp3",
+          "audio/ru/functions/ru_func_kak_chasto_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "qword_14",
+      "group": "question_words",
+      "word": "сколько лет",
+      "note": "возраст",
+      "examples": [
+        "Сколько тебе лет?",
+        "Сколько лет твоему сыну?"
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_skolko_let_m.mp3",
+        "female": "audio/ru/functions/ru_func_skolko_let_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_skolko_let_ex1_m.mp3",
+          "audio/ru/functions/ru_func_skolko_let_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_skolko_let_ex1_f.mp3",
+          "audio/ru/functions/ru_func_skolko_let_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "poss_01",
+      "group": "possessives",
+      "word": "мой",
+      "note": "я → мой (м. р.)",
+      "examples": [
+        "Это мой брат.",
+        "Моя машина новая."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_moy_m.mp3",
+        "female": "audio/ru/functions/ru_func_moy_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_moy_ex1_m.mp3",
+          "audio/ru/functions/ru_func_moy_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_moy_ex1_f.mp3",
+          "audio/ru/functions/ru_func_moy_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "poss_02",
+      "group": "possessives",
+      "word": "твой",
+      "note": "ты → твой (м. р.)",
+      "examples": [
+        "Это твоя книга?",
+        "Как зовут твою собаку?"
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_tvoy_m.mp3",
+        "female": "audio/ru/functions/ru_func_tvoy_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_tvoy_ex1_m.mp3",
+          "audio/ru/functions/ru_func_tvoy_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_tvoy_ex1_f.mp3",
+          "audio/ru/functions/ru_func_tvoy_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "poss_03",
+      "group": "possessives",
+      "word": "его",
+      "note": "он → его (не изменяется)",
+      "examples": [
+        "Это его отец.",
+        "Его машина старая."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_ego_m.mp3",
+        "female": "audio/ru/functions/ru_func_ego_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_ego_ex1_m.mp3",
+          "audio/ru/functions/ru_func_ego_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_ego_ex1_f.mp3",
+          "audio/ru/functions/ru_func_ego_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "poss_04",
+      "group": "possessives",
+      "word": "её",
+      "note": "она → её (не изменяется)",
+      "examples": [
+        "Это её брат.",
+        "Её машина новая."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_eyo_m.mp3",
+        "female": "audio/ru/functions/ru_func_eyo_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_eyo_ex1_m.mp3",
+          "audio/ru/functions/ru_func_eyo_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_eyo_ex1_f.mp3",
+          "audio/ru/functions/ru_func_eyo_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "poss_05",
+      "group": "possessives",
+      "word": "наш",
+      "note": "мы → наш",
+      "examples": [
+        "Это наш дом.",
+        "Наш учитель симпатичный."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_nash_m.mp3",
+        "female": "audio/ru/functions/ru_func_nash_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_nash_ex1_m.mp3",
+          "audio/ru/functions/ru_func_nash_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_nash_ex1_f.mp3",
+          "audio/ru/functions/ru_func_nash_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "poss_06",
+      "group": "possessives",
+      "word": "ваш",
+      "note": "вы → ваш",
+      "examples": [
+        "Это ваша собака?",
+        "Ваша машина красивая."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_vash_m.mp3",
+        "female": "audio/ru/functions/ru_func_vash_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_vash_ex1_m.mp3",
+          "audio/ru/functions/ru_func_vash_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_vash_ex1_f.mp3",
+          "audio/ru/functions/ru_func_vash_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "poss_07",
+      "group": "possessives",
+      "word": "их",
+      "note": "они → их (не изменяется)",
+      "examples": [
+        "Это их дом.",
+        "Их машина новая."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_ikh_m.mp3",
+        "female": "audio/ru/functions/ru_func_ikh_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_ikh_ex1_m.mp3",
+          "audio/ru/functions/ru_func_ikh_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_ikh_ex1_f.mp3",
+          "audio/ru/functions/ru_func_ikh_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "poss_08",
+      "group": "possessives",
+      "word": "Ваш",
+      "note": "Вы (вежл.) → Ваш (с заглавной)",
+      "examples": [
+        "Это Ваше пальто?",
+        "Как Вас зовут?"
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_vash_poss_08_m.mp3",
+        "female": "audio/ru/functions/ru_func_vash_poss_08_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_vash_poss_08_ex1_m.mp3",
+          "audio/ru/functions/ru_func_vash_poss_08_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_vash_poss_08_ex1_f.mp3",
+          "audio/ru/functions/ru_func_vash_poss_08_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "poss_09",
+      "group": "possessives",
+      "word": "моя",
+      "note": "я → моя (ж. р.)",
+      "examples": [
+        "Моя мама — врач.",
+        "Мои туфли новые."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_moya_m.mp3",
+        "female": "audio/ru/functions/ru_func_moya_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_moya_ex1_m.mp3",
+          "audio/ru/functions/ru_func_moya_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_moya_ex1_f.mp3",
+          "audio/ru/functions/ru_func_moya_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "poss_10",
+      "group": "possessives",
+      "word": "твоя",
+      "note": "ты → твоя (ж. р.)",
+      "examples": [
+        "Твоя сумка красивая.",
+        "Где твои ключи?"
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_tvoya_m.mp3",
+        "female": "audio/ru/functions/ru_func_tvoya_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_tvoya_ex1_m.mp3",
+          "audio/ru/functions/ru_func_tvoya_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_tvoya_ex1_f.mp3",
+          "audio/ru/functions/ru_func_tvoya_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "poss_11",
+      "group": "possessives",
+      "word": "его",
+      "note": "он → его + ж. р. (не изменяется)",
+      "examples": [
+        "Его сестра симпатичная.",
+        "Его жена работает здесь."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_ego_poss_11_m.mp3",
+        "female": "audio/ru/functions/ru_func_ego_poss_11_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_ego_poss_11_ex1_m.mp3",
+          "audio/ru/functions/ru_func_ego_poss_11_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_ego_poss_11_ex1_f.mp3",
+          "audio/ru/functions/ru_func_ego_poss_11_ex2_f.mp3"
+        ]
+      }
+    },
+    {
+      "id": "poss_12",
+      "group": "possessives",
+      "word": "её",
+      "note": "она → её + ж. р. (не изменяется)",
+      "examples": [
+        "Её дочь ходит в школу.",
+        "Её родители живут здесь."
+      ],
+      "audio": {
+        "male": "audio/ru/functions/ru_func_eyo_poss_12_m.mp3",
+        "female": "audio/ru/functions/ru_func_eyo_poss_12_f.mp3"
+      },
+      "examples_audio": {
+        "male": [
+          "audio/ru/functions/ru_func_eyo_poss_12_ex1_m.mp3",
+          "audio/ru/functions/ru_func_eyo_poss_12_ex2_m.mp3"
+        ],
+        "female": [
+          "audio/ru/functions/ru_func_eyo_poss_12_ex1_f.mp3",
+          "audio/ru/functions/ru_func_eyo_poss_12_ex2_f.mp3"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1192 @@
+{
+    "большой": {
+        "word": "большой",
+        "id": "size_01",
+        "group": "size",
+        "examples": [
+            "Дом большой.",
+            "Мой брат очень большой."
+        ],
+        "opposite": "маленький",
+        "comparative": "больше",
+        "superlative": "самый большой",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_bolshoy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_bolshoy_f.mp3"
+        }
+    },
+    "маленький": {
+        "word": "маленький",
+        "id": "size_02",
+        "group": "size",
+        "examples": [
+            "Ребёнок маленький.",
+            "Квартира маленькая."
+        ],
+        "opposite": "большой",
+        "comparative": "меньше",
+        "superlative": "самый маленький",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_malenkiy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_malenkiy_f.mp3"
+        }
+    },
+    "длинный": {
+        "word": "длинный",
+        "id": "size_03",
+        "group": "size",
+        "examples": [
+            "Фильм длинный.",
+            "Улица длинная."
+        ],
+        "opposite": "короткий",
+        "comparative": "длиннее",
+        "superlative": "самый длинный",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_dlinnyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_dlinnyy_f.mp3"
+        }
+    },
+    "короткий": {
+        "word": "короткий",
+        "id": "size_04",
+        "group": "size",
+        "examples": [
+            "Платье короткое.",
+            "Путь короткий."
+        ],
+        "opposite": "длинный",
+        "comparative": "короче",
+        "superlative": "самый короткий",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_korotkiy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_korotkiy_f.mp3"
+        }
+    },
+    "высокий": {
+        "word": "высокий",
+        "id": "size_05",
+        "group": "size",
+        "examples": [
+            "Башня высокая.",
+            "Гора высокая."
+        ],
+        "opposite": "низкий",
+        "comparative": "выше",
+        "superlative": "самый высокий",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_vysokiy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_vysokiy_f.mp3"
+        }
+    },
+    "низкий": {
+        "word": "низкий",
+        "id": "size_06",
+        "group": "size",
+        "examples": [
+            "Стол низкий.",
+            "Потолок низкий."
+        ],
+        "opposite": "высокий",
+        "comparative": "ниже",
+        "superlative": "самый низкий",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_nizkiy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_nizkiy_f.mp3"
+        }
+    },
+    "глубокий": {
+        "word": "глубокий",
+        "id": "size_07",
+        "group": "size",
+        "examples": [
+            "Озеро глубокое.",
+            "Яма глубокая."
+        ],
+        "opposite": "мелкий",
+        "comparative": "глубже",
+        "superlative": "самый глубокий",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_glubokiy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_glubokiy_f.mp3"
+        }
+    },
+    "широкий": {
+        "word": "широкий",
+        "id": "size_08",
+        "group": "size",
+        "examples": [
+            "Улица широкая.",
+            "Река широкая."
+        ],
+        "opposite": "узкий",
+        "comparative": "шире",
+        "superlative": "самый широкий",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_shirokiy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_shirokiy_f.mp3"
+        }
+    },
+    "узкий": {
+        "word": "узкий",
+        "id": "size_09",
+        "group": "size",
+        "examples": [
+            "Дорога узкая.",
+            "Кровать узкая."
+        ],
+        "opposite": "широкий",
+        "comparative": "уже",
+        "superlative": "самый узкий",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_uzkiy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_uzkiy_f.mp3"
+        }
+    },
+    "толстый": {
+        "word": "толстый",
+        "id": "size_10",
+        "group": "size",
+        "examples": [
+            "Книга толстая.",
+            "Мужчина толстый."
+        ],
+        "opposite": "тонкий",
+        "comparative": "толще",
+        "superlative": "самый толстый",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_tolstyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_tolstyy_f.mp3"
+        }
+    },
+    "тонкий": {
+        "word": "тонкий",
+        "id": "size_11",
+        "group": "size",
+        "examples": [
+            "Бумага тонкая.",
+            "Женщина тонкая."
+        ],
+        "opposite": "толстый",
+        "comparative": "тоньше",
+        "superlative": "самый тонкий",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_tonkiy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_tonkiy_f.mp3"
+        }
+    },
+    "далёкий": {
+        "word": "далёкий",
+        "id": "size_12",
+        "group": "size",
+        "examples": [
+            "Путь далёкий.",
+            "Мы живём далеко."
+        ],
+        "opposite": "близкий",
+        "comparative": "дальше",
+        "superlative": "самый далёкий",
+        "note": "adverbiell meist 'далеко'; adjektivisch 'далёкий'",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_dalyokiy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_dalyokiy_f.mp3"
+        }
+    },
+    "тесный": {
+        "word": "тесный",
+        "id": "size_13",
+        "group": "size",
+        "examples": [
+            "Брюки тесные.",
+            "Комната тесная."
+        ],
+        "opposite": "свободный",
+        "comparative": "теснее",
+        "superlative": "самый тесный",
+        "note": "für 'eng' im Sinne von Kleidung/Wohnung",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_tesnyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_tesnyy_f.mp3"
+        }
+    },
+    "лёгкий": {
+        "word": "лёгкий",
+        "id": "size_14",
+        "group": "size",
+        "examples": [
+            "Сумка лёгкая.",
+            "Задание лёгкое."
+        ],
+        "opposite": "тяжёлый",
+        "comparative": "легче",
+        "superlative": "самый лёгкий",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_lyogkiy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_lyogkiy_f.mp3"
+        }
+    },
+    "тяжёлый": {
+        "word": "тяжёлый",
+        "id": "size_15",
+        "group": "size",
+        "examples": [
+            "Чемодан тяжёлый.",
+            "Экзамен тяжёлый."
+        ],
+        "opposite": "лёгкий",
+        "comparative": "тяжелее",
+        "superlative": "самый тяжёлый",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_tyazhyolyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_tyazhyolyy_f.mp3"
+        }
+    },
+    "хороший": {
+        "word": "хороший",
+        "id": "quality_01",
+        "group": "quality",
+        "examples": [
+            "Еда хорошая.",
+            "У меня всё хорошо."
+        ],
+        "opposite": "плохой",
+        "comparative": "лучше",
+        "superlative": "самый лучший",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_khoroshiy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_khoroshiy_f.mp3"
+        }
+    },
+    "плохой": {
+        "word": "плохой",
+        "id": "quality_02",
+        "group": "quality",
+        "examples": [
+            "Погода плохая.",
+            "Фильм плохой."
+        ],
+        "opposite": "хороший",
+        "comparative": "хуже",
+        "superlative": "самый плохой",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_plokhoy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_plokhoy_f.mp3"
+        }
+    },
+    "дешёвый": {
+        "word": "дешёвый",
+        "id": "quality_03",
+        "group": "quality",
+        "examples": [
+            "Хлеб дешёвый.",
+            "Туфли дешёвые."
+        ],
+        "opposite": "дорогой",
+        "comparative": "дешевле",
+        "superlative": "самый дешёвый",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_deshyovyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_deshyovyy_f.mp3"
+        }
+    },
+    "дорогой": {
+        "word": "дорогой",
+        "id": "quality_04",
+        "group": "quality",
+        "examples": [
+            "Машина дорогая.",
+            "Часы дорогие."
+        ],
+        "opposite": "дешёвый",
+        "comparative": "дороже",
+        "superlative": "самый дорогой",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_dorogoy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_dorogoy_f.mp3"
+        }
+    },
+    "простой": {
+        "word": "простой",
+        "id": "quality_05",
+        "group": "quality",
+        "examples": [
+            "Задание простое.",
+            "Это совсем просто."
+        ],
+        "opposite": "сложный",
+        "comparative": "проще",
+        "superlative": "самый простой",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_prostoy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_prostoy_f.mp3"
+        }
+    },
+    "сложный": {
+        "word": "сложный",
+        "id": "quality_06",
+        "group": "quality",
+        "examples": [
+            "Вопрос сложный.",
+            "Немецкий не сложный."
+        ],
+        "opposite": "простой",
+        "comparative": "сложнее",
+        "superlative": "самый сложный",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_slozhnyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_slozhnyy_f.mp3"
+        }
+    },
+    "важный": {
+        "word": "важный",
+        "id": "quality_07",
+        "group": "quality",
+        "examples": [
+            "Это очень важно.",
+            "Работа важная."
+        ],
+        "opposite": "неважный",
+        "comparative": "важнее",
+        "superlative": "самый важный",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_vazhnyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_vazhnyy_f.mp3"
+        }
+    },
+    "правильный": {
+        "word": "правильный",
+        "id": "quality_08",
+        "group": "quality",
+        "examples": [
+            "Ответ правильный.",
+            "Это правильно."
+        ],
+        "opposite": "неправильный",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_pravilnyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_pravilnyy_f.mp3"
+        }
+    },
+    "неправильный": {
+        "word": "неправильный",
+        "id": "quality_09",
+        "group": "quality",
+        "examples": [
+            "Ответ неправильный.",
+            "Это неправильно."
+        ],
+        "opposite": "правильный",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_nepravilnyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_nepravilnyy_f.mp3"
+        }
+    },
+    "красивый": {
+        "word": "красивый",
+        "id": "quality_10",
+        "group": "quality",
+        "examples": [
+            "Цветок красивый.",
+            "Погода красивая."
+        ],
+        "opposite": "некрасивый",
+        "comparative": "красивее",
+        "superlative": "самый красивый",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_krasivyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_krasivyy_f.mp3"
+        }
+    },
+    "некрасивый": {
+        "word": "некрасивый",
+        "id": "quality_11",
+        "group": "quality",
+        "examples": [
+            "Здание некрасивое.",
+            "Цвет некрасивый."
+        ],
+        "opposite": "красивый",
+        "comparative": "некрасивее",
+        "superlative": "самый некрасивый",
+        "note": "stärker/umgangssprachlich: 'уродливый'",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_nekrasivyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_nekrasivyy_f.mp3"
+        }
+    },
+    "интересный": {
+        "word": "интересный",
+        "id": "quality_12",
+        "group": "quality",
+        "examples": [
+            "Книга интересная.",
+            "Фильм интересный."
+        ],
+        "opposite": "скучный",
+        "comparative": "интереснее",
+        "superlative": "самый интересный",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_interesnyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_interesnyy_f.mp3"
+        }
+    },
+    "скучный": {
+        "word": "скучный",
+        "id": "quality_13",
+        "group": "quality",
+        "examples": [
+            "Фильм скучный.",
+            "Урок скучный."
+        ],
+        "opposite": "интересный",
+        "comparative": "скучнее",
+        "superlative": "самый скучный",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_skuchnyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_skuchnyy_f.mp3"
+        }
+    },
+    "удобный": {
+        "word": "удобный",
+        "id": "quality_14",
+        "group": "quality",
+        "examples": [
+            "Стул удобный.",
+            "Туфли удобные."
+        ],
+        "opposite": "неудобный",
+        "comparative": "удобнее",
+        "superlative": "самый удобный",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_udobnyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_udobnyy_f.mp3"
+        }
+    },
+    "практичный": {
+        "word": "практичный",
+        "id": "quality_15",
+        "group": "quality",
+        "examples": [
+            "Сумка практичная.",
+            "Это очень практично."
+        ],
+        "opposite": "непрактичный",
+        "comparative": "практичнее",
+        "superlative": "самый практичный",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_praktichnyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_praktichnyy_f.mp3"
+        }
+    },
+    "старый": {
+        "word": "старый",
+        "id": "state_01",
+        "group": "state",
+        "examples": [
+            "Мой дедушка старый.",
+            "Машина старая."
+        ],
+        "opposite": "молодой",
+        "comparative": "старше",
+        "superlative": "самый старый",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_staryy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_staryy_f.mp3"
+        }
+    },
+    "молодой": {
+        "word": "молодой",
+        "id": "state_02",
+        "group": "state",
+        "examples": [
+            "Она ещё молодая.",
+            "Учитель молодой."
+        ],
+        "opposite": "старый",
+        "comparative": "моложе",
+        "superlative": "самый молодой",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_molodoy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_molodoy_f.mp3"
+        }
+    },
+    "новый": {
+        "word": "новый",
+        "id": "state_03",
+        "group": "state",
+        "examples": [
+            "У меня новый телефон.",
+            "Книга новая."
+        ],
+        "opposite": "старый",
+        "comparative": "новее",
+        "superlative": "самый новый",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_novyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_novyy_f.mp3"
+        }
+    },
+    "готовый": {
+        "word": "готовый",
+        "id": "state_04",
+        "group": "state",
+        "examples": [
+            "Я готов.",
+            "Еда готова."
+        ],
+        "opposite": "неготовый",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_gotovyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_gotovyy_f.mp3"
+        }
+    },
+    "сломанный": {
+        "word": "сломанный",
+        "id": "state_05",
+        "group": "state",
+        "examples": [
+            "Машина сломана.",
+            "Мой телефон сломан."
+        ],
+        "opposite": "целый",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_slomannyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_slomannyy_f.mp3"
+        }
+    },
+    "открытый": {
+        "word": "открытый",
+        "id": "state_06",
+        "group": "state",
+        "examples": [
+            "Магазин открыт.",
+            "Дверь открыта."
+        ],
+        "opposite": "закрытый",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_otkrytyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_otkrytyy_f.mp3"
+        }
+    },
+    "закрытый": {
+        "word": "закрытый",
+        "id": "state_07",
+        "group": "state",
+        "examples": [
+            "Магазин закрыт.",
+            "Дверь закрыта."
+        ],
+        "opposite": "открытый",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_zakrytyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_zakrytyy_f.mp3"
+        }
+    },
+    "свободный": {
+        "word": "свободный",
+        "id": "state_08",
+        "group": "state",
+        "examples": [
+            "Место свободное.",
+            "Сегодня я свободен."
+        ],
+        "opposite": "занятый",
+        "comparative": "свободнее",
+        "superlative": "самый свободный",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_svobodnyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_svobodnyy_f.mp3"
+        }
+    },
+    "занятый": {
+        "word": "занятый",
+        "id": "state_09",
+        "group": "state",
+        "examples": [
+            "Место занятое.",
+            "Туалет занят."
+        ],
+        "opposite": "свободный",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_zanyatyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_zanyatyy_f.mp3"
+        }
+    },
+    "полный": {
+        "word": "полный",
+        "id": "state_10",
+        "group": "state",
+        "examples": [
+            "Автобус полный.",
+            "Стакан полный."
+        ],
+        "opposite": "пустой",
+        "comparative": "полнее",
+        "superlative": "самый полный",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_polnyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_polnyy_f.mp3"
+        }
+    },
+    "пустой": {
+        "word": "пустой",
+        "id": "state_11",
+        "group": "state",
+        "examples": [
+            "Бутылка пустая.",
+            "Комната пустая."
+        ],
+        "opposite": "полный",
+        "comparative": "пустее",
+        "superlative": "самый пустой",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_pustoy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_pustoy_f.mp3"
+        }
+    },
+    "чистый": {
+        "word": "чистый",
+        "id": "state_12",
+        "group": "state",
+        "examples": [
+            "Комната чистая.",
+            "Руки чистые."
+        ],
+        "opposite": "грязный",
+        "comparative": "чище",
+        "superlative": "самый чистый",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_chistyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_chistyy_f.mp3"
+        }
+    },
+    "грязный": {
+        "word": "грязный",
+        "id": "state_13",
+        "group": "state",
+        "examples": [
+            "Туфли грязные.",
+            "Окно грязное."
+        ],
+        "opposite": "чистый",
+        "comparative": "грязнее",
+        "superlative": "самый грязный",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_gryaznyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_gryaznyy_f.mp3"
+        }
+    },
+    "женатый": {
+        "word": "женатый",
+        "id": "state_14",
+        "group": "state",
+        "examples": [
+            "Он женат.",
+            "Мои родители женаты."
+        ],
+        "opposite": "холостой",
+        "note": "für Frauen: 'замужем' (zamuzhem); Maskulin 'женатый'",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_zhenatyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_zhenatyy_f.mp3"
+        }
+    },
+    "холостой": {
+        "word": "холостой",
+        "id": "state_15",
+        "group": "state",
+        "examples": [
+            "Он ещё холостой.",
+            "Она незамужем."
+        ],
+        "opposite": "женатый",
+        "note": "für Frauen: 'незамужем' (nezamuzhem); Maskulin 'холостой'",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_kholostoy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_kholostoy_f.mp3"
+        }
+    },
+    "тёплый": {
+        "word": "тёплый",
+        "id": "senses_01",
+        "group": "senses",
+        "examples": [
+            "Вода тёплая.",
+            "Сегодня тепло."
+        ],
+        "opposite": "холодный",
+        "comparative": "теплее",
+        "superlative": "самый тёплый",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_tyoplyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_tyoplyy_f.mp3"
+        }
+    },
+    "холодный": {
+        "word": "холодный",
+        "id": "senses_02",
+        "group": "senses",
+        "examples": [
+            "Вода холодная.",
+            "Сегодня холодно."
+        ],
+        "opposite": "тёплый",
+        "comparative": "холоднее",
+        "superlative": "самый холодный",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_kholodnyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_kholodnyy_f.mp3"
+        }
+    },
+    "горячий": {
+        "word": "горячий",
+        "id": "senses_03",
+        "group": "senses",
+        "examples": [
+            "Чай горячий.",
+            "Сегодня очень жарко."
+        ],
+        "opposite": "холодный",
+        "comparative": "горячее",
+        "superlative": "самый горячий",
+        "note": "für Wetter 'жарко' (zhar'ko); 'горячий' für Speisen/Getränke",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_goryachiy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_goryachiy_f.mp3"
+        }
+    },
+    "прохладный": {
+        "word": "прохладный",
+        "id": "senses_04",
+        "group": "senses",
+        "examples": [
+            "Вода прохладная.",
+            "Сегодня прохладно."
+        ],
+        "opposite": "тёплый",
+        "comparative": "прохладнее",
+        "superlative": "самый прохладный",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_prokhladnyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_prokhladnyy_f.mp3"
+        }
+    },
+    "мокрый": {
+        "word": "мокрый",
+        "id": "senses_05",
+        "group": "senses",
+        "examples": [
+            "Улица мокрая.",
+            "Мои туфли мокрые."
+        ],
+        "opposite": "сухой",
+        "comparative": "мокрее",
+        "superlative": "самый мокрый",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_mokryy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_mokryy_f.mp3"
+        }
+    },
+    "сухой": {
+        "word": "сухой",
+        "id": "senses_06",
+        "group": "senses",
+        "examples": [
+            "Бельё сухое.",
+            "Погода сухая."
+        ],
+        "opposite": "мокрый",
+        "comparative": "суше",
+        "superlative": "самый сухой",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_sukhoy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_sukhoy_f.mp3"
+        }
+    },
+    "светлый": {
+        "word": "светлый",
+        "id": "senses_07",
+        "group": "senses",
+        "examples": [
+            "Комната светлая.",
+            "Уже светло."
+        ],
+        "opposite": "тёмный",
+        "comparative": "светлее",
+        "superlative": "самый светлый",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_svetlyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_svetlyy_f.mp3"
+        }
+    },
+    "тёмный": {
+        "word": "тёмный",
+        "id": "senses_08",
+        "group": "senses",
+        "examples": [
+            "Уже темно.",
+            "Комната тёмная."
+        ],
+        "opposite": "светлый",
+        "comparative": "темнее",
+        "superlative": "самый тёмный",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_tyomnyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_tyomnyy_f.mp3"
+        }
+    },
+    "громкий": {
+        "word": "громкий",
+        "id": "senses_09",
+        "group": "senses",
+        "examples": [
+            "Музыка громкая.",
+            "Дети громкие."
+        ],
+        "opposite": "тихий",
+        "comparative": "громче",
+        "superlative": "самый громкий",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_gromkiy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_gromkiy_f.mp3"
+        }
+    },
+    "тихий": {
+        "word": "тихий",
+        "id": "senses_10",
+        "group": "senses",
+        "examples": [
+            "Музыка тихая.",
+            "Пожалуйста, будь тихо!"
+        ],
+        "opposite": "громкий",
+        "comparative": "тише",
+        "superlative": "самый тихий",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_tikhiy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_tikhiy_f.mp3"
+        }
+    },
+    "здоровый": {
+        "word": "здоровый",
+        "id": "senses_11",
+        "group": "senses",
+        "examples": [
+            "Фрукты полезны.",
+            "Я здоров."
+        ],
+        "opposite": "больной",
+        "comparative": "здоровее",
+        "superlative": "самый здоровый",
+        "note": "für Lebensmittel eher 'полезный' (poleznyy = gesund/nützlich); 'здоровый' für Personen",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_zdorovyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_zdorovyy_f.mp3"
+        }
+    },
+    "больной": {
+        "word": "больной",
+        "id": "senses_12",
+        "group": "senses",
+        "examples": [
+            "Он больной.",
+            "Ребёнок больной."
+        ],
+        "opposite": "здоровый",
+        "comparative": "больнее",
+        "superlative": "самый больной",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_bolnoy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_bolnoy_f.mp3"
+        }
+    },
+    "голодный": {
+        "word": "голодный",
+        "id": "senses_13",
+        "group": "senses",
+        "examples": [
+            "Я голодный.",
+            "Ребёнок голодный."
+        ],
+        "opposite": "сытый",
+        "comparative": "голоднее",
+        "superlative": "самый голодный",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_golodnyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_golodnyy_f.mp3"
+        }
+    },
+    "жаждущий": {
+        "word": "жаждущий",
+        "id": "senses_14",
+        "group": "senses",
+        "examples": [
+            "Я хочу пить.",
+            "Собака хочет пить."
+        ],
+        "note": "natürlicher im Russischen: 'хотеть пить'; 'жаждущий' ist gehoben/formal",
+        "comparative": "жаждущее",
+        "superlative": "самый жаждущий",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_zhazhdushchiy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_zhazhdushchiy_f.mp3"
+        }
+    },
+    "усталый": {
+        "word": "усталый",
+        "id": "senses_15",
+        "group": "senses",
+        "examples": [
+            "Я очень устал.",
+            "Ребёнок устал."
+        ],
+        "opposite": "отдохнувший",
+        "comparative": "усталее",
+        "superlative": "самый усталый",
+        "note": "prädikativ meist kurz: 'устал/устала'",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_ustalyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_ustalyy_f.mp3"
+        }
+    },
+    "поздний": {
+        "word": "поздний",
+        "id": "feelings_01",
+        "group": "feelings",
+        "examples": [
+            "Уже поздно.",
+            "Я прихожу поздно."
+        ],
+        "opposite": "ранний",
+        "comparative": "позже",
+        "superlative": "самый поздний",
+        "note": "adverbiell meist 'поздно'",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_pozdniy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_pozdniy_f.mp3"
+        }
+    },
+    "ранний": {
+        "word": "ранний",
+        "id": "feelings_02",
+        "group": "feelings",
+        "examples": [
+            "Ещё рано.",
+            "Я встаю рано."
+        ],
+        "opposite": "поздний",
+        "comparative": "раньше",
+        "superlative": "самый ранний",
+        "note": "adverbiell meist 'рано'",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_ranniy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_ranniy_f.mp3"
+        }
+    },
+    "быстрый": {
+        "word": "быстрый",
+        "id": "feelings_03",
+        "group": "feelings",
+        "examples": [
+            "Машина быстрая.",
+            "Он бегает быстро."
+        ],
+        "opposite": "медленный",
+        "comparative": "быстрее",
+        "superlative": "самый быстрый",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_bystryy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_bystryy_f.mp3"
+        }
+    },
+    "медленный": {
+        "word": "медленный",
+        "id": "feelings_04",
+        "group": "feelings",
+        "examples": [
+            "Черепаха медленная.",
+            "Пожалуйста, говори медленно."
+        ],
+        "opposite": "быстрый",
+        "comparative": "медленнее",
+        "superlative": "самый медленный",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_medlennyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_medlennyy_f.mp3"
+        }
+    },
+    "дружелюбный": {
+        "word": "дружелюбный",
+        "id": "feelings_05",
+        "group": "feelings",
+        "examples": [
+            "Женщина дружелюбная.",
+            "Продавец дружелюбный."
+        ],
+        "opposite": "недружелюбный",
+        "comparative": "дружелюбнее",
+        "superlative": "самый дружелюбный",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_druzhelyubnyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_druzhelyubnyy_f.mp3"
+        }
+    },
+    "милый": {
+        "word": "милый",
+        "id": "feelings_06",
+        "group": "feelings",
+        "examples": [
+            "Сосед милый.",
+            "Это мило с твоей стороны."
+        ],
+        "opposite": "неприятный",
+        "comparative": "милее",
+        "superlative": "самый милый",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_milyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_milyy_f.mp3"
+        }
+    },
+    "смешной": {
+        "word": "смешной",
+        "id": "feelings_07",
+        "group": "feelings",
+        "examples": [
+            "Фильм смешной.",
+            "Он очень смешной."
+        ],
+        "opposite": "грустный",
+        "comparative": "смешнее",
+        "superlative": "самый смешной",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_smeshnoy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_smeshnoy_f.mp3"
+        }
+    },
+    "грустный": {
+        "word": "грустный",
+        "id": "feelings_08",
+        "group": "feelings",
+        "examples": [
+            "Она грустная.",
+            "Фильм грустный."
+        ],
+        "opposite": "счастливый",
+        "comparative": "грустнее",
+        "superlative": "самый грустный",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_grustnyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_grustnyy_f.mp3"
+        }
+    },
+    "счастливый": {
+        "word": "счастливый",
+        "id": "feelings_09",
+        "group": "feelings",
+        "examples": [
+            "Я счастлив.",
+            "Дети счастливые."
+        ],
+        "opposite": "грустный",
+        "comparative": "счастливее",
+        "superlative": "самый счастливый",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_schastlivyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_schastlivyy_f.mp3"
+        }
+    },
+    "злой": {
+        "word": "злой",
+        "id": "feelings_10",
+        "group": "feelings",
+        "examples": [
+            "Собака злая.",
+            "Не будь злым!"
+        ],
+        "opposite": "добрый",
+        "comparative": "злее",
+        "superlative": "самый злой",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_zloy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_zloy_f.mp3"
+        }
+    },
+    "спокойный": {
+        "word": "спокойный",
+        "id": "feelings_11",
+        "group": "feelings",
+        "examples": [
+            "Улица спокойная.",
+            "Пожалуйста, будь спокоен!"
+        ],
+        "opposite": "шумный",
+        "comparative": "спокойнее",
+        "superlative": "самый спокойный",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_spokoynyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_spokoynyy_f.mp3"
+        }
+    },
+    "вкусный": {
+        "word": "вкусный",
+        "id": "feelings_12",
+        "group": "feelings",
+        "examples": [
+            "Еда вкусная.",
+            "Торт вкусный."
+        ],
+        "comparative": "вкуснее",
+        "superlative": "самый вкусный",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_vkusnyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_vkusnyy_f.mp3"
+        }
+    },
+    "сладкий": {
+        "word": "сладкий",
+        "id": "feelings_13",
+        "group": "feelings",
+        "examples": [
+            "Торт сладкий.",
+            "Ребёнок сладкий."
+        ],
+        "opposite": "кислый",
+        "comparative": "слаще",
+        "superlative": "самый сладкий",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_sladkiy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_sladkiy_f.mp3"
+        }
+    },
+    "солёный": {
+        "word": "солёный",
+        "id": "feelings_14",
+        "group": "feelings",
+        "examples": [
+            "Суп солёный.",
+            "Чипсы солёные."
+        ],
+        "comparative": "солонее",
+        "superlative": "самый солёный",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_solyonyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_solyonyy_f.mp3"
+        }
+    },
+    "кислый": {
+        "word": "кислый",
+        "id": "feelings_15",
+        "group": "feelings",
+        "examples": [
+            "Лимон кислый.",
+            "Яблоко кислое."
+        ],
+        "opposite": "сладкий",
+        "comparative": "кислее",
+        "superlative": "самый кислый",
+        "audio": {
+            "male": "audio/ru/adjectives/ru_audio_kislyy_m.mp3",
+            "female": "audio/ru/adjectives/ru_audio_kislyy_f.mp3"
+        }
+    }
+}

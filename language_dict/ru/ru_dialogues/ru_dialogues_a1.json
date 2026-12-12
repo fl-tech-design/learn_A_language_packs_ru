@@ -1,0 +1,2059 @@
+{
+    "language": "ru",
+    "category": "dialogues",
+    "level": "a1",
+    "entries": [
+        {
+            "id": "greet_01",
+            "group": "greetings",
+            "title": "Неформальное приветствие",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Привет, как дела?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Хорошо, спасибо. А у тебя?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Тоже хорошо."
+                }
+            ],
+            "note": "Форма 'du'. 'Wie geht's?' — разговорное."
+        },
+        {
+            "id": "greet_02",
+            "group": "greetings",
+            "title": "Формальное приветствие",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Добрый день, госпожа Мюллер."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Добрый день, господин Шмидт. Как Вы поживаете?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Спасибо, хорошо."
+                }
+            ],
+            "note": "Форма 'Sie'. Формально: 'Frau/Herr + фамилия'."
+        },
+        {
+            "id": "greet_03",
+            "group": "greetings",
+            "title": "Утреннее приветствие",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Доброе утро!"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Доброе утро! Ты хорошо спал?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Да, спасибо."
+                }
+            ],
+            "note": "'Guten Morgen' — примерно до 11 часов."
+        },
+        {
+            "id": "greet_04",
+            "group": "greetings",
+            "title": "Вечернее приветствие",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Добрый вечер!"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Добрый вечер! Как прошёл Ваш день?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Долгий, но хороший."
+                }
+            ],
+            "note": "'Guten Abend' — примерно с 18 часов. Форма 'Sie' ('Ihr Tag')."
+        },
+        {
+            "id": "greet_05",
+            "group": "greetings",
+            "title": "Неформальное прощание",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Мне пора. Пока!"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Пока! До завтра!"
+                },
+                {
+                    "speaker": "A",
+                    "text": "До завтра!"
+                }
+            ],
+            "note": "'Tschüss' — неформально. 'Ich muss los' = мне нужно идти."
+        },
+        {
+            "id": "greet_06",
+            "group": "greetings",
+            "title": "Формальное прощание",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "До свидания, госпожа Вебер."
+                },
+                {
+                    "speaker": "B",
+                    "text": "До свидания, господин Кляйн. Хорошего дня!"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Спасибо, Вам тоже."
+                }
+            ],
+            "note": "'Auf Wiedersehen' — формально. 'Ihnen auch' = датив от 'Sie'."
+        },
+        {
+            "id": "greet_07",
+            "group": "greetings",
+            "title": "Спросить о самочувствии (формально)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Добрый день. Как Вы поживаете?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Спасибо, очень хорошо. А Вы?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Тоже хорошо, спасибо."
+                }
+            ],
+            "note": "Форма 'Sie'. 'Ihnen' = датив от 'Sie'."
+        },
+        {
+            "id": "greet_08",
+            "group": "greetings",
+            "title": "Спросить о самочувствии (неформально, честный ответ)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Привет, как ты?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Не очень. Я устал."
+                },
+                {
+                    "speaker": "A",
+                    "text": "О, мне жаль."
+                }
+            ],
+            "note": "Честный ответ в немецком допустим. 'Das tut mir leid' = выразить сочувствие."
+        },
+        {
+            "id": "greet_09",
+            "group": "greetings",
+            "title": "Прощание: до скорого",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "До скорого!"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Да, до скорого! Береги себя!"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Ты тоже!"
+                }
+            ],
+            "note": "'Mach's gut' = разговорное прощание. 'Du auch' относится к 'Mach's gut'."
+        },
+        {
+            "id": "greet_10",
+            "group": "greetings",
+            "title": "Хорошего дня",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Хорошего дня!"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Спасибо, взаимно!"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Пока!"
+                }
+            ],
+            "note": "Стандартная формула при уходе, в том числе в магазине. 'Gleichfalls' = взаимно / тебе тоже."
+        },
+        {
+            "id": "intro_01",
+            "group": "introductions",
+            "title": "Спросить имя (неформально)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Как тебя зовут?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Меня зовут Анна. А тебя?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Я Том."
+                }
+            ],
+            "note": "Форма 'du'. 'Ich heiße …' и 'Ich bin …' — обе употребительны."
+        },
+        {
+            "id": "intro_02",
+            "group": "introductions",
+            "title": "Спросить имя (формально)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Как Вас зовут?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Меня зовут Петер Браун."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Очень приятно, господин Браун."
+                }
+            ],
+            "note": "Форма 'Sie'. 'Freut mich' = приятно познакомиться."
+        },
+        {
+            "id": "intro_03",
+            "group": "introductions",
+            "title": "Откуда",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Откуда ты?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Я из Испании. А ты?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Из Германии."
+                }
+            ],
+            "note": "'kommen aus' + страна. Названия стран без артикля (aus Spanien, aus Deutschland)."
+        },
+        {
+            "id": "intro_04",
+            "group": "introductions",
+            "title": "Место жительства",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Где ты живёшь?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Я живу в Берлине. А ты?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Я тоже живу в Берлине!"
+                }
+            ],
+            "note": "'wohnen in' + датив (in Berlin, in München). Названия городов без артикля."
+        },
+        {
+            "id": "intro_05",
+            "group": "introductions",
+            "title": "Профессия (неформально)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Чем ты занимаешься?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Я учительница. А ты?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Я работаю в офисе."
+                }
+            ],
+            "note": "Профессия без артикля: 'Ich bin Lehrerin.' (не 'eine Lehrerin'). 'im Büro' = in + dem."
+        },
+        {
+            "id": "intro_06",
+            "group": "introductions",
+            "title": "Возраст",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Сколько тебе лет?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Мне 25 лет. А тебе?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Мне 30."
+                }
+            ],
+            "note": "'Ich bin 25 (Jahre alt).' — 'Jahre alt' необязательно. Число + 'Jahre' во множественном числе."
+        },
+        {
+            "id": "intro_07",
+            "group": "introductions",
+            "title": "Языки",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Какие языки ты знаешь?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Я говорю по-немецки и по-английски. Немного по-испански."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Здорово!"
+                }
+            ],
+            "note": "Языки с заглавной буквы (Deutsch, Englisch). 'ein bisschen' = немного."
+        },
+        {
+            "id": "intro_08",
+            "group": "introductions",
+            "title": "Формальное представление (происхождение, место жительства, профессия)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Откуда Вы, господин Йылмаз?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Я из Турции. Сейчас живу в Мюнхене."
+                },
+                {
+                    "speaker": "A",
+                    "text": "А чем Вы занимаетесь?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Я врач."
+                }
+            ],
+            "note": "Форма 'Sie'. 'aus der Türkei' — у немногих стран есть артикль (женский: die Türkei)."
+        },
+        {
+            "id": "intro_09",
+            "group": "introductions",
+            "title": "Представиться",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Разрешите представиться? Меня зовут Лиза."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Очень приятно. Я Марк."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Мне тоже очень приятно."
+                }
+            ],
+            "note": "'Darf ich mich vorstellen?' = формула представления. Возвратный глагол 'sich vorstellen'."
+        },
+        {
+            "id": "intro_10",
+            "group": "introductions",
+            "title": "Спросить фамилию и продиктовать по буквам",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Какая у тебя фамилия?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Моя фамилия Майер."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Как это пишется?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "M-E-I-E-R."
+                }
+            ],
+            "note": "'Wie schreibt man das?' = безличное 'man'. Называть буквы по одной."
+        },
+        {
+            "id": "talk_01",
+            "group": "small_talk",
+            "title": "Говорить о погоде",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Какая сегодня погода?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Солнечно и тепло."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Здорово! Я люблю солнце."
+                }
+            ],
+            "note": "Погода с 'es ist …'. 'die Sonne' = женский род."
+        },
+        {
+            "id": "talk_02",
+            "group": "small_talk",
+            "title": "Плохая погода",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Опять идёт дождь."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Да, и холодно."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Мне нужен зонт."
+                }
+            ],
+            "note": "'es regnet' = глагол погоды. 'einen Regenschirm' = аккузатив мужского рода."
+        },
+        {
+            "id": "talk_03",
+            "group": "small_talk",
+            "title": "Хобби (неформально)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Что ты делаешь в свободное время?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Я люблю читать и слушать музыку. А ты?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Я играю в футбол."
+                }
+            ],
+            "note": "'gern' = делать что-то с удовольствием. 'in meiner Freizeit' = in + датив женского рода."
+        },
+        {
+            "id": "talk_04",
+            "group": "small_talk",
+            "title": "Спорт",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Ты занимаешься спортом?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Да, я хожу на пробежку три раза в неделю."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Это много!"
+                }
+            ],
+            "note": "'Sport machen' / 'joggen gehen'. 'dreimal pro Woche' = частота."
+        },
+        {
+            "id": "talk_05",
+            "group": "small_talk",
+            "title": "Музыка",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Какую музыку ты любишь слушать?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Я люблю поп и рок."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Я тоже!"
+                }
+            ],
+            "note": "'Was für …' = какой вид. Музыкальные жанры без артикля (Pop, Rock)."
+        },
+        {
+            "id": "talk_06",
+            "group": "small_talk",
+            "title": "Выходные (неформально)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Что ты делаешь на выходных?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Я навещаю свою семью."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Хорошо. Хорошо провести время!"
+                }
+            ],
+            "note": "'am Wochenende' = an + dem. 'meine Familie' = притяжательное женского рода в аккузативе."
+        },
+        {
+            "id": "talk_07",
+            "group": "small_talk",
+            "title": "Семья",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "У тебя есть братья или сёстры?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Да, у меня есть брат и сестра."
+                },
+                {
+                    "speaker": "A",
+                    "text": "У меня нет братьев и сестёр."
+                }
+            ],
+            "note": "'einen Bruder' = аккузатив мужского рода, 'eine Schwester' = аккузатив женского рода. 'keine' = отрицательный артикль."
+        },
+        {
+            "id": "talk_08",
+            "group": "small_talk",
+            "title": "Говорить о работе (неформально)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Как прошёл твой день?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Утомительно. У меня было много дел."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Тогда отдохни!"
+                }
+            ],
+            "note": "'hatte' = претерит от 'haben'. 'sich ausruhen' = возвратный."
+        },
+        {
+            "id": "talk_09",
+            "group": "small_talk",
+            "title": "Путешествия",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Где ты был в отпуске?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Я был в Италии. Было здорово."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Здорово! Летом я поеду в Испанию."
+                }
+            ],
+            "note": "'war' = претерит от 'sein'. 'in Italien' vs. 'nach Spanien' — 'nach' для направления без артикля."
+        },
+        {
+            "id": "talk_10",
+            "group": "small_talk",
+            "title": "Формальная светская беседа (погода + выходные)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Доброе утро, госпожа Ланг. Хорошая сегодня погода, не правда ли?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Да, наконец-то! Как прошли Ваши выходные?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Очень хорошо, спасибо. А Ваши?"
+                }
+            ],
+            "note": "Форма 'Sie'. 'nicht wahr?' = вопрос-подтверждение. 'Ihres' = Ваши (притяжательное)."
+        },
+        {
+            "id": "shop_01",
+            "group": "shopping",
+            "title": "В булочной",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Доброе утро! Что желаете?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Я хотел бы три булочки."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Пожалуйста. Ещё что-нибудь?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Нет, спасибо. Это всё."
+                }
+            ],
+            "note": "'Ich hätte gern …' = вежливый заказ (конъюнктив II). 'Noch etwas?' = стандартный вопрос у прилавка."
+        },
+        {
+            "id": "shop_02",
+            "group": "shopping",
+            "title": "Спросить цену",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Сколько стоит хлеб?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Хлеб стоит два евро пятьдесят."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Спасибо, я возьму."
+                }
+            ],
+            "note": "'Was kostet …?' = спросить цену. Цены: 'zwei Euro fünfzig' (2,50 €)."
+        },
+        {
+            "id": "shop_03",
+            "group": "shopping",
+            "title": "В супермаркете: где найти …?",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Извините, где найти молоко?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Молоко там в глубине, слева."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Большое спасибо!"
+                }
+            ],
+            "note": "'wo finde ich …?' = вопрос ориентации. 'dort hinten, links' = указание направления."
+        },
+        {
+            "id": "shop_04",
+            "group": "shopping",
+            "title": "Выразить количество",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Мне нужен килограмм помидоров."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ещё что-нибудь?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Да, ещё полкило картофеля, пожалуйста."
+                }
+            ],
+            "note": "Количества: 'ein Kilo', 'ein halbes Kilo', 'ein Liter'. 'noch' = дополнительно."
+        },
+        {
+            "id": "shop_05",
+            "group": "shopping",
+            "title": "Размер в магазине",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "У Вас есть эта футболка размера M?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Да, вот. Примерочная там справа."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Спасибо!"
+                }
+            ],
+            "note": "'in Größe M' = размер одежды. 'die Umkleidekabine' = примерочная."
+        },
+        {
+            "id": "shop_06",
+            "group": "shopping",
+            "title": "Оплата: наличными или картой",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Вместе или отдельно?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Вместе, пожалуйста. Можно оплатить картой?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Да, конечно."
+                }
+            ],
+            "note": "Стандартный вопрос на кассе. 'mit Karte zahlen' vs. 'bar zahlen' (оплата наличными)."
+        },
+        {
+            "id": "shop_07",
+            "group": "shopping",
+            "title": "Чего-то нет / альтернатива",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "У Вас есть кола?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Нет, к сожалению. У нас только вода и сок."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Тогда я возьму воду."
+                }
+            ],
+            "note": "'leider nicht' = вежливое отрицание. 'Dann nehme ich …' = выбрать альтернативу."
+        },
+        {
+            "id": "shop_08",
+            "group": "shopping",
+            "title": "Обмен товара",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Можно это обменять?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Да, у Вас есть чек?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Да, вот пожалуйста."
+                }
+            ],
+            "note": "'umtauschen' = вернуть/обменять товар. 'der Kassenbon' = чек."
+        },
+        {
+            "id": "shop_09",
+            "group": "shopping",
+            "title": "Скидка / акция",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Это по акции?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Да, сегодня десять процентов скидки."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Отлично, тогда я возьму два."
+                }
+            ],
+            "note": "'im Angebot' = специальная цена. 'Rabatt' = скидка."
+        },
+        {
+            "id": "shop_10",
+            "group": "shopping",
+            "title": "Сдача",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Получается двенадцать евро восемьдесят."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Вот пятнадцать евро."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Спасибо, два евро двадцать сдачи."
+                }
+            ],
+            "note": "'Das macht …' = итоговая цена. 'zurück' = сдача."
+        },
+        {
+            "id": "rest_01",
+            "group": "restaurant_cafe",
+            "title": "Забронировать столик",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Добрый вечер. Я хотел бы забронировать столик."
+                },
+                {
+                    "speaker": "B",
+                    "text": "На сколько человек?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "На два человека, в семь часов."
+                }
+            ],
+            "note": "'möchte' = вежливое желание (конъюнктив II от 'mögen'). 'um sieben Uhr' = время."
+        },
+        {
+            "id": "rest_02",
+            "group": "restaurant_cafe",
+            "title": "Получить столик",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "У Вас ещё есть столик на двоих?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Да, там у окна."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Отлично, спасибо."
+                }
+            ],
+            "note": "'für zwei' = на двоих (человек опущено). 'am Fenster' = an + dem."
+        },
+        {
+            "id": "rest_03",
+            "group": "restaurant_cafe",
+            "title": "Заказать напиток",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Что желаете пить?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Я возьму воду, пожалуйста."
+                },
+                {
+                    "speaker": "A",
+                    "text": "С газом или без?"
+                }
+            ],
+            "note": "'Ich nehme …' = я заказываю. В немецком: 'mit/ohne Kohlensäure' (с газом/без газа)."
+        },
+        {
+            "id": "rest_04",
+            "group": "restaurant_cafe",
+            "title": "Заказать еду",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Я хотел бы суп и салат."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Пожалуйста. Желаете ещё что-нибудь?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Нет, спасибо. Это всё."
+                }
+            ],
+            "note": "'Ich hätte gern …' = вежливый заказ. 'die Suppe' (жен.), 'einen Salat' (муж. акк.)."
+        },
+        {
+            "id": "rest_05",
+            "group": "restaurant_cafe",
+            "title": "Спросить рекомендацию",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Что Вы посоветуете?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Рыба очень хорошая."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Тогда я возьму рыбу."
+                }
+            ],
+            "note": "'empfehlen' = рекомендовать. 'den Fisch' = аккузатив мужского рода (der → den)."
+        },
+        {
+            "id": "rest_06",
+            "group": "restaurant_cafe",
+            "title": "В кафе: кофе и торт",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Что желаете?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Кофе и кусок торта, пожалуйста."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Какой торт желаете?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Шоколадный."
+                }
+            ],
+            "note": "'ein Stück Kuchen' = кусок. 'Welchen Kuchen …?' = вопрос в аккузативе (welcher → welchen)."
+        },
+        {
+            "id": "rest_07",
+            "group": "restaurant_cafe",
+            "title": "Аллергия / непереносимость",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "У меня аллергия на орехи."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Не проблема. Этот торт без орехов."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Отлично, спасибо."
+                }
+            ],
+            "note": "'allergisch gegen + аккузатив'. 'ohne + аккузатив' (ohne Nüsse)."
+        },
+        {
+            "id": "rest_08",
+            "group": "restaurant_cafe",
+            "title": "Попросить счёт",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Извините, счёт, пожалуйста."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Вместе или отдельно?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Отдельно, пожалуйста."
+                }
+            ],
+            "note": "'die Rechnung' = счёт. 'Zusammen oder getrennt?' = платить вместе или отдельно."
+        },
+        {
+            "id": "rest_09",
+            "group": "restaurant_cafe",
+            "title": "Дать чаевые",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Получается восемнадцать евро."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Оставьте сдачу себе, спасибо."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Большое спасибо!"
+                }
+            ],
+            "note": "'Stimmt so' = сдача — это чаевые. Обычная фраза при оплате."
+        },
+        {
+            "id": "rest_10",
+            "group": "restaurant_cafe",
+            "title": "Жалоба / чего-то не хватает",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Извините, у меня нет ложки."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Ой, извините. Сейчас принесу."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Спасибо."
+                }
+            ],
+            "note": "'ich habe keinen …' = отрицание аккузатива мужского рода. 'Ich bringe sofort einen' = einer (Löffel опущено)."
+        },
+        {
+            "id": "dir_01",
+            "group": "directions_transport",
+            "title": "Спросить дорогу",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Извините, где вокзал?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Идите прямо, затем налево."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Спасибо!"
+                }
+            ],
+            "note": "'geradeaus', 'links', 'rechts' = указания пути. Императив с 'Sie': 'Gehen Sie …'."
+        },
+        {
+            "id": "dir_02",
+            "group": "directions_transport",
+            "title": "Дорога до остановки",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Как пройти до ближайшей остановки?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Идите вниз по улице, затем направо."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Это далеко?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Нет, всего пять минут."
+                }
+            ],
+            "note": "'zur' = zu + der (датив женского рода). 'hinunter' = вниз. 'weit' = расстояние."
+        },
+        {
+            "id": "dir_03",
+            "group": "directions_transport",
+            "title": "Спросить расстояние",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Как далеко до центра?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Около десяти минут пешком."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Хорошо, спасибо."
+                }
+            ],
+            "note": "'bis zum' = bis + zu + dem (датив муж./ср. рода). 'zu Fuß' = пешком."
+        },
+        {
+            "id": "dir_04",
+            "group": "directions_transport",
+            "title": "Купить билет (в автомате)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Я хотел бы билет до Мюнхена."
+                },
+                {
+                    "speaker": "B",
+                    "text": "В одну сторону или туда и обратно?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Туда и обратно, пожалуйста."
+                }
+            ],
+            "note": "'die Fahrkarte' = билет. 'einfach' = в одну сторону, 'hin und zurück' = туда и обратно."
+        },
+        {
+            "id": "dir_05",
+            "group": "directions_transport",
+            "title": "Спросить путь",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "С какого пути отправляется поезд?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "С третьего пути."
+                },
+                {
+                    "speaker": "A",
+                    "text": "А когда он отправляется?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Через десять минут."
+                }
+            ],
+            "note": "'von welchem Gleis' = датив мужского рода (welcher → welchem). 'fährt' = 3-е лицо от 'fahren'."
+        },
+        {
+            "id": "dir_06",
+            "group": "directions_transport",
+            "title": "Спросить о пересадке",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Мне нужно делать пересадку?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Да, на главном вокзале на линию 5."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Спасибо за информацию."
+                }
+            ],
+            "note": "'umsteigen' = отделяемый глагол (um + steigen). 'in die Linie 5' = аккузатив женского рода."
+        },
+        {
+            "id": "dir_07",
+            "group": "directions_transport",
+            "title": "В такси",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "В аэропорт, пожалуйста."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Пожалуйста. Сколько у Вас времени?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Полчаса, мой рейс в три."
+                }
+            ],
+            "note": "'zum' = zu + dem (датив). 'eine halbe Stunde' = 30 минут."
+        },
+        {
+            "id": "dir_08",
+            "group": "directions_transport",
+            "title": "Спросить про автобус",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Здесь идёт автобус до центра?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Да, автобус номер 12."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Где остановка?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Вон там впереди."
+                }
+            ],
+            "note": "'Fährt hier …?' = идёт ли автобус здесь? 'gleich dort vorne' = вон там впереди."
+        },
+        {
+            "id": "dir_09",
+            "group": "directions_transport",
+            "title": "Опоздание",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Поезд опаздывает на двадцать минут."
+                },
+                {
+                    "speaker": "B",
+                    "text": "О нет, тогда я опоздаю на пересадку."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Может быть, есть другой поезд."
+                }
+            ],
+            "note": "'Verspätung haben' = опаздывать. 'der Anschluss' = пересадка. 'vielleicht' = может быть."
+        },
+        {
+            "id": "dir_10",
+            "group": "directions_transport",
+            "title": "Спросить дорогу (вежливо, формально)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Извините, не могли бы Вы мне помочь?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Конечно, что Вы ищете?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Я ищу городскую библиотеку."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Она прямо за углом."
+                }
+            ],
+            "note": "'könnten Sie …?' = вежливая просьба (конъюнктив II). 'um die Ecke' = за углом."
+        },
+        {
+            "id": "appt_01",
+            "group": "appointments_time",
+            "title": "Записаться к врачу",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Добрый день. Я хотел бы записаться на приём."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Когда Вам удобно?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "В понедельник в десять, пожалуйста."
+                }
+            ],
+            "note": "'einen Termin machen' = записаться на приём. 'Wann passt es Ihnen?' = датив (Ihnen)."
+        },
+        {
+            "id": "appt_02",
+            "group": "appointments_time",
+            "title": "Приём у врача (помочь)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Мне нужен приём у врача."
+                },
+                {
+                    "speaker": "B",
+                    "text": "У Вас есть время в среду?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Да, во второй половине дня."
+                }
+            ],
+            "note": "'beim Arzt' = bei + dem (датив мужского рода). 'Zeit haben' = быть свободным."
+        },
+        {
+            "id": "appt_03",
+            "group": "appointments_time",
+            "title": "Перенести приём",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "К сожалению, я не смогу прийти на приём."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Не проблема. Когда Вы хотите прийти?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Можно перенести приём на пятницу?"
+                }
+            ],
+            "note": "'wahrnehmen' = посетить. 'verschieben auf + акк.' = перенести на другое время."
+        },
+        {
+            "id": "appt_04",
+            "group": "appointments_time",
+            "title": "Отменить приём",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Добрый день. К сожалению, я должен отменить свой приём."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Хотите новый приём?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Да, на следующей неделе, если возможно."
+                }
+            ],
+            "note": "'absagen' = отменить. 'nächste Woche' = на следующей неделе. 'wenn möglich' = если возможно."
+        },
+        {
+            "id": "appt_05",
+            "group": "appointments_time",
+            "title": "Спросить время",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Когда начинается курс?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "В девять утра."
+                },
+                {
+                    "speaker": "A",
+                    "text": "А сколько он длится?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Два часа."
+                }
+            ],
+            "note": "'Um wie viel Uhr?' = во сколько. 'dauern' = длиться. 'zwei Stunden' = два часа."
+        },
+        {
+            "id": "appt_06",
+            "group": "appointments_time",
+            "title": "Спросить дату",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Какое сегодня число?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Сегодня пятнадцатое мая."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Спасибо. А какой завтра день?"
+                }
+            ],
+            "note": "Дата: 'der fünfzehnte Mai' (порядковое с -te). 'Der wievielte?' = вопрос о дате."
+        },
+        {
+            "id": "appt_07",
+            "group": "appointments_time",
+            "title": "День недели / распорядок дня",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "У тебя есть время в субботу?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "В субботу я работаю. Но в воскресенье я свободен."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Тогда встретимся в воскресенье."
+                }
+            ],
+            "note": "'am Samstag' = an + dem (датив мужского рода). 'frei sein' = не иметь работы. 'sich treffen' = возвратный."
+        },
+        {
+            "id": "appt_08",
+            "group": "appointments_time",
+            "title": "Назначить встречу в офисе",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Можем назначить встречу на следующую неделю?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Пожалуйста. Вторник в четырнадцать?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Мне это подходит."
+                }
+            ],
+            "note": "'einen Termin für + акк.' = приём/встреча на время. 'Das passt mir gut' = датив (mir)."
+        },
+        {
+            "id": "appt_09",
+            "group": "appointments_time",
+            "title": "Опоздать",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Извините, я опаздываю."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Не проблема. Мы уже ждём."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Я буду через десять минут."
+                }
+            ],
+            "note": "'zu spät kommen' = опаздывать. 'in zehn Minuten' = через десять минут (будущее)."
+        },
+        {
+            "id": "appt_10",
+            "group": "appointments_time",
+            "title": "Формальная встреча (форма Sie)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "У Вас было бы время на следующей неделе для разговора?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Да, в четверг утром было бы хорошо."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Отлично. Я пришлю Вам письмо."
+                }
+            ],
+            "note": "'Hätten Sie …?' = вежливый вопрос (конъюнктив II). 'Donnerstagvormittag' = сложное слово времени. 'Ihnen' = датив."
+        },
+        {
+            "id": "inv_01",
+            "group": "invitations_plans",
+            "title": "Пригласить кого-то (неформально)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "У тебя есть время в пятницу?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Да, а что?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Я хотел бы пригласить тебя на ужин."
+                }
+            ],
+            "note": "'jemanden einladen' = пригласить кого-то. 'zum Essen' = zu + dem (датив среднего рода). 'dich' = аккузатив от 'du'."
+        },
+        {
+            "id": "inv_02",
+            "group": "invitations_plans",
+            "title": "Принять приглашение",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Ты придёшь завтра на праздник?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Да, с удовольствием! Когда начинается?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "В восемь у меня дома."
+                }
+            ],
+            "note": "'zur Party' = zu + der (датив женского рода). 'anfangen' = начинаться (отделяемый: fängt … an). 'bei mir zu Hause' = у меня дома."
+        },
+        {
+            "id": "inv_03",
+            "group": "invitations_plans",
+            "title": "Вежливо отклонить приглашение",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Хочешь пойти с нами?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Это мило, но, к сожалению, у меня нет времени."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Жаль. Может быть, в другой раз."
+                }
+            ],
+            "note": "'mitkommen' = идти с кем-то (отделяемый). Вежливый отказ: 'Das ist nett, aber …'. 'Schade' = выражение сожаления."
+        },
+        {
+            "id": "inv_04",
+            "group": "invitations_plans",
+            "title": "Сделать предложение",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Что мы будем делать на выходных?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Как насчёт поездки?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Хорошая идея! Куда поедем?"
+                }
+            ],
+            "note": "'Wie wäre es mit + датив?' = сделать предложение (конъюнктив II). 'der Ausflug' = экскурсия. 'Wohin?' = куда?"
+        },
+        {
+            "id": "inv_05",
+            "group": "invitations_plans",
+            "title": "Договориться о месте встречи",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Когда встретимся?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "В семь перед кинотеатром?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Хорошо, до встречи!"
+                }
+            ],
+            "note": "'sich treffen' = встретиться (возвратный). 'vor dem Kino' = vor + dem (датив среднего рода). 'bis dann' = до встречи."
+        },
+        {
+            "id": "inv_06",
+            "group": "invitations_plans",
+            "title": "Предложить альтернативу",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Пойдём в кино?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Сегодня нет. Может, лучше в ресторан?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Согласен!"
+                }
+            ],
+            "note": "'ins Kino' = in + das (акк. направление). 'Lieber …?' = предпочитать (сравн. степень от 'gern'). 'Einverstanden' = согласен."
+        },
+        {
+            "id": "inv_07",
+            "group": "invitations_plans",
+            "title": "Приглашение на день рождения",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "В субботу у меня день рождения. Ты придёшь?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Да, с большим удовольствием! Мне что-то принести?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Нет, спасибо. Просто приходи."
+                }
+            ],
+            "note": "'Geburtstag haben' = праздновать день рождения. 'Soll ich …?' = предложение с модальным глаголом. 'vorbeikommen' = зайти (отделяемый)."
+        },
+        {
+            "id": "inv_08",
+            "group": "invitations_plans",
+            "title": "Подтвердить встречу",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Итак, завтра в шесть?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Да, мне это подходит."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Отлично, до завтра."
+                }
+            ],
+            "note": "'Also, …?' = подтверждение. 'Das passt mir gut' = датив (mir)."
+        },
+        {
+            "id": "inv_09",
+            "group": "invitations_plans",
+            "title": "Отменить встречу (в последний момент)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Мне очень жаль, я должен отменить нашу встречу."
+                },
+                {
+                    "speaker": "B",
+                    "text": "О, что-то случилось?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Я заболел. Можем перенести?"
+                }
+            ],
+            "note": "'Es tut mir leid' = извинение. 'absagen' = отменить. 'verschieben' = перенести. 'es' = встреча (местоимение)."
+        },
+        {
+            "id": "inv_10",
+            "group": "invitations_plans",
+            "title": "Формальное приглашение (форма Sie)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Мы хотели бы пригласить Вас на наш праздник."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Большое спасибо! Я приду с большим удовольствием."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Мы очень рады. Праздник начинается в семь."
+                }
+            ],
+            "note": "Форма 'Sie'. 'Sie einladen' = аккузатив 'Sie'. 'Das freut uns' = аккузатив 'uns'. 'beginnen' = начинаться."
+        },
+        {
+            "id": "health_01",
+            "group": "health_doctor",
+            "title": "У врача: описать симптомы",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Что Вас беспокоит?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "У меня болит голова и температура."
+                },
+                {
+                    "speaker": "A",
+                    "text": "С каких пор у Вас это?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Уже два дня."
+                }
+            ],
+            "note": "'Was fehlt Ihnen?' = стандартный вопрос врача (датив). 'Seit wann?' = с каких пор? + датив."
+        },
+        {
+            "id": "health_02",
+            "group": "health_doctor",
+            "title": "Плохо себя чувствовать",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Я плохо себя чувствую."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Что с Вами?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Мне тошно, и я устал."
+                }
+            ],
+            "note": "'sich fühlen' = чувствовать себя (возвратный). 'Mir ist schlecht' = датив (mir) + 'ist schlecht' = мне тошно."
+        },
+        {
+            "id": "health_03",
+            "group": "health_doctor",
+            "title": "Боль в горле / простуда",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "У меня болит горло."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Откройте рот, пожалуйста."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Это серьёзно?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Нет, просто простуда."
+                }
+            ],
+            "note": "Части тела: 'der Hals', 'der Mund'. 'Öffnen Sie den Mund' = аккузатив мужского рода. 'die Erkältung' = простуда."
+        },
+        {
+            "id": "health_04",
+            "group": "health_doctor",
+            "title": "У врача: диагноз и рецепт",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "У Вас грипп."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Что мне делать?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Вам нужно лекарство. Вот рецепт."
+                }
+            ],
+            "note": "'die Grippe' = грипп. 'Was soll ich machen?' = что мне делать? 'das Rezept' = рецепт."
+        },
+        {
+            "id": "health_05",
+            "group": "health_doctor",
+            "title": "В аптеке",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Добрый день. У меня есть рецепт."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Минуточку, пожалуйста. Хотите что-нибудь от боли?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Да, пожалуйста."
+                }
+            ],
+            "note": "'etwas gegen + акк.' = что-то против (боли). 'die Schmerzen' = боли (мн. ч.). 'einen Moment' = минуточку (акк.)."
+        },
+        {
+            "id": "health_06",
+            "group": "health_doctor",
+            "title": "Экстренный случай: звонок 112",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Помогите! Мне нужен врач."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Что случилось?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Мой друг упал. Он не может встать."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Я сейчас вызову скорую."
+                }
+            ],
+            "note": "Экстренный номер 112 в Германии/ЕС. 'passieren' = случаться ('ist gefallen' = перфект). 'der Krankenwagen' = скорая помощь."
+        },
+        {
+            "id": "health_07",
+            "group": "health_doctor",
+            "title": "Аллергия у врача",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "У меня аллергия на пенициллин."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Спасибо за информацию. Я запишу."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Пожалуйста."
+                }
+            ],
+            "note": "'allergisch gegen + акк.' = аллергия на. 'notieren' = записывать."
+        },
+        {
+            "id": "health_08",
+            "group": "health_doctor",
+            "title": "Медицинская страховка",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "У Вас есть страховой полис?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Да, вот пожалуйста."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Спасибо. Пожалуйста, подождите в приёмной."
+                }
+            ],
+            "note": "'die Versichertenkarte' = страховой полис (мед. страховки). 'das Wartezimmer' = приёмная."
+        },
+        {
+            "id": "health_09",
+            "group": "health_doctor",
+            "title": "Больничный / нетрудоспособность",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Могу я получить больничный?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Да, на три дня. Вы должны оставаться дома."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Спасибо, доктор."
+                }
+            ],
+            "note": "'die Krankschreibung' = больничный лист (AU). 'zu Hause bleiben' = оставаться дома."
+        },
+        {
+            "id": "health_10",
+            "group": "health_doctor",
+            "title": "Приём у специалиста (формально)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Я хотел бы записаться к окулисту."
+                },
+                {
+                    "speaker": "B",
+                    "text": "У Вас есть направление?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Да, от моего терапевта."
+                }
+            ],
+            "note": "'der Augenarzt' = окулист. 'die Überweisung' = направление. 'der Hausarzt' = терапевт."
+        },
+        {
+            "id": "hous_01",
+            "group": "housing",
+            "title": "Поиск квартиры (объявление)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Добрый день. Я звоню по поводу квартиры."
+                },
+                {
+                    "speaker": "B",
+                    "text": "В квартире две комнаты и кухня."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Какая арендная плата?"
+                }
+            ],
+            "note": "'wegen + генитив' (wegen der Wohnung). 'die Miete' = арендная плата. 'Wie hoch ist …?' = какова …?"
+        },
+        {
+            "id": "hous_02",
+            "group": "housing",
+            "title": "Осмотр квартиры",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Когда я могу посмотреть квартиру?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "В четверг в пятнадцать часов."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Мне это подходит. До четверга!"
+                }
+            ],
+            "note": "'besichtigen' = осматривать (недвижимость). 'Das passt mir gut' = датив (mir)."
+        },
+        {
+            "id": "hous_03",
+            "group": "housing",
+            "title": "Спросить о дополнительных расходах",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Коммунальные расходы включены в аренду?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Нет, они оплачиваются отдельно."
+                },
+                {
+                    "speaker": "A",
+                    "text": "А сколько это примерно?"
+                }
+            ],
+            "note": "'die Nebenkosten' = коммунальные расходы (мн. ч.). 'enthalten sein' = быть включённым. 'extra' = отдельно."
+        },
+        {
+            "id": "hous_04",
+            "group": "housing",
+            "title": "Поприветствовать соседей",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Добрый день! Я Ваш новый сосед."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Здравствуйте! Добро пожаловать в дом. Меня зовут госпожа Бауэр."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Очень приятно. Я Йонас."
+                }
+            ],
+            "note": "'der Nachbar' = сосед. 'Willkommen im Haus' = добро пожаловать в дом. 'Freut mich' = приятно познакомиться."
+        },
+        {
+            "id": "hous_05",
+            "group": "housing",
+            "title": "Переезд: предложить помощь",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Тебе нужна помощь с переездом?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Да, с удовольствием. В субботу я переезжаю."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Отлично, я приду в девять."
+                }
+            ],
+            "note": "'beim Umzug' = bei + dem (датив мужского рода). 'umziehen' = переезжать (отделяемый: ziehe … um)."
+        },
+        {
+            "id": "hous_06",
+            "group": "housing",
+            "title": "Проблема в квартире: отопление",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Отопление не работает."
+                },
+                {
+                    "speaker": "B",
+                    "text": "С каких пор?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Со вчерашнего дня. Очень холодно."
+                }
+            ],
+            "note": "'die Heizung' = отопление. 'funktionieren' = работать. 'Seit wann?' + датив."
+        },
+        {
+            "id": "hous_07",
+            "group": "housing",
+            "title": "Позвонить арендодателю: ремонт",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Добрый день, это госпожа Кляйн. Окно в ванной сломано."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Хорошо, я пришлю мастера."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Когда он придёт?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Завтра утром."
+                }
+            ],
+            "note": "'der Vermieter' = арендодатель. 'kaputt' = сломанный. 'der Handwerker' = мастер."
+        },
+        {
+            "id": "hous_08",
+            "group": "housing",
+            "title": "Правила дома / мусор",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Где контейнер для мусора?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Во дворе, справа рядом с гаражом."
+                },
+                {
+                    "speaker": "A",
+                    "text": "Спасибо. А когда вывозят мусор?"
+                }
+            ],
+            "note": "'der Müllcontainer' = контейнер для мусора. 'im Hof' = in + dem (датив). 'abholen' = вывозить (отделяемый: wird … abgeholt)."
+        },
+        {
+            "id": "hous_09",
+            "group": "housing",
+            "title": "Договор аренды / залог",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Каков размер залога?"
+                },
+                {
+                    "speaker": "B",
+                    "text": "Три месячные арендные платы."
+                },
+                {
+                    "speaker": "A",
+                    "text": "А когда я подписываю договор?"
+                }
+            ],
+            "note": "'die Kaution' = залог. 'die Monatsmiete' = месячная арендная плата. 'unterschreiben' = подписывать."
+        },
+        {
+            "id": "hous_10",
+            "group": "housing",
+            "title": "Формально с арендодателем (форма Sie)",
+            "turns": [
+                {
+                    "speaker": "A",
+                    "text": "Добрый день, господин Вебер. У меня вопрос по квартире."
+                },
+                {
+                    "speaker": "B",
+                    "text": "Да, пожалуйста. Чем могу помочь?"
+                },
+                {
+                    "speaker": "A",
+                    "text": "Не могли бы Вы починить отопление?"
+                }
+            ],
+            "note": "Форма 'Sie'. 'eine Frage zur' = zu + der (датив женского рода). 'Was kann ich für Sie tun?' = стандартная формула обслуживания. 'reparieren lassen' = велеть починить (каузатив)."
+        }
+    ]
+}
