@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "version": "1.5.0",
+  "packs": [
+    {
+      "id": "ru_a1",
+      "lang": "ru",
+      "level": "a1",
+      "version": "1.5.0",
+      "url": "https://github.com/fl-tech-design/learn_A_language_packs_ru/releases/download/a1-v1.5.0/pack_ru_a1.zip",
+      "size_bytes": 90985002,
+      "sha256": "047cbee16b07f69925e95b949e2ba3ce7202286dc5621b94e4aba30357c9e742",
+      "min_app_version": "1.26.0",
+      "contents": [
+        "language_dict",
+        "audio"
+      ]
+    }
+  ]
+}
