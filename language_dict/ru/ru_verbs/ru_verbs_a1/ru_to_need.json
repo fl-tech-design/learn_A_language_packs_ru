@@ -58,7 +58,25 @@
         "audio/ru/verbs/ru_audio_to_need/audio_vy_nuzhdalis_f.mp3",
         "audio/ru/verbs/ru_audio_to_need/audio_oni_nuzhdalis_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_need/ex_mne_nuzhna_byla_pomoshch_m.mp3",
+        "audio/ru/verbs/ru_audio_to_need/ex_tebe_bylo_nuzhno_vremya_m.mp3",
+        "audio/ru/verbs/ru_audio_to_need/ex_emu_nuzhny_byli_dengi_m.mp3",
+        "audio/ru/verbs/ru_audio_to_need/ex_my_nuzhdalis_v_podderzhke_m.mp3",
+        "audio/ru/verbs/ru_audio_to_need/ex_vy_nuzhdalis_v_sovetakh_m.mp3",
+        "audio/ru/verbs/ru_audio_to_need/ex_im_byl_nuzhen_pokoy_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_need/ex_mne_nuzhna_byla_pomoshch_f.mp3",
+        "audio/ru/verbs/ru_audio_to_need/ex_tebe_bylo_nuzhno_vremya_f.mp3",
+        "audio/ru/verbs/ru_audio_to_need/ex_emu_nuzhny_byli_dengi_f.mp3",
+        "audio/ru/verbs/ru_audio_to_need/ex_my_nuzhdalis_v_podderzhke_f.mp3",
+        "audio/ru/verbs/ru_audio_to_need/ex_vy_nuzhdalis_v_sovetakh_f.mp3",
+        "audio/ru/verbs/ru_audio_to_need/ex_im_byl_nuzhen_pokoy_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/ru/verbs/ru_audio_to_need/audio_vy_nuzhdaetes_f.mp3",
         "audio/ru/verbs/ru_audio_to_need/audio_oni_nuzhdayutsya_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_need/ex_mne_nuzhna_pomoshch_m.mp3",
+        "audio/ru/verbs/ru_audio_to_need/ex_tebe_nuzhno_vremya_m.mp3",
+        "audio/ru/verbs/ru_audio_to_need/ex_emu_nuzhny_dengi_m.mp3",
+        "audio/ru/verbs/ru_audio_to_need/ex_my_nuzhdaemsya_v_podderzhke_m.mp3",
+        "audio/ru/verbs/ru_audio_to_need/ex_vam_nuzhny_sovety_m.mp3",
+        "audio/ru/verbs/ru_audio_to_need/ex_im_nuzhen_pokoy_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_need/ex_mne_nuzhna_pomoshch_f.mp3",
+        "audio/ru/verbs/ru_audio_to_need/ex_tebe_nuzhno_vremya_f.mp3",
+        "audio/ru/verbs/ru_audio_to_need/ex_emu_nuzhny_dengi_f.mp3",
+        "audio/ru/verbs/ru_audio_to_need/ex_my_nuzhdaemsya_v_podderzhke_f.mp3",
+        "audio/ru/verbs/ru_audio_to_need/ex_vam_nuzhny_sovety_f.mp3",
+        "audio/ru/verbs/ru_audio_to_need/ex_im_nuzhen_pokoy_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/ru/verbs/ru_audio_to_need/audio_vy_budete_nuzhdatsya_f.mp3",
         "audio/ru/verbs/ru_audio_to_need/audio_oni_budut_nuzhdatsya_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_need/ex_mne_ponadobitsya_pomoshch_m.mp3",
+        "audio/ru/verbs/ru_audio_to_need/ex_tebe_ponadobitsya_vremya_m.mp3",
+        "audio/ru/verbs/ru_audio_to_need/ex_emu_ponadobyatsya_dengi_m.mp3",
+        "audio/ru/verbs/ru_audio_to_need/ex_my_budem_nuzhdatsya_v_podderzhke_m.mp3",
+        "audio/ru/verbs/ru_audio_to_need/ex_vam_ponadobyatsya_sovety_m.mp3",
+        "audio/ru/verbs/ru_audio_to_need/ex_im_ponadobitsya_pokoy_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_need/ex_mne_ponadobitsya_pomoshch_f.mp3",
+        "audio/ru/verbs/ru_audio_to_need/ex_tebe_ponadobitsya_vremya_f.mp3",
+        "audio/ru/verbs/ru_audio_to_need/ex_emu_ponadobyatsya_dengi_f.mp3",
+        "audio/ru/verbs/ru_audio_to_need/ex_my_budem_nuzhdatsya_v_podderzhke_f.mp3",
+        "audio/ru/verbs/ru_audio_to_need/ex_vam_ponadobyatsya_sovety_f.mp3",
+        "audio/ru/verbs/ru_audio_to_need/ex_im_ponadobitsya_pokoy_f.mp3"
+      ]
+    }
   }
 }

@@ -58,7 +58,25 @@
         "audio/ru/verbs/ru_audio_to_understand/audio_vy_ponimali_f.mp3",
         "audio/ru/verbs/ru_audio_to_understand/audio_oni_ponimali_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_understand/ex_ya_ponyal_vopros_m.mp3",
+        "audio/ru/verbs/ru_audio_to_understand/ex_ty_ponyal_problemu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_understand/ex_on_ponyal_situatsiyu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_understand/ex_my_ponyali_plan_m.mp3",
+        "audio/ru/verbs/ru_audio_to_understand/ex_vy_ponyali_zadanie_m.mp3",
+        "audio/ru/verbs/ru_audio_to_understand/ex_oni_ponyali_pravila_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_understand/ex_ya_ponyal_vopros_f.mp3",
+        "audio/ru/verbs/ru_audio_to_understand/ex_ty_ponyal_problemu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_understand/ex_on_ponyal_situatsiyu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_understand/ex_my_ponyali_plan_f.mp3",
+        "audio/ru/verbs/ru_audio_to_understand/ex_vy_ponyali_zadanie_f.mp3",
+        "audio/ru/verbs/ru_audio_to_understand/ex_oni_ponyali_pravila_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/ru/verbs/ru_audio_to_understand/audio_vy_ponimaete_f.mp3",
         "audio/ru/verbs/ru_audio_to_understand/audio_oni_ponimayut_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_understand/ex_ya_ponimayu_vopros_m.mp3",
+        "audio/ru/verbs/ru_audio_to_understand/ex_ty_ponimaesh_problemu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_understand/ex_on_ponimaet_situatsiyu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_understand/ex_my_ponimaem_plan_m.mp3",
+        "audio/ru/verbs/ru_audio_to_understand/ex_vy_ponimaete_zadanie_m.mp3",
+        "audio/ru/verbs/ru_audio_to_understand/ex_oni_ponimayut_pravila_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_understand/ex_ya_ponimayu_vopros_f.mp3",
+        "audio/ru/verbs/ru_audio_to_understand/ex_ty_ponimaesh_problemu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_understand/ex_on_ponimaet_situatsiyu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_understand/ex_my_ponimaem_plan_f.mp3",
+        "audio/ru/verbs/ru_audio_to_understand/ex_vy_ponimaete_zadanie_f.mp3",
+        "audio/ru/verbs/ru_audio_to_understand/ex_oni_ponimayut_pravila_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/ru/verbs/ru_audio_to_understand/audio_vy_budete_ponimat_f.mp3",
         "audio/ru/verbs/ru_audio_to_understand/audio_oni_budut_ponimat_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_understand/ex_ya_poymu_vopros_m.mp3",
+        "audio/ru/verbs/ru_audio_to_understand/ex_ty_poymyosh_problemu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_understand/ex_on_poymyot_situatsiyu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_understand/ex_my_poymyom_plan_m.mp3",
+        "audio/ru/verbs/ru_audio_to_understand/ex_vy_poymyote_zadanie_m.mp3",
+        "audio/ru/verbs/ru_audio_to_understand/ex_oni_poymut_pravila_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_understand/ex_ya_poymu_vopros_f.mp3",
+        "audio/ru/verbs/ru_audio_to_understand/ex_ty_poymyosh_problemu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_understand/ex_on_poymyot_situatsiyu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_understand/ex_my_poymyom_plan_f.mp3",
+        "audio/ru/verbs/ru_audio_to_understand/ex_vy_poymyote_zadanie_f.mp3",
+        "audio/ru/verbs/ru_audio_to_understand/ex_oni_poymut_pravila_f.mp3"
+      ]
+    }
   }
 }

@@ -58,7 +58,25 @@
         "audio/ru/verbs/ru_audio_to_come/audio_vy_prishli_f.mp3",
         "audio/ru/verbs/ru_audio_to_come/audio_oni_prishli_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_come/ex_ya_prishyol_domoy_m.mp3",
+        "audio/ru/verbs/ru_audio_to_come/ex_ty_prishyol_pozdno_m.mp3",
+        "audio/ru/verbs/ru_audio_to_come/ex_on_prishyol_na_vecherinku_m.mp3",
+        "audio/ru/verbs/ru_audio_to_come/ex_my_prishli_vmeste_m.mp3",
+        "audio/ru/verbs/ru_audio_to_come/ex_vy_prishli_rano_m.mp3",
+        "audio/ru/verbs/ru_audio_to_come/ex_oni_prishli_na_vstrechu_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_come/ex_ya_prishyol_domoy_f.mp3",
+        "audio/ru/verbs/ru_audio_to_come/ex_ty_prishyol_pozdno_f.mp3",
+        "audio/ru/verbs/ru_audio_to_come/ex_on_prishyol_na_vecherinku_f.mp3",
+        "audio/ru/verbs/ru_audio_to_come/ex_my_prishli_vmeste_f.mp3",
+        "audio/ru/verbs/ru_audio_to_come/ex_vy_prishli_rano_f.mp3",
+        "audio/ru/verbs/ru_audio_to_come/ex_oni_prishli_na_vstrechu_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/ru/verbs/ru_audio_to_come/audio_vy_prikhodite_f.mp3",
         "audio/ru/verbs/ru_audio_to_come/audio_oni_prikhodyat_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_come/ex_ya_prikhozhu_domoy_m.mp3",
+        "audio/ru/verbs/ru_audio_to_come/ex_ty_prikhodish_pozdno_m.mp3",
+        "audio/ru/verbs/ru_audio_to_come/ex_on_prikhodit_na_vecherinku_m.mp3",
+        "audio/ru/verbs/ru_audio_to_come/ex_my_prikhodim_vmeste_m.mp3",
+        "audio/ru/verbs/ru_audio_to_come/ex_vy_prikhodite_rano_m.mp3",
+        "audio/ru/verbs/ru_audio_to_come/ex_oni_prikhodyat_na_vstrechu_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_come/ex_ya_prikhozhu_domoy_f.mp3",
+        "audio/ru/verbs/ru_audio_to_come/ex_ty_prikhodish_pozdno_f.mp3",
+        "audio/ru/verbs/ru_audio_to_come/ex_on_prikhodit_na_vecherinku_f.mp3",
+        "audio/ru/verbs/ru_audio_to_come/ex_my_prikhodim_vmeste_f.mp3",
+        "audio/ru/verbs/ru_audio_to_come/ex_vy_prikhodite_rano_f.mp3",
+        "audio/ru/verbs/ru_audio_to_come/ex_oni_prikhodyat_na_vstrechu_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/ru/verbs/ru_audio_to_come/audio_vy_pridyote_f.mp3",
         "audio/ru/verbs/ru_audio_to_come/audio_oni_pridut_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_come/ex_ya_pridu_domoy_m.mp3",
+        "audio/ru/verbs/ru_audio_to_come/ex_ty_pridyosh_pozdno_m.mp3",
+        "audio/ru/verbs/ru_audio_to_come/ex_on_pridyot_na_vecherinku_m.mp3",
+        "audio/ru/verbs/ru_audio_to_come/ex_my_pridyom_vmeste_m.mp3",
+        "audio/ru/verbs/ru_audio_to_come/ex_vy_pridyote_rano_m.mp3",
+        "audio/ru/verbs/ru_audio_to_come/ex_oni_pridut_na_vstrechu_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_come/ex_ya_pridu_domoy_f.mp3",
+        "audio/ru/verbs/ru_audio_to_come/ex_ty_pridyosh_pozdno_f.mp3",
+        "audio/ru/verbs/ru_audio_to_come/ex_on_pridyot_na_vecherinku_f.mp3",
+        "audio/ru/verbs/ru_audio_to_come/ex_my_pridyom_vmeste_f.mp3",
+        "audio/ru/verbs/ru_audio_to_come/ex_vy_pridyote_rano_f.mp3",
+        "audio/ru/verbs/ru_audio_to_come/ex_oni_pridut_na_vstrechu_f.mp3"
+      ]
+    }
   }
 }

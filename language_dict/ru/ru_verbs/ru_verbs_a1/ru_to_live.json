@@ -58,7 +58,25 @@
         "audio/ru/verbs/ru_audio_to_live/audio_vy_zhili_f.mp3",
         "audio/ru/verbs/ru_audio_to_live/audio_oni_zhili_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_live/ex_ya_zhil_v_berline_m.mp3",
+        "audio/ru/verbs/ru_audio_to_live/ex_ty_zhil_v_dome_m.mp3",
+        "audio/ru/verbs/ru_audio_to_live/ex_on_zhil_v_kvartire_m.mp3",
+        "audio/ru/verbs/ru_audio_to_live/ex_my_zhili_vmeste_m.mp3",
+        "audio/ru/verbs/ru_audio_to_live/ex_vy_zhili_v_gorode_m.mp3",
+        "audio/ru/verbs/ru_audio_to_live/ex_oni_zhili_v_derevne_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_live/ex_ya_zhil_v_berline_f.mp3",
+        "audio/ru/verbs/ru_audio_to_live/ex_ty_zhil_v_dome_f.mp3",
+        "audio/ru/verbs/ru_audio_to_live/ex_on_zhil_v_kvartire_f.mp3",
+        "audio/ru/verbs/ru_audio_to_live/ex_my_zhili_vmeste_f.mp3",
+        "audio/ru/verbs/ru_audio_to_live/ex_vy_zhili_v_gorode_f.mp3",
+        "audio/ru/verbs/ru_audio_to_live/ex_oni_zhili_v_derevne_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/ru/verbs/ru_audio_to_live/audio_vy_zhivyote_f.mp3",
         "audio/ru/verbs/ru_audio_to_live/audio_oni_zhivut_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_live/ex_ya_zhivu_v_berline_m.mp3",
+        "audio/ru/verbs/ru_audio_to_live/ex_ty_zhivyosh_v_dome_m.mp3",
+        "audio/ru/verbs/ru_audio_to_live/ex_on_zhivyot_v_kvartire_m.mp3",
+        "audio/ru/verbs/ru_audio_to_live/ex_my_zhivyom_vmeste_m.mp3",
+        "audio/ru/verbs/ru_audio_to_live/ex_vy_zhivyote_v_gorode_m.mp3",
+        "audio/ru/verbs/ru_audio_to_live/ex_oni_zhivut_v_derevne_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_live/ex_ya_zhivu_v_berline_f.mp3",
+        "audio/ru/verbs/ru_audio_to_live/ex_ty_zhivyosh_v_dome_f.mp3",
+        "audio/ru/verbs/ru_audio_to_live/ex_on_zhivyot_v_kvartire_f.mp3",
+        "audio/ru/verbs/ru_audio_to_live/ex_my_zhivyom_vmeste_f.mp3",
+        "audio/ru/verbs/ru_audio_to_live/ex_vy_zhivyote_v_gorode_f.mp3",
+        "audio/ru/verbs/ru_audio_to_live/ex_oni_zhivut_v_derevne_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/ru/verbs/ru_audio_to_live/audio_vy_budete_zhit_f.mp3",
         "audio/ru/verbs/ru_audio_to_live/audio_oni_budut_zhit_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_live/ex_ya_budu_zhit_v_berline_m.mp3",
+        "audio/ru/verbs/ru_audio_to_live/ex_ty_budesh_zhit_v_dome_m.mp3",
+        "audio/ru/verbs/ru_audio_to_live/ex_on_budet_zhit_v_kvartire_m.mp3",
+        "audio/ru/verbs/ru_audio_to_live/ex_my_budem_zhit_vmeste_m.mp3",
+        "audio/ru/verbs/ru_audio_to_live/ex_vy_budete_zhit_v_gorode_m.mp3",
+        "audio/ru/verbs/ru_audio_to_live/ex_oni_budut_zhit_v_derevne_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_live/ex_ya_budu_zhit_v_berline_f.mp3",
+        "audio/ru/verbs/ru_audio_to_live/ex_ty_budesh_zhit_v_dome_f.mp3",
+        "audio/ru/verbs/ru_audio_to_live/ex_on_budet_zhit_v_kvartire_f.mp3",
+        "audio/ru/verbs/ru_audio_to_live/ex_my_budem_zhit_vmeste_f.mp3",
+        "audio/ru/verbs/ru_audio_to_live/ex_vy_budete_zhit_v_gorode_f.mp3",
+        "audio/ru/verbs/ru_audio_to_live/ex_oni_budut_zhit_v_derevne_f.mp3"
+      ]
+    }
   }
 }

@@ -58,7 +58,25 @@
         "audio/ru/verbs/ru_audio_to_see/audio_vy_videli_f.mp3",
         "audio/ru/verbs/ru_audio_to_see/audio_oni_videli_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_see/ex_ya_posmotrel_film_m.mp3",
+        "audio/ru/verbs/ru_audio_to_see/ex_ty_uvidel_mashinu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_see/ex_on_uvidel_sobaku_m.mp3",
+        "audio/ru/verbs/ru_audio_to_see/ex_my_uvideli_dom_m.mp3",
+        "audio/ru/verbs/ru_audio_to_see/ex_vy_uvideli_derevo_m.mp3",
+        "audio/ru/verbs/ru_audio_to_see/ex_oni_uvideli_ptitsu_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_see/ex_ya_posmotrel_film_f.mp3",
+        "audio/ru/verbs/ru_audio_to_see/ex_ty_uvidel_mashinu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_see/ex_on_uvidel_sobaku_f.mp3",
+        "audio/ru/verbs/ru_audio_to_see/ex_my_uvideli_dom_f.mp3",
+        "audio/ru/verbs/ru_audio_to_see/ex_vy_uvideli_derevo_f.mp3",
+        "audio/ru/verbs/ru_audio_to_see/ex_oni_uvideli_ptitsu_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/ru/verbs/ru_audio_to_see/audio_vy_vidite_f.mp3",
         "audio/ru/verbs/ru_audio_to_see/audio_oni_vidyat_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_see/ex_ya_smotryu_film_m.mp3",
+        "audio/ru/verbs/ru_audio_to_see/ex_ty_vidish_mashinu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_see/ex_on_vidit_sobaku_m.mp3",
+        "audio/ru/verbs/ru_audio_to_see/ex_my_vidim_dom_m.mp3",
+        "audio/ru/verbs/ru_audio_to_see/ex_vy_vidite_derevo_m.mp3",
+        "audio/ru/verbs/ru_audio_to_see/ex_oni_vidyat_ptitsu_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_see/ex_ya_smotryu_film_f.mp3",
+        "audio/ru/verbs/ru_audio_to_see/ex_ty_vidish_mashinu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_see/ex_on_vidit_sobaku_f.mp3",
+        "audio/ru/verbs/ru_audio_to_see/ex_my_vidim_dom_f.mp3",
+        "audio/ru/verbs/ru_audio_to_see/ex_vy_vidite_derevo_f.mp3",
+        "audio/ru/verbs/ru_audio_to_see/ex_oni_vidyat_ptitsu_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/ru/verbs/ru_audio_to_see/audio_vy_budete_videt_f.mp3",
         "audio/ru/verbs/ru_audio_to_see/audio_oni_budut_videt_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_see/ex_ya_posmotryu_film_m.mp3",
+        "audio/ru/verbs/ru_audio_to_see/ex_ty_uvidish_mashinu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_see/ex_on_uvidit_sobaku_m.mp3",
+        "audio/ru/verbs/ru_audio_to_see/ex_my_uvidim_dom_m.mp3",
+        "audio/ru/verbs/ru_audio_to_see/ex_vy_uvidite_derevo_m.mp3",
+        "audio/ru/verbs/ru_audio_to_see/ex_oni_uvidyat_ptitsu_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_see/ex_ya_posmotryu_film_f.mp3",
+        "audio/ru/verbs/ru_audio_to_see/ex_ty_uvidish_mashinu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_see/ex_on_uvidit_sobaku_f.mp3",
+        "audio/ru/verbs/ru_audio_to_see/ex_my_uvidim_dom_f.mp3",
+        "audio/ru/verbs/ru_audio_to_see/ex_vy_uvidite_derevo_f.mp3",
+        "audio/ru/verbs/ru_audio_to_see/ex_oni_uvidyat_ptitsu_f.mp3"
+      ]
+    }
   }
 }

@@ -58,7 +58,25 @@
         "audio/ru/verbs/ru_audio_to_have/audio_vy_imeli_f.mp3",
         "audio/ru/verbs/ru_audio_to_have/audio_oni_imeli_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_have/ex_u_menya_byla_sobaka_m.mp3",
+        "audio/ru/verbs/ru_audio_to_have/ex_u_tebya_byla_mashina_m.mp3",
+        "audio/ru/verbs/ru_audio_to_have/ex_u_nego_byla_kniga_m.mp3",
+        "audio/ru/verbs/ru_audio_to_have/ex_u_nas_bylo_vremya_m.mp3",
+        "audio/ru/verbs/ru_audio_to_have/ex_vam_bylo_veselo_m.mp3",
+        "audio/ru/verbs/ru_audio_to_have/ex_u_nikh_byl_dom_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_have/ex_u_menya_byla_sobaka_f.mp3",
+        "audio/ru/verbs/ru_audio_to_have/ex_u_tebya_byla_mashina_f.mp3",
+        "audio/ru/verbs/ru_audio_to_have/ex_u_nego_byla_kniga_f.mp3",
+        "audio/ru/verbs/ru_audio_to_have/ex_u_nas_bylo_vremya_f.mp3",
+        "audio/ru/verbs/ru_audio_to_have/ex_vam_bylo_veselo_f.mp3",
+        "audio/ru/verbs/ru_audio_to_have/ex_u_nikh_byl_dom_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/ru/verbs/ru_audio_to_have/audio_vy_imeete_f.mp3",
         "audio/ru/verbs/ru_audio_to_have/audio_oni_imeyut_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_have/ex_u_menya_est_koshka_m.mp3",
+        "audio/ru/verbs/ru_audio_to_have/ex_u_tebya_est_ruchka_m.mp3",
+        "audio/ru/verbs/ru_audio_to_have/ex_u_nego_est_velosiped_m.mp3",
+        "audio/ru/verbs/ru_audio_to_have/ex_u_nas_est_vremya_m.mp3",
+        "audio/ru/verbs/ru_audio_to_have/ex_vam_veselo_m.mp3",
+        "audio/ru/verbs/ru_audio_to_have/ex_u_nikh_est_dom_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_have/ex_u_menya_est_koshka_f.mp3",
+        "audio/ru/verbs/ru_audio_to_have/ex_u_tebya_est_ruchka_f.mp3",
+        "audio/ru/verbs/ru_audio_to_have/ex_u_nego_est_velosiped_f.mp3",
+        "audio/ru/verbs/ru_audio_to_have/ex_u_nas_est_vremya_f.mp3",
+        "audio/ru/verbs/ru_audio_to_have/ex_vam_veselo_f.mp3",
+        "audio/ru/verbs/ru_audio_to_have/ex_u_nikh_est_dom_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/ru/verbs/ru_audio_to_have/audio_vy_budete_imet_f.mp3",
         "audio/ru/verbs/ru_audio_to_have/audio_oni_budut_imet_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_have/ex_u_menya_budet_mashina_m.mp3",
+        "audio/ru/verbs/ru_audio_to_have/ex_u_tebya_budet_vremya_m.mp3",
+        "audio/ru/verbs/ru_audio_to_have/ex_u_nego_budet_velosiped_m.mp3",
+        "audio/ru/verbs/ru_audio_to_have/ex_nam_budet_veselo_m.mp3",
+        "audio/ru/verbs/ru_audio_to_have/ex_u_vas_budet_dom_m.mp3",
+        "audio/ru/verbs/ru_audio_to_have/ex_u_nikh_budet_vremya_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_have/ex_u_menya_budet_mashina_f.mp3",
+        "audio/ru/verbs/ru_audio_to_have/ex_u_tebya_budet_vremya_f.mp3",
+        "audio/ru/verbs/ru_audio_to_have/ex_u_nego_budet_velosiped_f.mp3",
+        "audio/ru/verbs/ru_audio_to_have/ex_nam_budet_veselo_f.mp3",
+        "audio/ru/verbs/ru_audio_to_have/ex_u_vas_budet_dom_f.mp3",
+        "audio/ru/verbs/ru_audio_to_have/ex_u_nikh_budet_vremya_f.mp3"
+      ]
+    }
   }
 }

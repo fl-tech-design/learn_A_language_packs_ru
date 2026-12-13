@@ -58,7 +58,25 @@
         "audio/ru/verbs/ru_audio_to_begin/audio_vy_nachinali_f.mp3",
         "audio/ru/verbs/ru_audio_to_begin/audio_oni_nachinali_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_begin/ex_ya_nachinal_proekt_m.mp3",
+        "audio/ru/verbs/ru_audio_to_begin/ex_ty_nachinal_sobranie_m.mp3",
+        "audio/ru/verbs/ru_audio_to_begin/ex_on_nachinal_gonku_m.mp3",
+        "audio/ru/verbs/ru_audio_to_begin/ex_my_nachinali_vecherinku_m.mp3",
+        "audio/ru/verbs/ru_audio_to_begin/ex_vy_nachinali_igru_m.mp3",
+        "audio/ru/verbs/ru_audio_to_begin/ex_oni_nachinali_kontsert_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_begin/ex_ya_nachinal_proekt_f.mp3",
+        "audio/ru/verbs/ru_audio_to_begin/ex_ty_nachinal_sobranie_f.mp3",
+        "audio/ru/verbs/ru_audio_to_begin/ex_on_nachinal_gonku_f.mp3",
+        "audio/ru/verbs/ru_audio_to_begin/ex_my_nachinali_vecherinku_f.mp3",
+        "audio/ru/verbs/ru_audio_to_begin/ex_vy_nachinali_igru_f.mp3",
+        "audio/ru/verbs/ru_audio_to_begin/ex_oni_nachinali_kontsert_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/ru/verbs/ru_audio_to_begin/audio_vy_nachinaete_f.mp3",
         "audio/ru/verbs/ru_audio_to_begin/audio_oni_nachinayut_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_begin/ex_ya_nachinayu_proekt_m.mp3",
+        "audio/ru/verbs/ru_audio_to_begin/ex_ty_nachinaesh_sobranie_m.mp3",
+        "audio/ru/verbs/ru_audio_to_begin/ex_on_nachinaet_gonku_m.mp3",
+        "audio/ru/verbs/ru_audio_to_begin/ex_my_nachinaem_vecherinku_m.mp3",
+        "audio/ru/verbs/ru_audio_to_begin/ex_vy_nachinaete_igru_m.mp3",
+        "audio/ru/verbs/ru_audio_to_begin/ex_oni_nachinayut_kontsert_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_begin/ex_ya_nachinayu_proekt_f.mp3",
+        "audio/ru/verbs/ru_audio_to_begin/ex_ty_nachinaesh_sobranie_f.mp3",
+        "audio/ru/verbs/ru_audio_to_begin/ex_on_nachinaet_gonku_f.mp3",
+        "audio/ru/verbs/ru_audio_to_begin/ex_my_nachinaem_vecherinku_f.mp3",
+        "audio/ru/verbs/ru_audio_to_begin/ex_vy_nachinaete_igru_f.mp3",
+        "audio/ru/verbs/ru_audio_to_begin/ex_oni_nachinayut_kontsert_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/ru/verbs/ru_audio_to_begin/audio_vy_nachnyote_f.mp3",
         "audio/ru/verbs/ru_audio_to_begin/audio_oni_nachnut_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_begin/ex_ya_nachnu_proekt_m.mp3",
+        "audio/ru/verbs/ru_audio_to_begin/ex_ty_nachnyosh_sobranie_m.mp3",
+        "audio/ru/verbs/ru_audio_to_begin/ex_on_nachnyot_gonku_m.mp3",
+        "audio/ru/verbs/ru_audio_to_begin/ex_my_nachnyom_vecherinku_m.mp3",
+        "audio/ru/verbs/ru_audio_to_begin/ex_vy_nachnyote_igru_m.mp3",
+        "audio/ru/verbs/ru_audio_to_begin/ex_oni_nachnut_kontsert_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_begin/ex_ya_nachnu_proekt_f.mp3",
+        "audio/ru/verbs/ru_audio_to_begin/ex_ty_nachnyosh_sobranie_f.mp3",
+        "audio/ru/verbs/ru_audio_to_begin/ex_on_nachnyot_gonku_f.mp3",
+        "audio/ru/verbs/ru_audio_to_begin/ex_my_nachnyom_vecherinku_f.mp3",
+        "audio/ru/verbs/ru_audio_to_begin/ex_vy_nachnyote_igru_f.mp3",
+        "audio/ru/verbs/ru_audio_to_begin/ex_oni_nachnut_kontsert_f.mp3"
+      ]
+    }
   }
 }

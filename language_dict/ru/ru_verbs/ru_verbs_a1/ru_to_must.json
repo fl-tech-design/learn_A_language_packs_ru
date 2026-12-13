@@ -58,7 +58,25 @@
         "audio/ru/verbs/ru_audio_to_must/audio_vy_dolzhny_byli_f.mp3",
         "audio/ru/verbs/ru_audio_to_must/audio_oni_dolzhny_byli_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_must/ex_mne_prishlos_rabotat_m.mp3",
+        "audio/ru/verbs/ru_audio_to_must/ex_tebe_prishlos_uchitsya_m.mp3",
+        "audio/ru/verbs/ru_audio_to_must/ex_emu_prishlos_uyti_m.mp3",
+        "audio/ru/verbs/ru_audio_to_must/ex_nam_prishlos_zhdat_m.mp3",
+        "audio/ru/verbs/ru_audio_to_must/ex_vam_prishlos_pomoch_m.mp3",
+        "audio/ru/verbs/ru_audio_to_must/ex_im_prishlos_ostatsya_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_must/ex_mne_prishlos_rabotat_f.mp3",
+        "audio/ru/verbs/ru_audio_to_must/ex_tebe_prishlos_uchitsya_f.mp3",
+        "audio/ru/verbs/ru_audio_to_must/ex_emu_prishlos_uyti_f.mp3",
+        "audio/ru/verbs/ru_audio_to_must/ex_nam_prishlos_zhdat_f.mp3",
+        "audio/ru/verbs/ru_audio_to_must/ex_vam_prishlos_pomoch_f.mp3",
+        "audio/ru/verbs/ru_audio_to_must/ex_im_prishlos_ostatsya_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/ru/verbs/ru_audio_to_must/audio_vy_dolzhny_f.mp3",
         "audio/ru/verbs/ru_audio_to_must/audio_oni_dolzhny_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_must/ex_ya_dolzhen_rabotat_m.mp3",
+        "audio/ru/verbs/ru_audio_to_must/ex_ty_dolzhen_uchitsya_m.mp3",
+        "audio/ru/verbs/ru_audio_to_must/ex_on_dolzhen_uyti_m.mp3",
+        "audio/ru/verbs/ru_audio_to_must/ex_my_dolzhny_zhdat_m.mp3",
+        "audio/ru/verbs/ru_audio_to_must/ex_vy_dolzhny_pomoch_m.mp3",
+        "audio/ru/verbs/ru_audio_to_must/ex_oni_dolzhny_ostatsya_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_must/ex_ya_dolzhen_rabotat_f.mp3",
+        "audio/ru/verbs/ru_audio_to_must/ex_ty_dolzhen_uchitsya_f.mp3",
+        "audio/ru/verbs/ru_audio_to_must/ex_on_dolzhen_uyti_f.mp3",
+        "audio/ru/verbs/ru_audio_to_must/ex_my_dolzhny_zhdat_f.mp3",
+        "audio/ru/verbs/ru_audio_to_must/ex_vy_dolzhny_pomoch_f.mp3",
+        "audio/ru/verbs/ru_audio_to_must/ex_oni_dolzhny_ostatsya_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/ru/verbs/ru_audio_to_must/audio_vy_dolzhny_budete_f.mp3",
         "audio/ru/verbs/ru_audio_to_must/audio_oni_dolzhny_budut_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_must/ex_mne_pridyotsya_rabotat_m.mp3",
+        "audio/ru/verbs/ru_audio_to_must/ex_tebe_pridyotsya_uchitsya_m.mp3",
+        "audio/ru/verbs/ru_audio_to_must/ex_emu_pridyotsya_uyti_m.mp3",
+        "audio/ru/verbs/ru_audio_to_must/ex_nam_pridyotsya_zhdat_m.mp3",
+        "audio/ru/verbs/ru_audio_to_must/ex_vam_pridyotsya_pomoch_m.mp3",
+        "audio/ru/verbs/ru_audio_to_must/ex_im_pridyotsya_ostatsya_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_must/ex_mne_pridyotsya_rabotat_f.mp3",
+        "audio/ru/verbs/ru_audio_to_must/ex_tebe_pridyotsya_uchitsya_f.mp3",
+        "audio/ru/verbs/ru_audio_to_must/ex_emu_pridyotsya_uyti_f.mp3",
+        "audio/ru/verbs/ru_audio_to_must/ex_nam_pridyotsya_zhdat_f.mp3",
+        "audio/ru/verbs/ru_audio_to_must/ex_vam_pridyotsya_pomoch_f.mp3",
+        "audio/ru/verbs/ru_audio_to_must/ex_im_pridyotsya_ostatsya_f.mp3"
+      ]
+    }
   }
 }

@@ -58,7 +58,25 @@
         "audio/ru/verbs/ru_audio_to_make/audio_vy_delali_f.mp3",
         "audio/ru/verbs/ru_audio_to_make/audio_oni_delali_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_make/ex_ya_ispyok_pirog_m.mp3",
+        "audio/ru/verbs/ru_audio_to_make/ex_ty_prigotovil_kofe_m.mp3",
+        "audio/ru/verbs/ru_audio_to_make/ex_on_prigotovil_uzhin_m.mp3",
+        "audio/ru/verbs/ru_audio_to_make/ex_my_sostavili_plan_m.mp3",
+        "audio/ru/verbs/ru_audio_to_make/ex_vy_dopustili_oshibku_m.mp3",
+        "audio/ru/verbs/ru_audio_to_make/ex_oni_snyali_film_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_make/ex_ya_ispyok_pirog_f.mp3",
+        "audio/ru/verbs/ru_audio_to_make/ex_ty_prigotovil_kofe_f.mp3",
+        "audio/ru/verbs/ru_audio_to_make/ex_on_prigotovil_uzhin_f.mp3",
+        "audio/ru/verbs/ru_audio_to_make/ex_my_sostavili_plan_f.mp3",
+        "audio/ru/verbs/ru_audio_to_make/ex_vy_dopustili_oshibku_f.mp3",
+        "audio/ru/verbs/ru_audio_to_make/ex_oni_snyali_film_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/ru/verbs/ru_audio_to_make/audio_vy_delaete_f.mp3",
         "audio/ru/verbs/ru_audio_to_make/audio_oni_delayut_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_make/ex_ya_gotovlyu_kofe_m.mp3",
+        "audio/ru/verbs/ru_audio_to_make/ex_ty_gotovish_uzhin_m.mp3",
+        "audio/ru/verbs/ru_audio_to_make/ex_on_sostavlyaet_plan_m.mp3",
+        "audio/ru/verbs/ru_audio_to_make/ex_my_snimaem_film_m.mp3",
+        "audio/ru/verbs/ru_audio_to_make/ex_vy_dopuskaete_oshibku_m.mp3",
+        "audio/ru/verbs/ru_audio_to_make/ex_oni_gotovyat_kofe_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_make/ex_ya_gotovlyu_kofe_f.mp3",
+        "audio/ru/verbs/ru_audio_to_make/ex_ty_gotovish_uzhin_f.mp3",
+        "audio/ru/verbs/ru_audio_to_make/ex_on_sostavlyaet_plan_f.mp3",
+        "audio/ru/verbs/ru_audio_to_make/ex_my_snimaem_film_f.mp3",
+        "audio/ru/verbs/ru_audio_to_make/ex_vy_dopuskaete_oshibku_f.mp3",
+        "audio/ru/verbs/ru_audio_to_make/ex_oni_gotovyat_kofe_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/ru/verbs/ru_audio_to_make/audio_vy_budete_delat_f.mp3",
         "audio/ru/verbs/ru_audio_to_make/audio_oni_budut_delat_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_make/ex_ya_ispeku_pirog_m.mp3",
+        "audio/ru/verbs/ru_audio_to_make/ex_ty_prigotovish_kofe_m.mp3",
+        "audio/ru/verbs/ru_audio_to_make/ex_on_prigotovit_uzhin_m.mp3",
+        "audio/ru/verbs/ru_audio_to_make/ex_my_sostavim_plan_m.mp3",
+        "audio/ru/verbs/ru_audio_to_make/ex_vy_dopustite_oshibku_m.mp3",
+        "audio/ru/verbs/ru_audio_to_make/ex_oni_snimut_film_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_make/ex_ya_ispeku_pirog_f.mp3",
+        "audio/ru/verbs/ru_audio_to_make/ex_ty_prigotovish_kofe_f.mp3",
+        "audio/ru/verbs/ru_audio_to_make/ex_on_prigotovit_uzhin_f.mp3",
+        "audio/ru/verbs/ru_audio_to_make/ex_my_sostavim_plan_f.mp3",
+        "audio/ru/verbs/ru_audio_to_make/ex_vy_dopustite_oshibku_f.mp3",
+        "audio/ru/verbs/ru_audio_to_make/ex_oni_snimut_film_f.mp3"
+      ]
+    }
   }
 }

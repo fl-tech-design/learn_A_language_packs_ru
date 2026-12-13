@@ -58,7 +58,25 @@
         "audio/ru/verbs/ru_audio_to_buy/audio_vy_pokupali_f.mp3",
         "audio/ru/verbs/ru_audio_to_buy/audio_oni_pokupali_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_buy/ex_ya_pokupal_khleb_m.mp3",
+        "audio/ru/verbs/ru_audio_to_buy/ex_ty_pokupal_knigu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_buy/ex_on_pokupal_mashinu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_buy/ex_my_pokupali_edu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_buy/ex_vy_pokupali_odezhdu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_buy/ex_oni_pokupali_dom_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_buy/ex_ya_pokupal_khleb_f.mp3",
+        "audio/ru/verbs/ru_audio_to_buy/ex_ty_pokupal_knigu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_buy/ex_on_pokupal_mashinu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_buy/ex_my_pokupali_edu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_buy/ex_vy_pokupali_odezhdu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_buy/ex_oni_pokupali_dom_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/ru/verbs/ru_audio_to_buy/audio_vy_pokupaete_f.mp3",
         "audio/ru/verbs/ru_audio_to_buy/audio_oni_pokupayut_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_buy/ex_ya_pokupayu_khleb_m.mp3",
+        "audio/ru/verbs/ru_audio_to_buy/ex_ty_pokupaesh_knigu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_buy/ex_on_pokupaet_mashinu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_buy/ex_my_pokupaem_edu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_buy/ex_vy_pokupaete_odezhdu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_buy/ex_oni_pokupayut_dom_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_buy/ex_ya_pokupayu_khleb_f.mp3",
+        "audio/ru/verbs/ru_audio_to_buy/ex_ty_pokupaesh_knigu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_buy/ex_on_pokupaet_mashinu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_buy/ex_my_pokupaem_edu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_buy/ex_vy_pokupaete_odezhdu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_buy/ex_oni_pokupayut_dom_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/ru/verbs/ru_audio_to_buy/audio_vy_kupite_f.mp3",
         "audio/ru/verbs/ru_audio_to_buy/audio_oni_kupyat_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_buy/ex_ya_kuplyu_khleb_m.mp3",
+        "audio/ru/verbs/ru_audio_to_buy/ex_ty_kupish_knigu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_buy/ex_on_kupit_mashinu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_buy/ex_my_kupim_edu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_buy/ex_vy_kupite_odezhdu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_buy/ex_oni_kupyat_dom_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_buy/ex_ya_kuplyu_khleb_f.mp3",
+        "audio/ru/verbs/ru_audio_to_buy/ex_ty_kupish_knigu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_buy/ex_on_kupit_mashinu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_buy/ex_my_kupim_edu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_buy/ex_vy_kupite_odezhdu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_buy/ex_oni_kupyat_dom_f.mp3"
+      ]
+    }
   }
 }

@@ -58,7 +58,25 @@
         "audio/ru/verbs/ru_audio_to_should/audio_vy_dolzhny_byli_f.mp3",
         "audio/ru/verbs/ru_audio_to_should/audio_oni_dolzhny_byli_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_should/ex_ya_dolzhen_byl_uchitsya_m.mp3",
+        "audio/ru/verbs/ru_audio_to_should/ex_ty_dolzhen_byl_pomoch_m.mp3",
+        "audio/ru/verbs/ru_audio_to_should/ex_on_dolzhen_byl_slushat_m.mp3",
+        "audio/ru/verbs/ru_audio_to_should/ex_my_dolzhny_byli_podozhdat_m.mp3",
+        "audio/ru/verbs/ru_audio_to_should/ex_vy_dolzhny_byli_sprosit_m.mp3",
+        "audio/ru/verbs/ru_audio_to_should/ex_oni_dolzhny_byli_ostatsya_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_should/ex_ya_dolzhen_byl_uchitsya_f.mp3",
+        "audio/ru/verbs/ru_audio_to_should/ex_ty_dolzhen_byl_pomoch_f.mp3",
+        "audio/ru/verbs/ru_audio_to_should/ex_on_dolzhen_byl_slushat_f.mp3",
+        "audio/ru/verbs/ru_audio_to_should/ex_my_dolzhny_byli_podozhdat_f.mp3",
+        "audio/ru/verbs/ru_audio_to_should/ex_vy_dolzhny_byli_sprosit_f.mp3",
+        "audio/ru/verbs/ru_audio_to_should/ex_oni_dolzhny_byli_ostatsya_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/ru/verbs/ru_audio_to_should/audio_vy_dolzhny_f.mp3",
         "audio/ru/verbs/ru_audio_to_should/audio_oni_dolzhny_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_should/ex_ya_dolzhen_uchitsya_m.mp3",
+        "audio/ru/verbs/ru_audio_to_should/ex_ty_dolzhen_pomoch_m.mp3",
+        "audio/ru/verbs/ru_audio_to_should/ex_on_dolzhen_slushat_m.mp3",
+        "audio/ru/verbs/ru_audio_to_should/ex_my_dolzhny_podozhdat_m.mp3",
+        "audio/ru/verbs/ru_audio_to_should/ex_vy_dolzhny_sprosit_m.mp3",
+        "audio/ru/verbs/ru_audio_to_should/ex_oni_dolzhny_ostatsya_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_should/ex_ya_dolzhen_uchitsya_f.mp3",
+        "audio/ru/verbs/ru_audio_to_should/ex_ty_dolzhen_pomoch_f.mp3",
+        "audio/ru/verbs/ru_audio_to_should/ex_on_dolzhen_slushat_f.mp3",
+        "audio/ru/verbs/ru_audio_to_should/ex_my_dolzhny_podozhdat_f.mp3",
+        "audio/ru/verbs/ru_audio_to_should/ex_vy_dolzhny_sprosit_f.mp3",
+        "audio/ru/verbs/ru_audio_to_should/ex_oni_dolzhny_ostatsya_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/ru/verbs/ru_audio_to_should/audio_vy_budete_dolzhny_f.mp3",
         "audio/ru/verbs/ru_audio_to_should/audio_oni_budut_dolzhny_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_should/ex_mne_nuzhno_budet_uchitsya_m.mp3",
+        "audio/ru/verbs/ru_audio_to_should/ex_tebe_nuzhno_budet_pomoch_m.mp3",
+        "audio/ru/verbs/ru_audio_to_should/ex_emu_nuzhno_budet_slushat_m.mp3",
+        "audio/ru/verbs/ru_audio_to_should/ex_nam_nuzhno_budet_podozhdat_m.mp3",
+        "audio/ru/verbs/ru_audio_to_should/ex_vam_nuzhno_budet_sprosit_m.mp3",
+        "audio/ru/verbs/ru_audio_to_should/ex_im_nuzhno_budet_ostatsya_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_should/ex_mne_nuzhno_budet_uchitsya_f.mp3",
+        "audio/ru/verbs/ru_audio_to_should/ex_tebe_nuzhno_budet_pomoch_f.mp3",
+        "audio/ru/verbs/ru_audio_to_should/ex_emu_nuzhno_budet_slushat_f.mp3",
+        "audio/ru/verbs/ru_audio_to_should/ex_nam_nuzhno_budet_podozhdat_f.mp3",
+        "audio/ru/verbs/ru_audio_to_should/ex_vam_nuzhno_budet_sprosit_f.mp3",
+        "audio/ru/verbs/ru_audio_to_should/ex_im_nuzhno_budet_ostatsya_f.mp3"
+      ]
+    }
   }
 }

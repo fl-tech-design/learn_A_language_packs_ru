@@ -30,7 +30,7 @@ import 'dart:io';
 
 /// Pack version. Bump for every content change. The matching GitHub Release
 /// tag is `packs-v<version>`; all download URLs derive from it (immutable).
-const String packVersion = '1.6.0';
+const String packVersion = '1.6.1';
 
 /// Format version of `pack.json` and `manifest/v2/manifest.json`.
 const int schemaVersion = 2;
@@ -42,7 +42,7 @@ const List<String> languageCodes = ['ru'];
 const List<String> levelTokens = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
 
 /// Minimum app version required to install these course packs.
-const String minAppVersion = '1.26.0';
+const String minAppVersion = '1.27.0';
 
 /// Base URL for immutable download assets: versioned paths under `dist/` in
 /// this repository's `main` branch (served via raw.githubusercontent.com).

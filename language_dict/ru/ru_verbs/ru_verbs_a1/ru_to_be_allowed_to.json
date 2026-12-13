@@ -58,7 +58,25 @@
         "audio/ru/verbs/ru_audio_to_be_allowed_to/audio_vy_mogli_f.mp3",
         "audio/ru/verbs/ru_audio_to_be_allowed_to/audio_oni_mogli_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_ya_mog_uyti_m.mp3",
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_ty_mog_ostatsya_m.mp3",
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_on_mog_igrat_m.mp3",
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_my_mogli_uyti_m.mp3",
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_vy_mogli_razgovarivat_m.mp3",
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_oni_mogli_smeyatsya_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_ya_mog_uyti_f.mp3",
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_ty_mog_ostatsya_f.mp3",
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_on_mog_igrat_f.mp3",
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_my_mogli_uyti_f.mp3",
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_vy_mogli_razgovarivat_f.mp3",
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_oni_mogli_smeyatsya_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/ru/verbs/ru_audio_to_be_allowed_to/audio_vy_mozhete_f.mp3",
         "audio/ru/verbs/ru_audio_to_be_allowed_to/audio_oni_mogut_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_ya_mogu_uyti_m.mp3",
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_ty_mozhesh_ostatsya_m.mp3",
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_on_mozhet_igrat_m.mp3",
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_my_mozhem_uyti_m.mp3",
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_vy_mozhete_razgovarivat_m.mp3",
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_oni_mogut_smeyatsya_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_ya_mogu_uyti_f.mp3",
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_ty_mozhesh_ostatsya_f.mp3",
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_on_mozhet_igrat_f.mp3",
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_my_mozhem_uyti_f.mp3",
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_vy_mozhete_razgovarivat_f.mp3",
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_oni_mogut_smeyatsya_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/ru/verbs/ru_audio_to_be_allowed_to/audio_vy_smozhete_f.mp3",
         "audio/ru/verbs/ru_audio_to_be_allowed_to/audio_oni_smogut_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_ya_smogu_uyti_m.mp3",
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_ty_smozhesh_ostatsya_m.mp3",
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_on_smozhet_igrat_m.mp3",
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_my_smozhem_uyti_m.mp3",
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_vy_smozhete_razgovarivat_m.mp3",
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_oni_smogut_smeyatsya_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_ya_smogu_uyti_f.mp3",
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_ty_smozhesh_ostatsya_f.mp3",
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_on_smozhet_igrat_f.mp3",
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_my_smozhem_uyti_f.mp3",
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_vy_smozhete_razgovarivat_f.mp3",
+        "audio/ru/verbs/ru_audio_to_be_allowed_to/ex_oni_smogut_smeyatsya_f.mp3"
+      ]
+    }
   }
 }

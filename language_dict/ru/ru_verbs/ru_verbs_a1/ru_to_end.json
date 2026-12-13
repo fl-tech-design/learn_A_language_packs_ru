@@ -58,7 +58,25 @@
         "audio/ru/verbs/ru_audio_to_end/audio_vy_zakanchivali_f.mp3",
         "audio/ru/verbs/ru_audio_to_end/audio_oni_zakanchivali_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_end/ex_ya_zakonchil_soveshchanie_m.mp3",
+        "audio/ru/verbs/ru_audio_to_end/ex_ty_zakonchil_razgovor_m.mp3",
+        "audio/ru/verbs/ru_audio_to_end/ex_on_zakonchil_shou_m.mp3",
+        "audio/ru/verbs/ru_audio_to_end/ex_my_zakonchili_vecherinku_m.mp3",
+        "audio/ru/verbs/ru_audio_to_end/ex_vy_zakonchili_igru_m.mp3",
+        "audio/ru/verbs/ru_audio_to_end/ex_oni_zakonchili_meropriyatie_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_end/ex_ya_zakonchil_soveshchanie_f.mp3",
+        "audio/ru/verbs/ru_audio_to_end/ex_ty_zakonchil_razgovor_f.mp3",
+        "audio/ru/verbs/ru_audio_to_end/ex_on_zakonchil_shou_f.mp3",
+        "audio/ru/verbs/ru_audio_to_end/ex_my_zakonchili_vecherinku_f.mp3",
+        "audio/ru/verbs/ru_audio_to_end/ex_vy_zakonchili_igru_f.mp3",
+        "audio/ru/verbs/ru_audio_to_end/ex_oni_zakonchili_meropriyatie_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/ru/verbs/ru_audio_to_end/audio_vy_zakanchivaete_f.mp3",
         "audio/ru/verbs/ru_audio_to_end/audio_oni_zakanchivayut_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_end/ex_ya_zakanchivayu_soveshchanie_m.mp3",
+        "audio/ru/verbs/ru_audio_to_end/ex_ty_zakanchivaesh_razgovor_m.mp3",
+        "audio/ru/verbs/ru_audio_to_end/ex_on_zakanchivaet_shou_m.mp3",
+        "audio/ru/verbs/ru_audio_to_end/ex_my_zakanchivaem_vecherinku_m.mp3",
+        "audio/ru/verbs/ru_audio_to_end/ex_vy_zakanchivaete_igru_m.mp3",
+        "audio/ru/verbs/ru_audio_to_end/ex_oni_zakanchivayut_meropriyatie_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_end/ex_ya_zakanchivayu_soveshchanie_f.mp3",
+        "audio/ru/verbs/ru_audio_to_end/ex_ty_zakanchivaesh_razgovor_f.mp3",
+        "audio/ru/verbs/ru_audio_to_end/ex_on_zakanchivaet_shou_f.mp3",
+        "audio/ru/verbs/ru_audio_to_end/ex_my_zakanchivaem_vecherinku_f.mp3",
+        "audio/ru/verbs/ru_audio_to_end/ex_vy_zakanchivaete_igru_f.mp3",
+        "audio/ru/verbs/ru_audio_to_end/ex_oni_zakanchivayut_meropriyatie_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/ru/verbs/ru_audio_to_end/audio_vy_zakonchite_f.mp3",
         "audio/ru/verbs/ru_audio_to_end/audio_oni_zakonchat_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_end/ex_ya_zakonchu_soveshchanie_m.mp3",
+        "audio/ru/verbs/ru_audio_to_end/ex_ty_zakonchish_razgovor_m.mp3",
+        "audio/ru/verbs/ru_audio_to_end/ex_on_zakonchit_shou_m.mp3",
+        "audio/ru/verbs/ru_audio_to_end/ex_my_zakonchim_vecherinku_m.mp3",
+        "audio/ru/verbs/ru_audio_to_end/ex_vy_zakonchite_igru_m.mp3",
+        "audio/ru/verbs/ru_audio_to_end/ex_oni_zakonchat_meropriyatie_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_end/ex_ya_zakonchu_soveshchanie_f.mp3",
+        "audio/ru/verbs/ru_audio_to_end/ex_ty_zakonchish_razgovor_f.mp3",
+        "audio/ru/verbs/ru_audio_to_end/ex_on_zakonchit_shou_f.mp3",
+        "audio/ru/verbs/ru_audio_to_end/ex_my_zakonchim_vecherinku_f.mp3",
+        "audio/ru/verbs/ru_audio_to_end/ex_vy_zakonchite_igru_f.mp3",
+        "audio/ru/verbs/ru_audio_to_end/ex_oni_zakonchat_meropriyatie_f.mp3"
+      ]
+    }
   }
 }

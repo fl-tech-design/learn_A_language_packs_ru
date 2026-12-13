@@ -58,7 +58,25 @@
         "audio/ru/verbs/ru_audio_to_like/audio_vam_nravilos_f.mp3",
         "audio/ru/verbs/ru_audio_to_like/audio_im_nravilos_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_like/ex_mne_nravilsya_shokolad_m.mp3",
+        "audio/ru/verbs/ru_audio_to_like/ex_tebe_nravilos_morozhenoe_m.mp3",
+        "audio/ru/verbs/ru_audio_to_like/ex_emu_nravilas_pitstsa_m.mp3",
+        "audio/ru/verbs/ru_audio_to_like/ex_nam_nravilsya_etot_film_m.mp3",
+        "audio/ru/verbs/ru_audio_to_like/ex_vam_nravilas_eta_kniga_m.mp3",
+        "audio/ru/verbs/ru_audio_to_like/ex_im_nravilas_eta_muzyka_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_like/ex_mne_nravilsya_shokolad_f.mp3",
+        "audio/ru/verbs/ru_audio_to_like/ex_tebe_nravilos_morozhenoe_f.mp3",
+        "audio/ru/verbs/ru_audio_to_like/ex_emu_nravilas_pitstsa_f.mp3",
+        "audio/ru/verbs/ru_audio_to_like/ex_nam_nravilsya_etot_film_f.mp3",
+        "audio/ru/verbs/ru_audio_to_like/ex_vam_nravilas_eta_kniga_f.mp3",
+        "audio/ru/verbs/ru_audio_to_like/ex_im_nravilas_eta_muzyka_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/ru/verbs/ru_audio_to_like/audio_vam_nravitsya_f.mp3",
         "audio/ru/verbs/ru_audio_to_like/audio_im_nravitsya_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_like/ex_mne_nravitsya_shokolad_m.mp3",
+        "audio/ru/verbs/ru_audio_to_like/ex_tebe_nravitsya_morozhenoe_m.mp3",
+        "audio/ru/verbs/ru_audio_to_like/ex_emu_nravitsya_pitstsa_m.mp3",
+        "audio/ru/verbs/ru_audio_to_like/ex_nam_nravitsya_etot_film_m.mp3",
+        "audio/ru/verbs/ru_audio_to_like/ex_vam_nravitsya_eta_kniga_m.mp3",
+        "audio/ru/verbs/ru_audio_to_like/ex_im_nravitsya_eta_muzyka_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_like/ex_mne_nravitsya_shokolad_f.mp3",
+        "audio/ru/verbs/ru_audio_to_like/ex_tebe_nravitsya_morozhenoe_f.mp3",
+        "audio/ru/verbs/ru_audio_to_like/ex_emu_nravitsya_pitstsa_f.mp3",
+        "audio/ru/verbs/ru_audio_to_like/ex_nam_nravitsya_etot_film_f.mp3",
+        "audio/ru/verbs/ru_audio_to_like/ex_vam_nravitsya_eta_kniga_f.mp3",
+        "audio/ru/verbs/ru_audio_to_like/ex_im_nravitsya_eta_muzyka_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/ru/verbs/ru_audio_to_like/audio_vam_budet_nravitsya_f.mp3",
         "audio/ru/verbs/ru_audio_to_like/audio_im_budet_nravitsya_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_like/ex_mne_budet_nravitsya_shokolad_m.mp3",
+        "audio/ru/verbs/ru_audio_to_like/ex_tebe_budet_nravitsya_morozhenoe_m.mp3",
+        "audio/ru/verbs/ru_audio_to_like/ex_emu_budet_nravitsya_pitstsa_m.mp3",
+        "audio/ru/verbs/ru_audio_to_like/ex_nam_budet_nravitsya_etot_film_m.mp3",
+        "audio/ru/verbs/ru_audio_to_like/ex_vam_budet_nravitsya_eta_kniga_m.mp3",
+        "audio/ru/verbs/ru_audio_to_like/ex_im_budet_nravitsya_eta_muzyka_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_like/ex_mne_budet_nravitsya_shokolad_f.mp3",
+        "audio/ru/verbs/ru_audio_to_like/ex_tebe_budet_nravitsya_morozhenoe_f.mp3",
+        "audio/ru/verbs/ru_audio_to_like/ex_emu_budet_nravitsya_pitstsa_f.mp3",
+        "audio/ru/verbs/ru_audio_to_like/ex_nam_budet_nravitsya_etot_film_f.mp3",
+        "audio/ru/verbs/ru_audio_to_like/ex_vam_budet_nravitsya_eta_kniga_f.mp3",
+        "audio/ru/verbs/ru_audio_to_like/ex_im_budet_nravitsya_eta_muzyka_f.mp3"
+      ]
+    }
   }
 }

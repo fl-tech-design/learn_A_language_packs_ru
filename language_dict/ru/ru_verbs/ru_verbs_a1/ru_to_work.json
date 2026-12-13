@@ -58,7 +58,25 @@
         "audio/ru/verbs/ru_audio_to_work/audio_vy_rabotali_f.mp3",
         "audio/ru/verbs/ru_audio_to_work/audio_oni_rabotali_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_work/ex_ya_rabotal_v_ofise_m.mp3",
+        "audio/ru/verbs/ru_audio_to_work/ex_ty_userdno_rabotal_m.mp3",
+        "audio/ru/verbs/ru_audio_to_work/ex_on_rabotal_na_fabrike_m.mp3",
+        "audio/ru/verbs/ru_audio_to_work/ex_my_rabotali_vmeste_m.mp3",
+        "audio/ru/verbs/ru_audio_to_work/ex_vy_rabotali_dopozdna_m.mp3",
+        "audio/ru/verbs/ru_audio_to_work/ex_oni_rabotali_nad_proektom_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_work/ex_ya_rabotal_v_ofise_f.mp3",
+        "audio/ru/verbs/ru_audio_to_work/ex_ty_userdno_rabotal_f.mp3",
+        "audio/ru/verbs/ru_audio_to_work/ex_on_rabotal_na_fabrike_f.mp3",
+        "audio/ru/verbs/ru_audio_to_work/ex_my_rabotali_vmeste_f.mp3",
+        "audio/ru/verbs/ru_audio_to_work/ex_vy_rabotali_dopozdna_f.mp3",
+        "audio/ru/verbs/ru_audio_to_work/ex_oni_rabotali_nad_proektom_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/ru/verbs/ru_audio_to_work/audio_vy_rabotaete_f.mp3",
         "audio/ru/verbs/ru_audio_to_work/audio_oni_rabotayut_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_work/ex_ya_rabotayu_v_ofise_m.mp3",
+        "audio/ru/verbs/ru_audio_to_work/ex_ty_userdno_rabotaesh_m.mp3",
+        "audio/ru/verbs/ru_audio_to_work/ex_on_rabotaet_na_fabrike_m.mp3",
+        "audio/ru/verbs/ru_audio_to_work/ex_my_rabotaem_vmeste_m.mp3",
+        "audio/ru/verbs/ru_audio_to_work/ex_vy_rabotaete_dopozdna_m.mp3",
+        "audio/ru/verbs/ru_audio_to_work/ex_oni_rabotayut_nad_proektom_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_work/ex_ya_rabotayu_v_ofise_f.mp3",
+        "audio/ru/verbs/ru_audio_to_work/ex_ty_userdno_rabotaesh_f.mp3",
+        "audio/ru/verbs/ru_audio_to_work/ex_on_rabotaet_na_fabrike_f.mp3",
+        "audio/ru/verbs/ru_audio_to_work/ex_my_rabotaem_vmeste_f.mp3",
+        "audio/ru/verbs/ru_audio_to_work/ex_vy_rabotaete_dopozdna_f.mp3",
+        "audio/ru/verbs/ru_audio_to_work/ex_oni_rabotayut_nad_proektom_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/ru/verbs/ru_audio_to_work/audio_vy_budete_rabotat_f.mp3",
         "audio/ru/verbs/ru_audio_to_work/audio_oni_budut_rabotat_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_work/ex_ya_budu_rabotat_v_ofise_m.mp3",
+        "audio/ru/verbs/ru_audio_to_work/ex_ty_budesh_userdno_rabotat_m.mp3",
+        "audio/ru/verbs/ru_audio_to_work/ex_on_budet_rabotat_na_fabrike_m.mp3",
+        "audio/ru/verbs/ru_audio_to_work/ex_my_budem_rabotat_vmeste_m.mp3",
+        "audio/ru/verbs/ru_audio_to_work/ex_vy_budete_rabotat_dopozdna_m.mp3",
+        "audio/ru/verbs/ru_audio_to_work/ex_oni_budut_rabotat_nad_proektom_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_work/ex_ya_budu_rabotat_v_ofise_f.mp3",
+        "audio/ru/verbs/ru_audio_to_work/ex_ty_budesh_userdno_rabotat_f.mp3",
+        "audio/ru/verbs/ru_audio_to_work/ex_on_budet_rabotat_na_fabrike_f.mp3",
+        "audio/ru/verbs/ru_audio_to_work/ex_my_budem_rabotat_vmeste_f.mp3",
+        "audio/ru/verbs/ru_audio_to_work/ex_vy_budete_rabotat_dopozdna_f.mp3",
+        "audio/ru/verbs/ru_audio_to_work/ex_oni_budut_rabotat_nad_proektom_f.mp3"
+      ]
+    }
   }
 }

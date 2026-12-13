@@ -58,7 +58,25 @@
         "audio/ru/verbs/ru_audio_to_can/audio_vy_mogli_f.mp3",
         "audio/ru/verbs/ru_audio_to_can/audio_oni_mogli_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_can/ex_ya_mog_plavat_m.mp3",
+        "audio/ru/verbs/ru_audio_to_can/ex_ty_mog_tantsevat_m.mp3",
+        "audio/ru/verbs/ru_audio_to_can/ex_on_mog_pet_m.mp3",
+        "audio/ru/verbs/ru_audio_to_can/ex_my_mogli_igrat_m.mp3",
+        "audio/ru/verbs/ru_audio_to_can/ex_vy_mogli_begat_m.mp3",
+        "audio/ru/verbs/ru_audio_to_can/ex_oni_mogli_smeyatsya_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_can/ex_ya_mog_plavat_f.mp3",
+        "audio/ru/verbs/ru_audio_to_can/ex_ty_mog_tantsevat_f.mp3",
+        "audio/ru/verbs/ru_audio_to_can/ex_on_mog_pet_f.mp3",
+        "audio/ru/verbs/ru_audio_to_can/ex_my_mogli_igrat_f.mp3",
+        "audio/ru/verbs/ru_audio_to_can/ex_vy_mogli_begat_f.mp3",
+        "audio/ru/verbs/ru_audio_to_can/ex_oni_mogli_smeyatsya_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/ru/verbs/ru_audio_to_can/audio_vy_mozhete_f.mp3",
         "audio/ru/verbs/ru_audio_to_can/audio_oni_mogut_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_can/ex_ya_mogu_plavat_m.mp3",
+        "audio/ru/verbs/ru_audio_to_can/ex_ty_mozhesh_tantsevat_m.mp3",
+        "audio/ru/verbs/ru_audio_to_can/ex_on_mozhet_pet_m.mp3",
+        "audio/ru/verbs/ru_audio_to_can/ex_my_mozhem_igrat_m.mp3",
+        "audio/ru/verbs/ru_audio_to_can/ex_vy_mozhete_begat_m.mp3",
+        "audio/ru/verbs/ru_audio_to_can/ex_oni_mogut_smeyatsya_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_can/ex_ya_mogu_plavat_f.mp3",
+        "audio/ru/verbs/ru_audio_to_can/ex_ty_mozhesh_tantsevat_f.mp3",
+        "audio/ru/verbs/ru_audio_to_can/ex_on_mozhet_pet_f.mp3",
+        "audio/ru/verbs/ru_audio_to_can/ex_my_mozhem_igrat_f.mp3",
+        "audio/ru/verbs/ru_audio_to_can/ex_vy_mozhete_begat_f.mp3",
+        "audio/ru/verbs/ru_audio_to_can/ex_oni_mogut_smeyatsya_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/ru/verbs/ru_audio_to_can/audio_vy_smozhete_f.mp3",
         "audio/ru/verbs/ru_audio_to_can/audio_oni_smogut_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_can/ex_ya_smogu_plavat_m.mp3",
+        "audio/ru/verbs/ru_audio_to_can/ex_ty_smozhesh_tantsevat_m.mp3",
+        "audio/ru/verbs/ru_audio_to_can/ex_on_smozhet_pet_m.mp3",
+        "audio/ru/verbs/ru_audio_to_can/ex_my_smozhem_igrat_m.mp3",
+        "audio/ru/verbs/ru_audio_to_can/ex_vy_smozhete_begat_m.mp3",
+        "audio/ru/verbs/ru_audio_to_can/ex_oni_smogut_smeyatsya_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_can/ex_ya_smogu_plavat_f.mp3",
+        "audio/ru/verbs/ru_audio_to_can/ex_ty_smozhesh_tantsevat_f.mp3",
+        "audio/ru/verbs/ru_audio_to_can/ex_on_smozhet_pet_f.mp3",
+        "audio/ru/verbs/ru_audio_to_can/ex_my_smozhem_igrat_f.mp3",
+        "audio/ru/verbs/ru_audio_to_can/ex_vy_smozhete_begat_f.mp3",
+        "audio/ru/verbs/ru_audio_to_can/ex_oni_smogut_smeyatsya_f.mp3"
+      ]
+    }
   }
 }

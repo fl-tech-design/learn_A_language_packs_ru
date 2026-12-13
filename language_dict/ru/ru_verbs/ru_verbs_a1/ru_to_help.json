@@ -58,7 +58,25 @@
         "audio/ru/verbs/ru_audio_to_help/audio_vy_pomogli_f.mp3",
         "audio/ru/verbs/ru_audio_to_help/audio_oni_pomogli_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_help/ex_ya_pomog_svoemu_drugu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_help/ex_ty_pomog_svoey_sestre_m.mp3",
+        "audio/ru/verbs/ru_audio_to_help/ex_on_pomog_svoemu_sosedu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_help/ex_my_pomogli_uchitelyu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_help/ex_vy_pomogli_komande_m.mp3",
+        "audio/ru/verbs/ru_audio_to_help/ex_oni_pomogli_ucheniku_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_help/ex_ya_pomog_svoemu_drugu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_help/ex_ty_pomog_svoey_sestre_f.mp3",
+        "audio/ru/verbs/ru_audio_to_help/ex_on_pomog_svoemu_sosedu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_help/ex_my_pomogli_uchitelyu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_help/ex_vy_pomogli_komande_f.mp3",
+        "audio/ru/verbs/ru_audio_to_help/ex_oni_pomogli_ucheniku_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/ru/verbs/ru_audio_to_help/audio_vy_pomogaete_f.mp3",
         "audio/ru/verbs/ru_audio_to_help/audio_oni_pomogayut_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_help/ex_ya_pomogayu_svoemu_drugu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_help/ex_ty_pomogaesh_svoey_sestre_m.mp3",
+        "audio/ru/verbs/ru_audio_to_help/ex_on_pomogaet_svoemu_sosedu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_help/ex_my_pomogaem_uchitelyu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_help/ex_vy_pomogaete_komande_m.mp3",
+        "audio/ru/verbs/ru_audio_to_help/ex_oni_pomogayut_ucheniku_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_help/ex_ya_pomogayu_svoemu_drugu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_help/ex_ty_pomogaesh_svoey_sestre_f.mp3",
+        "audio/ru/verbs/ru_audio_to_help/ex_on_pomogaet_svoemu_sosedu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_help/ex_my_pomogaem_uchitelyu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_help/ex_vy_pomogaete_komande_f.mp3",
+        "audio/ru/verbs/ru_audio_to_help/ex_oni_pomogayut_ucheniku_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/ru/verbs/ru_audio_to_help/audio_vy_pomozhete_f.mp3",
         "audio/ru/verbs/ru_audio_to_help/audio_oni_pomogut_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_help/ex_ya_pomogu_svoemu_drugu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_help/ex_ty_pomozhesh_svoey_sestre_m.mp3",
+        "audio/ru/verbs/ru_audio_to_help/ex_on_pomozhet_svoemu_sosedu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_help/ex_my_pomozhem_uchitelyu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_help/ex_vy_pomozhete_komande_m.mp3",
+        "audio/ru/verbs/ru_audio_to_help/ex_oni_pomogut_ucheniku_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_help/ex_ya_pomogu_svoemu_drugu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_help/ex_ty_pomozhesh_svoey_sestre_f.mp3",
+        "audio/ru/verbs/ru_audio_to_help/ex_on_pomozhet_svoemu_sosedu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_help/ex_my_pomozhem_uchitelyu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_help/ex_vy_pomozhete_komande_f.mp3",
+        "audio/ru/verbs/ru_audio_to_help/ex_oni_pomogut_ucheniku_f.mp3"
+      ]
+    }
   }
 }

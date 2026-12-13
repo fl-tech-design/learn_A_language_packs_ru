@@ -58,7 +58,25 @@
         "audio/ru/verbs/ru_audio_to_open/audio_vy_otkryli_f.mp3",
         "audio/ru/verbs/ru_audio_to_open/audio_oni_otkryli_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_open/ex_ya_otkryl_dver_m.mp3",
+        "audio/ru/verbs/ru_audio_to_open/ex_ty_otkryl_okno_m.mp3",
+        "audio/ru/verbs/ru_audio_to_open/ex_on_otkryl_yashchik_m.mp3",
+        "audio/ru/verbs/ru_audio_to_open/ex_my_otkryli_posylku_m.mp3",
+        "audio/ru/verbs/ru_audio_to_open/ex_vy_otkryli_dveri_m.mp3",
+        "audio/ru/verbs/ru_audio_to_open/ex_oni_otkryli_okna_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_open/ex_ya_otkryl_dver_f.mp3",
+        "audio/ru/verbs/ru_audio_to_open/ex_ty_otkryl_okno_f.mp3",
+        "audio/ru/verbs/ru_audio_to_open/ex_on_otkryl_yashchik_f.mp3",
+        "audio/ru/verbs/ru_audio_to_open/ex_my_otkryli_posylku_f.mp3",
+        "audio/ru/verbs/ru_audio_to_open/ex_vy_otkryli_dveri_f.mp3",
+        "audio/ru/verbs/ru_audio_to_open/ex_oni_otkryli_okna_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/ru/verbs/ru_audio_to_open/audio_vy_otkryvaete_f.mp3",
         "audio/ru/verbs/ru_audio_to_open/audio_oni_otkryvayut_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_open/ex_ya_otkryvayu_dver_m.mp3",
+        "audio/ru/verbs/ru_audio_to_open/ex_ty_otkryvaesh_okno_m.mp3",
+        "audio/ru/verbs/ru_audio_to_open/ex_on_otkryvaet_yashchik_m.mp3",
+        "audio/ru/verbs/ru_audio_to_open/ex_my_otkryvaem_posylku_m.mp3",
+        "audio/ru/verbs/ru_audio_to_open/ex_vy_otkryvaete_dveri_m.mp3",
+        "audio/ru/verbs/ru_audio_to_open/ex_oni_otkryvayut_okna_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_open/ex_ya_otkryvayu_dver_f.mp3",
+        "audio/ru/verbs/ru_audio_to_open/ex_ty_otkryvaesh_okno_f.mp3",
+        "audio/ru/verbs/ru_audio_to_open/ex_on_otkryvaet_yashchik_f.mp3",
+        "audio/ru/verbs/ru_audio_to_open/ex_my_otkryvaem_posylku_f.mp3",
+        "audio/ru/verbs/ru_audio_to_open/ex_vy_otkryvaete_dveri_f.mp3",
+        "audio/ru/verbs/ru_audio_to_open/ex_oni_otkryvayut_okna_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/ru/verbs/ru_audio_to_open/audio_vy_otkroete_f.mp3",
         "audio/ru/verbs/ru_audio_to_open/audio_oni_otkroyut_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_open/ex_ya_otkroyu_dver_m.mp3",
+        "audio/ru/verbs/ru_audio_to_open/ex_ty_otkroesh_okno_m.mp3",
+        "audio/ru/verbs/ru_audio_to_open/ex_on_otkroet_yashchik_m.mp3",
+        "audio/ru/verbs/ru_audio_to_open/ex_my_otkroem_posylku_m.mp3",
+        "audio/ru/verbs/ru_audio_to_open/ex_vy_otkroete_dveri_m.mp3",
+        "audio/ru/verbs/ru_audio_to_open/ex_oni_otkroyut_okna_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_open/ex_ya_otkroyu_dver_f.mp3",
+        "audio/ru/verbs/ru_audio_to_open/ex_ty_otkroesh_okno_f.mp3",
+        "audio/ru/verbs/ru_audio_to_open/ex_on_otkroet_yashchik_f.mp3",
+        "audio/ru/verbs/ru_audio_to_open/ex_my_otkroem_posylku_f.mp3",
+        "audio/ru/verbs/ru_audio_to_open/ex_vy_otkroete_dveri_f.mp3",
+        "audio/ru/verbs/ru_audio_to_open/ex_oni_otkroyut_okna_f.mp3"
+      ]
+    }
   }
 }

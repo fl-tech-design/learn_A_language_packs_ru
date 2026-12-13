@@ -58,7 +58,25 @@
         "audio/ru/verbs/ru_audio_to_go/audio_vy_shli_f.mp3",
         "audio/ru/verbs/ru_audio_to_go/audio_oni_shli_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_go/ex_ya_shyol_v_park_m.mp3",
+        "audio/ru/verbs/ru_audio_to_go/ex_ty_shyol_domoy_m.mp3",
+        "audio/ru/verbs/ru_audio_to_go/ex_on_shyol_v_shkolu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_go/ex_my_khodili_za_pokupkami_m.mp3",
+        "audio/ru/verbs/ru_audio_to_go/ex_vy_shli_v_kino_m.mp3",
+        "audio/ru/verbs/ru_audio_to_go/ex_oni_shli_na_vecherinku_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_go/ex_ya_shyol_v_park_f.mp3",
+        "audio/ru/verbs/ru_audio_to_go/ex_ty_shyol_domoy_f.mp3",
+        "audio/ru/verbs/ru_audio_to_go/ex_on_shyol_v_shkolu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_go/ex_my_khodili_za_pokupkami_f.mp3",
+        "audio/ru/verbs/ru_audio_to_go/ex_vy_shli_v_kino_f.mp3",
+        "audio/ru/verbs/ru_audio_to_go/ex_oni_shli_na_vecherinku_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/ru/verbs/ru_audio_to_go/audio_vy_idyote_f.mp3",
         "audio/ru/verbs/ru_audio_to_go/audio_oni_idut_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_go/ex_ya_idu_v_shkolu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_go/ex_ty_idyosh_domoy_m.mp3",
+        "audio/ru/verbs/ru_audio_to_go/ex_on_idyot_na_rabotu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_go/ex_my_khodim_za_pokupkami_m.mp3",
+        "audio/ru/verbs/ru_audio_to_go/ex_vy_idyote_v_kino_m.mp3",
+        "audio/ru/verbs/ru_audio_to_go/ex_oni_idut_na_vecherinku_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_go/ex_ya_idu_v_shkolu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_go/ex_ty_idyosh_domoy_f.mp3",
+        "audio/ru/verbs/ru_audio_to_go/ex_on_idyot_na_rabotu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_go/ex_my_khodim_za_pokupkami_f.mp3",
+        "audio/ru/verbs/ru_audio_to_go/ex_vy_idyote_v_kino_f.mp3",
+        "audio/ru/verbs/ru_audio_to_go/ex_oni_idut_na_vecherinku_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/ru/verbs/ru_audio_to_go/audio_vy_budete_idti_f.mp3",
         "audio/ru/verbs/ru_audio_to_go/audio_oni_budut_idti_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_go/ex_ya_budu_idti_v_shkolu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_go/ex_ty_budesh_idti_domoy_m.mp3",
+        "audio/ru/verbs/ru_audio_to_go/ex_on_budet_idti_na_rabotu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_go/ex_my_budem_khodit_za_pokupkami_m.mp3",
+        "audio/ru/verbs/ru_audio_to_go/ex_vy_budete_idti_v_kino_m.mp3",
+        "audio/ru/verbs/ru_audio_to_go/ex_oni_budut_idti_na_vecherinku_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_go/ex_ya_budu_idti_v_shkolu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_go/ex_ty_budesh_idti_domoy_f.mp3",
+        "audio/ru/verbs/ru_audio_to_go/ex_on_budet_idti_na_rabotu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_go/ex_my_budem_khodit_za_pokupkami_f.mp3",
+        "audio/ru/verbs/ru_audio_to_go/ex_vy_budete_idti_v_kino_f.mp3",
+        "audio/ru/verbs/ru_audio_to_go/ex_oni_budut_idti_na_vecherinku_f.mp3"
+      ]
+    }
   }
 }

@@ -58,7 +58,25 @@
         "audio/ru/verbs/ru_audio_to_close/audio_vy_zakryli_f.mp3",
         "audio/ru/verbs/ru_audio_to_close/audio_oni_zakryli_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_close/ex_ya_zakryl_dver_m.mp3",
+        "audio/ru/verbs/ru_audio_to_close/ex_ty_zakryl_okno_m.mp3",
+        "audio/ru/verbs/ru_audio_to_close/ex_on_zakryl_yashchik_m.mp3",
+        "audio/ru/verbs/ru_audio_to_close/ex_my_zakryli_posylku_m.mp3",
+        "audio/ru/verbs/ru_audio_to_close/ex_vy_zakryli_dveri_m.mp3",
+        "audio/ru/verbs/ru_audio_to_close/ex_oni_zakryli_okna_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_close/ex_ya_zakryl_dver_f.mp3",
+        "audio/ru/verbs/ru_audio_to_close/ex_ty_zakryl_okno_f.mp3",
+        "audio/ru/verbs/ru_audio_to_close/ex_on_zakryl_yashchik_f.mp3",
+        "audio/ru/verbs/ru_audio_to_close/ex_my_zakryli_posylku_f.mp3",
+        "audio/ru/verbs/ru_audio_to_close/ex_vy_zakryli_dveri_f.mp3",
+        "audio/ru/verbs/ru_audio_to_close/ex_oni_zakryli_okna_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/ru/verbs/ru_audio_to_close/audio_vy_zakryvaete_f.mp3",
         "audio/ru/verbs/ru_audio_to_close/audio_oni_zakryvayut_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_close/ex_ya_zakryvayu_dver_m.mp3",
+        "audio/ru/verbs/ru_audio_to_close/ex_ty_zakryvaesh_okno_m.mp3",
+        "audio/ru/verbs/ru_audio_to_close/ex_on_zakryvaet_yashchik_m.mp3",
+        "audio/ru/verbs/ru_audio_to_close/ex_my_zakryvaem_posylku_m.mp3",
+        "audio/ru/verbs/ru_audio_to_close/ex_vy_zakryvaete_dveri_m.mp3",
+        "audio/ru/verbs/ru_audio_to_close/ex_oni_zakryvayut_okna_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_close/ex_ya_zakryvayu_dver_f.mp3",
+        "audio/ru/verbs/ru_audio_to_close/ex_ty_zakryvaesh_okno_f.mp3",
+        "audio/ru/verbs/ru_audio_to_close/ex_on_zakryvaet_yashchik_f.mp3",
+        "audio/ru/verbs/ru_audio_to_close/ex_my_zakryvaem_posylku_f.mp3",
+        "audio/ru/verbs/ru_audio_to_close/ex_vy_zakryvaete_dveri_f.mp3",
+        "audio/ru/verbs/ru_audio_to_close/ex_oni_zakryvayut_okna_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/ru/verbs/ru_audio_to_close/audio_vy_zakroete_f.mp3",
         "audio/ru/verbs/ru_audio_to_close/audio_oni_zakroyut_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_close/ex_ya_zakroyu_dver_m.mp3",
+        "audio/ru/verbs/ru_audio_to_close/ex_ty_zakroesh_okno_m.mp3",
+        "audio/ru/verbs/ru_audio_to_close/ex_on_zakroet_yashchik_m.mp3",
+        "audio/ru/verbs/ru_audio_to_close/ex_my_zakroem_posylku_m.mp3",
+        "audio/ru/verbs/ru_audio_to_close/ex_vy_zakroete_dveri_m.mp3",
+        "audio/ru/verbs/ru_audio_to_close/ex_oni_zakroyut_okna_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_close/ex_ya_zakroyu_dver_f.mp3",
+        "audio/ru/verbs/ru_audio_to_close/ex_ty_zakroesh_okno_f.mp3",
+        "audio/ru/verbs/ru_audio_to_close/ex_on_zakroet_yashchik_f.mp3",
+        "audio/ru/verbs/ru_audio_to_close/ex_my_zakroem_posylku_f.mp3",
+        "audio/ru/verbs/ru_audio_to_close/ex_vy_zakroete_dveri_f.mp3",
+        "audio/ru/verbs/ru_audio_to_close/ex_oni_zakroyut_okna_f.mp3"
+      ]
+    }
   }
 }

@@ -58,7 +58,25 @@
         "audio/ru/verbs/ru_audio_to_want/audio_vy_khoteli_f.mp3",
         "audio/ru/verbs/ru_audio_to_want/audio_oni_khoteli_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_want/ex_ya_khotel_morozhenoe_m.mp3",
+        "audio/ru/verbs/ru_audio_to_want/ex_ty_khotel_knigu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_want/ex_on_khotel_mashinu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_want/ex_my_khoteli_sdelat_pereryv_m.mp3",
+        "audio/ru/verbs/ru_audio_to_want/ex_vy_khoteli_perekusit_m.mp3",
+        "audio/ru/verbs/ru_audio_to_want/ex_oni_khoteli_napitok_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_want/ex_ya_khotel_morozhenoe_f.mp3",
+        "audio/ru/verbs/ru_audio_to_want/ex_ty_khotel_knigu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_want/ex_on_khotel_mashinu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_want/ex_my_khoteli_sdelat_pereryv_f.mp3",
+        "audio/ru/verbs/ru_audio_to_want/ex_vy_khoteli_perekusit_f.mp3",
+        "audio/ru/verbs/ru_audio_to_want/ex_oni_khoteli_napitok_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/ru/verbs/ru_audio_to_want/audio_vy_khotite_f.mp3",
         "audio/ru/verbs/ru_audio_to_want/audio_oni_khotyat_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_want/ex_ya_khochu_morozhenoe_m.mp3",
+        "audio/ru/verbs/ru_audio_to_want/ex_ty_khochesh_knigu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_want/ex_on_khochet_mashinu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_want/ex_my_khotim_sdelat_pereryv_m.mp3",
+        "audio/ru/verbs/ru_audio_to_want/ex_vy_khotite_perekusit_m.mp3",
+        "audio/ru/verbs/ru_audio_to_want/ex_oni_khotyat_napitok_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_want/ex_ya_khochu_morozhenoe_f.mp3",
+        "audio/ru/verbs/ru_audio_to_want/ex_ty_khochesh_knigu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_want/ex_on_khochet_mashinu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_want/ex_my_khotim_sdelat_pereryv_f.mp3",
+        "audio/ru/verbs/ru_audio_to_want/ex_vy_khotite_perekusit_f.mp3",
+        "audio/ru/verbs/ru_audio_to_want/ex_oni_khotyat_napitok_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/ru/verbs/ru_audio_to_want/audio_vy_budete_khotet_f.mp3",
         "audio/ru/verbs/ru_audio_to_want/audio_oni_budut_khotet_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_want/ex_ya_zakhochu_morozhenoe_m.mp3",
+        "audio/ru/verbs/ru_audio_to_want/ex_ty_zakhochesh_knigu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_want/ex_on_zakhochet_mashinu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_want/ex_my_zakhotim_sdelat_pereryv_m.mp3",
+        "audio/ru/verbs/ru_audio_to_want/ex_vy_zakhotite_perekusit_m.mp3",
+        "audio/ru/verbs/ru_audio_to_want/ex_oni_zakhotyat_napitok_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_want/ex_ya_zakhochu_morozhenoe_f.mp3",
+        "audio/ru/verbs/ru_audio_to_want/ex_ty_zakhochesh_knigu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_want/ex_on_zakhochet_mashinu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_want/ex_my_zakhotim_sdelat_pereryv_f.mp3",
+        "audio/ru/verbs/ru_audio_to_want/ex_vy_zakhotite_perekusit_f.mp3",
+        "audio/ru/verbs/ru_audio_to_want/ex_oni_zakhotyat_napitok_f.mp3"
+      ]
+    }
   }
 }

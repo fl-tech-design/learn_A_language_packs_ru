@@ -58,7 +58,25 @@
         "audio/ru/verbs/ru_audio_to_learn/audio_vy_uchili_f.mp3",
         "audio/ru/verbs/ru_audio_to_learn/audio_oni_uchili_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_learn/ex_ya_uchil_nemetskiy_yazyk_m.mp3",
+        "audio/ru/verbs/ru_audio_to_learn/ex_ty_uchilsya_bystro_m.mp3",
+        "audio/ru/verbs/ru_audio_to_learn/ex_on_uchil_angliyskiy_yazyk_m.mp3",
+        "audio/ru/verbs/ru_audio_to_learn/ex_my_uchilis_vmeste_m.mp3",
+        "audio/ru/verbs/ru_audio_to_learn/ex_vy_mnogo_uchilis_m.mp3",
+        "audio/ru/verbs/ru_audio_to_learn/ex_oni_uchili_ispanskiy_yazyk_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_learn/ex_ya_uchil_nemetskiy_yazyk_f.mp3",
+        "audio/ru/verbs/ru_audio_to_learn/ex_ty_uchilsya_bystro_f.mp3",
+        "audio/ru/verbs/ru_audio_to_learn/ex_on_uchil_angliyskiy_yazyk_f.mp3",
+        "audio/ru/verbs/ru_audio_to_learn/ex_my_uchilis_vmeste_f.mp3",
+        "audio/ru/verbs/ru_audio_to_learn/ex_vy_mnogo_uchilis_f.mp3",
+        "audio/ru/verbs/ru_audio_to_learn/ex_oni_uchili_ispanskiy_yazyk_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/ru/verbs/ru_audio_to_learn/audio_vy_uchite_f.mp3",
         "audio/ru/verbs/ru_audio_to_learn/audio_oni_uchat_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_learn/ex_ya_uchu_nemetskiy_yazyk_m.mp3",
+        "audio/ru/verbs/ru_audio_to_learn/ex_ty_bystro_uchishsya_m.mp3",
+        "audio/ru/verbs/ru_audio_to_learn/ex_on_uchit_angliyskiy_yazyk_m.mp3",
+        "audio/ru/verbs/ru_audio_to_learn/ex_my_uchimsya_vmeste_m.mp3",
+        "audio/ru/verbs/ru_audio_to_learn/ex_vy_mnogo_uchites_m.mp3",
+        "audio/ru/verbs/ru_audio_to_learn/ex_oni_uchat_ispanskiy_yazyk_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_learn/ex_ya_uchu_nemetskiy_yazyk_f.mp3",
+        "audio/ru/verbs/ru_audio_to_learn/ex_ty_bystro_uchishsya_f.mp3",
+        "audio/ru/verbs/ru_audio_to_learn/ex_on_uchit_angliyskiy_yazyk_f.mp3",
+        "audio/ru/verbs/ru_audio_to_learn/ex_my_uchimsya_vmeste_f.mp3",
+        "audio/ru/verbs/ru_audio_to_learn/ex_vy_mnogo_uchites_f.mp3",
+        "audio/ru/verbs/ru_audio_to_learn/ex_oni_uchat_ispanskiy_yazyk_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/ru/verbs/ru_audio_to_learn/audio_vy_budete_uchit_f.mp3",
         "audio/ru/verbs/ru_audio_to_learn/audio_oni_budut_uchit_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_learn/ex_ya_budu_uchit_nemetskiy_yazyk_m.mp3",
+        "audio/ru/verbs/ru_audio_to_learn/ex_ty_budesh_bystro_uchitsya_m.mp3",
+        "audio/ru/verbs/ru_audio_to_learn/ex_on_budet_uchit_angliyskiy_yazyk_m.mp3",
+        "audio/ru/verbs/ru_audio_to_learn/ex_my_budem_uchitsya_vmeste_m.mp3",
+        "audio/ru/verbs/ru_audio_to_learn/ex_vy_budete_mnogo_uchitsya_m.mp3",
+        "audio/ru/verbs/ru_audio_to_learn/ex_oni_budut_uchit_ispanskiy_yazyk_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_learn/ex_ya_budu_uchit_nemetskiy_yazyk_f.mp3",
+        "audio/ru/verbs/ru_audio_to_learn/ex_ty_budesh_bystro_uchitsya_f.mp3",
+        "audio/ru/verbs/ru_audio_to_learn/ex_on_budet_uchit_angliyskiy_yazyk_f.mp3",
+        "audio/ru/verbs/ru_audio_to_learn/ex_my_budem_uchitsya_vmeste_f.mp3",
+        "audio/ru/verbs/ru_audio_to_learn/ex_vy_budete_mnogo_uchitsya_f.mp3",
+        "audio/ru/verbs/ru_audio_to_learn/ex_oni_budut_uchit_ispanskiy_yazyk_f.mp3"
+      ]
+    }
   }
 }

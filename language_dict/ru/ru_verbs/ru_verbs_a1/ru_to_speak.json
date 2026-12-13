@@ -58,7 +58,25 @@
         "audio/ru/verbs/ru_audio_to_speak/audio_vy_govorili_f.mp3",
         "audio/ru/verbs/ru_audio_to_speak/audio_oni_govorili_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_speak/ex_ya_govoril_po_nemetski_m.mp3",
+        "audio/ru/verbs/ru_audio_to_speak/ex_ty_govoril_po_angliyski_m.mp3",
+        "audio/ru/verbs/ru_audio_to_speak/ex_on_govoril_po_frantsuzski_m.mp3",
+        "audio/ru/verbs/ru_audio_to_speak/ex_my_govorili_vmeste_m.mp3",
+        "audio/ru/verbs/ru_audio_to_speak/ex_vy_govorili_po_ispanski_m.mp3",
+        "audio/ru/verbs/ru_audio_to_speak/ex_oni_govorili_po_italyanski_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_speak/ex_ya_govoril_po_nemetski_f.mp3",
+        "audio/ru/verbs/ru_audio_to_speak/ex_ty_govoril_po_angliyski_f.mp3",
+        "audio/ru/verbs/ru_audio_to_speak/ex_on_govoril_po_frantsuzski_f.mp3",
+        "audio/ru/verbs/ru_audio_to_speak/ex_my_govorili_vmeste_f.mp3",
+        "audio/ru/verbs/ru_audio_to_speak/ex_vy_govorili_po_ispanski_f.mp3",
+        "audio/ru/verbs/ru_audio_to_speak/ex_oni_govorili_po_italyanski_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/ru/verbs/ru_audio_to_speak/audio_vy_govorite_f.mp3",
         "audio/ru/verbs/ru_audio_to_speak/audio_oni_govoryat_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_speak/ex_ya_govoryu_po_nemetski_m.mp3",
+        "audio/ru/verbs/ru_audio_to_speak/ex_ty_govorish_po_angliyski_m.mp3",
+        "audio/ru/verbs/ru_audio_to_speak/ex_on_govorit_po_frantsuzski_m.mp3",
+        "audio/ru/verbs/ru_audio_to_speak/ex_my_govorim_vmeste_m.mp3",
+        "audio/ru/verbs/ru_audio_to_speak/ex_vy_govorite_po_ispanski_m.mp3",
+        "audio/ru/verbs/ru_audio_to_speak/ex_oni_govoryat_po_italyanski_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_speak/ex_ya_govoryu_po_nemetski_f.mp3",
+        "audio/ru/verbs/ru_audio_to_speak/ex_ty_govorish_po_angliyski_f.mp3",
+        "audio/ru/verbs/ru_audio_to_speak/ex_on_govorit_po_frantsuzski_f.mp3",
+        "audio/ru/verbs/ru_audio_to_speak/ex_my_govorim_vmeste_f.mp3",
+        "audio/ru/verbs/ru_audio_to_speak/ex_vy_govorite_po_ispanski_f.mp3",
+        "audio/ru/verbs/ru_audio_to_speak/ex_oni_govoryat_po_italyanski_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/ru/verbs/ru_audio_to_speak/audio_vy_budete_govorit_f.mp3",
         "audio/ru/verbs/ru_audio_to_speak/audio_oni_budut_govorit_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_speak/ex_ya_budu_govorit_po_nemetski_m.mp3",
+        "audio/ru/verbs/ru_audio_to_speak/ex_ty_budesh_govorit_po_angliyski_m.mp3",
+        "audio/ru/verbs/ru_audio_to_speak/ex_on_budet_govorit_po_frantsuzski_m.mp3",
+        "audio/ru/verbs/ru_audio_to_speak/ex_my_budem_govorit_vmeste_m.mp3",
+        "audio/ru/verbs/ru_audio_to_speak/ex_vy_budete_govorit_po_ispanski_m.mp3",
+        "audio/ru/verbs/ru_audio_to_speak/ex_oni_budut_govorit_po_italyanski_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_speak/ex_ya_budu_govorit_po_nemetski_f.mp3",
+        "audio/ru/verbs/ru_audio_to_speak/ex_ty_budesh_govorit_po_angliyski_f.mp3",
+        "audio/ru/verbs/ru_audio_to_speak/ex_on_budet_govorit_po_frantsuzski_f.mp3",
+        "audio/ru/verbs/ru_audio_to_speak/ex_my_budem_govorit_vmeste_f.mp3",
+        "audio/ru/verbs/ru_audio_to_speak/ex_vy_budete_govorit_po_ispanski_f.mp3",
+        "audio/ru/verbs/ru_audio_to_speak/ex_oni_budut_govorit_po_italyanski_f.mp3"
+      ]
+    }
   }
 }

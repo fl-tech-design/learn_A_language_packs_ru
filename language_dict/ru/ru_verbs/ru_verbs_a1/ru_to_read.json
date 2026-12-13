@@ -58,7 +58,25 @@
         "audio/ru/verbs/ru_audio_to_read/audio_vy_chitali_f.mp3",
         "audio/ru/verbs/ru_audio_to_read/audio_oni_chitali_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_read/ex_ya_prochital_knigu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_read/ex_ty_prochital_zhurnal_m.mp3",
+        "audio/ru/verbs/ru_audio_to_read/ex_on_prochital_gazetu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_read/ex_my_prochitali_rasskaz_m.mp3",
+        "audio/ru/verbs/ru_audio_to_read/ex_vy_prochitali_stikhotvorenie_m.mp3",
+        "audio/ru/verbs/ru_audio_to_read/ex_oni_prochitali_pismo_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_read/ex_ya_prochital_knigu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_read/ex_ty_prochital_zhurnal_f.mp3",
+        "audio/ru/verbs/ru_audio_to_read/ex_on_prochital_gazetu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_read/ex_my_prochitali_rasskaz_f.mp3",
+        "audio/ru/verbs/ru_audio_to_read/ex_vy_prochitali_stikhotvorenie_f.mp3",
+        "audio/ru/verbs/ru_audio_to_read/ex_oni_prochitali_pismo_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/ru/verbs/ru_audio_to_read/audio_vy_chitaete_f.mp3",
         "audio/ru/verbs/ru_audio_to_read/audio_oni_chitayut_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_read/ex_ya_chitayu_knigu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_read/ex_ty_chitaesh_zhurnal_m.mp3",
+        "audio/ru/verbs/ru_audio_to_read/ex_on_chitaet_gazetu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_read/ex_my_chitaem_rasskaz_m.mp3",
+        "audio/ru/verbs/ru_audio_to_read/ex_vy_chitaete_stikhotvorenie_m.mp3",
+        "audio/ru/verbs/ru_audio_to_read/ex_oni_chitayut_pismo_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_read/ex_ya_chitayu_knigu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_read/ex_ty_chitaesh_zhurnal_f.mp3",
+        "audio/ru/verbs/ru_audio_to_read/ex_on_chitaet_gazetu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_read/ex_my_chitaem_rasskaz_f.mp3",
+        "audio/ru/verbs/ru_audio_to_read/ex_vy_chitaete_stikhotvorenie_f.mp3",
+        "audio/ru/verbs/ru_audio_to_read/ex_oni_chitayut_pismo_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/ru/verbs/ru_audio_to_read/audio_vy_budete_chitat_f.mp3",
         "audio/ru/verbs/ru_audio_to_read/audio_oni_budut_chitat_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_read/ex_ya_budu_chitat_knigu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_read/ex_ty_budesh_chitat_zhurnal_m.mp3",
+        "audio/ru/verbs/ru_audio_to_read/ex_on_budet_chitat_gazetu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_read/ex_my_budem_chitat_rasskaz_m.mp3",
+        "audio/ru/verbs/ru_audio_to_read/ex_vy_budete_chitat_stikhotvorenie_m.mp3",
+        "audio/ru/verbs/ru_audio_to_read/ex_oni_budut_chitat_pismo_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_read/ex_ya_budu_chitat_knigu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_read/ex_ty_budesh_chitat_zhurnal_f.mp3",
+        "audio/ru/verbs/ru_audio_to_read/ex_on_budet_chitat_gazetu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_read/ex_my_budem_chitat_rasskaz_f.mp3",
+        "audio/ru/verbs/ru_audio_to_read/ex_vy_budete_chitat_stikhotvorenie_f.mp3",
+        "audio/ru/verbs/ru_audio_to_read/ex_oni_budut_chitat_pismo_f.mp3"
+      ]
+    }
   }
 }

@@ -58,7 +58,25 @@
         "audio/ru/verbs/ru_audio_to_drink/audio_vy_pili_f.mp3",
         "audio/ru/verbs/ru_audio_to_drink/audio_oni_pili_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_drink/ex_ya_pil_vodu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_drink/ex_ty_pil_kofe_m.mp3",
+        "audio/ru/verbs/ru_audio_to_drink/ex_on_pil_chay_m.mp3",
+        "audio/ru/verbs/ru_audio_to_drink/ex_my_pili_pivo_m.mp3",
+        "audio/ru/verbs/ru_audio_to_drink/ex_vy_pili_vino_m.mp3",
+        "audio/ru/verbs/ru_audio_to_drink/ex_oni_pili_sok_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_drink/ex_ya_pil_vodu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_drink/ex_ty_pil_kofe_f.mp3",
+        "audio/ru/verbs/ru_audio_to_drink/ex_on_pil_chay_f.mp3",
+        "audio/ru/verbs/ru_audio_to_drink/ex_my_pili_pivo_f.mp3",
+        "audio/ru/verbs/ru_audio_to_drink/ex_vy_pili_vino_f.mp3",
+        "audio/ru/verbs/ru_audio_to_drink/ex_oni_pili_sok_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/ru/verbs/ru_audio_to_drink/audio_vy_pyote_f.mp3",
         "audio/ru/verbs/ru_audio_to_drink/audio_oni_pyut_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_drink/ex_ya_pyu_vodu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_drink/ex_ty_pyosh_kofe_m.mp3",
+        "audio/ru/verbs/ru_audio_to_drink/ex_on_pyot_chay_m.mp3",
+        "audio/ru/verbs/ru_audio_to_drink/ex_my_pyom_pivo_m.mp3",
+        "audio/ru/verbs/ru_audio_to_drink/ex_vy_pyote_vino_m.mp3",
+        "audio/ru/verbs/ru_audio_to_drink/ex_oni_pyut_sok_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_drink/ex_ya_pyu_vodu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_drink/ex_ty_pyosh_kofe_f.mp3",
+        "audio/ru/verbs/ru_audio_to_drink/ex_on_pyot_chay_f.mp3",
+        "audio/ru/verbs/ru_audio_to_drink/ex_my_pyom_pivo_f.mp3",
+        "audio/ru/verbs/ru_audio_to_drink/ex_vy_pyote_vino_f.mp3",
+        "audio/ru/verbs/ru_audio_to_drink/ex_oni_pyut_sok_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/ru/verbs/ru_audio_to_drink/audio_vy_budete_pit_f.mp3",
         "audio/ru/verbs/ru_audio_to_drink/audio_oni_budut_pit_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_drink/ex_ya_budu_pit_vodu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_drink/ex_ty_budesh_pit_kofe_m.mp3",
+        "audio/ru/verbs/ru_audio_to_drink/ex_on_budet_pit_chay_m.mp3",
+        "audio/ru/verbs/ru_audio_to_drink/ex_my_budem_pit_pivo_m.mp3",
+        "audio/ru/verbs/ru_audio_to_drink/ex_vy_budete_pit_vino_m.mp3",
+        "audio/ru/verbs/ru_audio_to_drink/ex_oni_budut_pit_sok_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_drink/ex_ya_budu_pit_vodu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_drink/ex_ty_budesh_pit_kofe_f.mp3",
+        "audio/ru/verbs/ru_audio_to_drink/ex_on_budet_pit_chay_f.mp3",
+        "audio/ru/verbs/ru_audio_to_drink/ex_my_budem_pit_pivo_f.mp3",
+        "audio/ru/verbs/ru_audio_to_drink/ex_vy_budete_pit_vino_f.mp3",
+        "audio/ru/verbs/ru_audio_to_drink/ex_oni_budut_pit_sok_f.mp3"
+      ]
+    }
   }
 }

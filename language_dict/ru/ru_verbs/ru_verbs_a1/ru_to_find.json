@@ -58,7 +58,25 @@
         "audio/ru/verbs/ru_audio_to_find/audio_vy_nashli_f.mp3",
         "audio/ru/verbs/ru_audio_to_find/audio_oni_nashli_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_find/ex_ya_nashyol_svoy_klyuch_m.mp3",
+        "audio/ru/verbs/ru_audio_to_find/ex_ty_nashyol_svoy_telefon_m.mp3",
+        "audio/ru/verbs/ru_audio_to_find/ex_on_nashyol_svoy_koshelyok_m.mp3",
+        "audio/ru/verbs/ru_audio_to_find/ex_my_nashli_reshenie_m.mp3",
+        "audio/ru/verbs/ru_audio_to_find/ex_vy_nashli_klyuchi_m.mp3",
+        "audio/ru/verbs/ru_audio_to_find/ex_oni_nashli_koshku_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_find/ex_ya_nashyol_svoy_klyuch_f.mp3",
+        "audio/ru/verbs/ru_audio_to_find/ex_ty_nashyol_svoy_telefon_f.mp3",
+        "audio/ru/verbs/ru_audio_to_find/ex_on_nashyol_svoy_koshelyok_f.mp3",
+        "audio/ru/verbs/ru_audio_to_find/ex_my_nashli_reshenie_f.mp3",
+        "audio/ru/verbs/ru_audio_to_find/ex_vy_nashli_klyuchi_f.mp3",
+        "audio/ru/verbs/ru_audio_to_find/ex_oni_nashli_koshku_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/ru/verbs/ru_audio_to_find/audio_vy_nakhodite_f.mp3",
         "audio/ru/verbs/ru_audio_to_find/audio_oni_nakhodyat_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_find/ex_ya_ne_nakhozhu_svoy_klyuch_m.mp3",
+        "audio/ru/verbs/ru_audio_to_find/ex_ty_nakhodish_svoy_telefon_m.mp3",
+        "audio/ru/verbs/ru_audio_to_find/ex_on_nakhodit_svoy_koshelyok_m.mp3",
+        "audio/ru/verbs/ru_audio_to_find/ex_my_nakhodim_reshenie_m.mp3",
+        "audio/ru/verbs/ru_audio_to_find/ex_vy_nakhodite_klyuchi_m.mp3",
+        "audio/ru/verbs/ru_audio_to_find/ex_oni_nakhodyat_koshku_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_find/ex_ya_ne_nakhozhu_svoy_klyuch_f.mp3",
+        "audio/ru/verbs/ru_audio_to_find/ex_ty_nakhodish_svoy_telefon_f.mp3",
+        "audio/ru/verbs/ru_audio_to_find/ex_on_nakhodit_svoy_koshelyok_f.mp3",
+        "audio/ru/verbs/ru_audio_to_find/ex_my_nakhodim_reshenie_f.mp3",
+        "audio/ru/verbs/ru_audio_to_find/ex_vy_nakhodite_klyuchi_f.mp3",
+        "audio/ru/verbs/ru_audio_to_find/ex_oni_nakhodyat_koshku_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/ru/verbs/ru_audio_to_find/audio_vy_naydyote_f.mp3",
         "audio/ru/verbs/ru_audio_to_find/audio_oni_naydut_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_find/ex_ya_naydu_svoy_klyuch_m.mp3",
+        "audio/ru/verbs/ru_audio_to_find/ex_ty_naydyosh_svoy_telefon_m.mp3",
+        "audio/ru/verbs/ru_audio_to_find/ex_on_naydyot_svoy_koshelyok_m.mp3",
+        "audio/ru/verbs/ru_audio_to_find/ex_my_naydyom_reshenie_m.mp3",
+        "audio/ru/verbs/ru_audio_to_find/ex_vy_naydyote_klyuchi_m.mp3",
+        "audio/ru/verbs/ru_audio_to_find/ex_oni_naydut_koshku_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_find/ex_ya_naydu_svoy_klyuch_f.mp3",
+        "audio/ru/verbs/ru_audio_to_find/ex_ty_naydyosh_svoy_telefon_f.mp3",
+        "audio/ru/verbs/ru_audio_to_find/ex_on_naydyot_svoy_koshelyok_f.mp3",
+        "audio/ru/verbs/ru_audio_to_find/ex_my_naydyom_reshenie_f.mp3",
+        "audio/ru/verbs/ru_audio_to_find/ex_vy_naydyote_klyuchi_f.mp3",
+        "audio/ru/verbs/ru_audio_to_find/ex_oni_naydut_koshku_f.mp3"
+      ]
+    }
   }
 }

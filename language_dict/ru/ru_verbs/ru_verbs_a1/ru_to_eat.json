@@ -58,7 +58,25 @@
         "audio/ru/verbs/ru_audio_to_eat/audio_vy_eli_f.mp3",
         "audio/ru/verbs/ru_audio_to_eat/audio_oni_eli_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_eat/ex_ya_el_zavtrak_m.mp3",
+        "audio/ru/verbs/ru_audio_to_eat/ex_ty_el_obed_m.mp3",
+        "audio/ru/verbs/ru_audio_to_eat/ex_on_el_uzhin_m.mp3",
+        "audio/ru/verbs/ru_audio_to_eat/ex_my_eli_vmeste_m.mp3",
+        "audio/ru/verbs/ru_audio_to_eat/ex_vy_eli_pitstsu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_eat/ex_oni_eli_sushi_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_eat/ex_ya_el_zavtrak_f.mp3",
+        "audio/ru/verbs/ru_audio_to_eat/ex_ty_el_obed_f.mp3",
+        "audio/ru/verbs/ru_audio_to_eat/ex_on_el_uzhin_f.mp3",
+        "audio/ru/verbs/ru_audio_to_eat/ex_my_eli_vmeste_f.mp3",
+        "audio/ru/verbs/ru_audio_to_eat/ex_vy_eli_pitstsu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_eat/ex_oni_eli_sushi_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/ru/verbs/ru_audio_to_eat/audio_vy_edite_f.mp3",
         "audio/ru/verbs/ru_audio_to_eat/audio_oni_edyat_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_eat/ex_ya_em_zavtrak_m.mp3",
+        "audio/ru/verbs/ru_audio_to_eat/ex_ty_esh_obed_m.mp3",
+        "audio/ru/verbs/ru_audio_to_eat/ex_on_est_uzhin_m.mp3",
+        "audio/ru/verbs/ru_audio_to_eat/ex_my_edim_vmeste_m.mp3",
+        "audio/ru/verbs/ru_audio_to_eat/ex_vy_edite_pitstsu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_eat/ex_oni_edyat_sushi_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_eat/ex_ya_em_zavtrak_f.mp3",
+        "audio/ru/verbs/ru_audio_to_eat/ex_ty_esh_obed_f.mp3",
+        "audio/ru/verbs/ru_audio_to_eat/ex_on_est_uzhin_f.mp3",
+        "audio/ru/verbs/ru_audio_to_eat/ex_my_edim_vmeste_f.mp3",
+        "audio/ru/verbs/ru_audio_to_eat/ex_vy_edite_pitstsu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_eat/ex_oni_edyat_sushi_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/ru/verbs/ru_audio_to_eat/audio_vy_budete_est_f.mp3",
         "audio/ru/verbs/ru_audio_to_eat/audio_oni_budut_est_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_eat/ex_ya_budu_est_zavtrak_m.mp3",
+        "audio/ru/verbs/ru_audio_to_eat/ex_ty_budesh_est_obed_m.mp3",
+        "audio/ru/verbs/ru_audio_to_eat/ex_on_budet_est_uzhin_m.mp3",
+        "audio/ru/verbs/ru_audio_to_eat/ex_my_budem_est_vmeste_m.mp3",
+        "audio/ru/verbs/ru_audio_to_eat/ex_vy_budete_est_pitstsu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_eat/ex_oni_budut_est_sushi_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_eat/ex_ya_budu_est_zavtrak_f.mp3",
+        "audio/ru/verbs/ru_audio_to_eat/ex_ty_budesh_est_obed_f.mp3",
+        "audio/ru/verbs/ru_audio_to_eat/ex_on_budet_est_uzhin_f.mp3",
+        "audio/ru/verbs/ru_audio_to_eat/ex_my_budem_est_vmeste_f.mp3",
+        "audio/ru/verbs/ru_audio_to_eat/ex_vy_budete_est_pitstsu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_eat/ex_oni_budut_est_sushi_f.mp3"
+      ]
+    }
   }
 }

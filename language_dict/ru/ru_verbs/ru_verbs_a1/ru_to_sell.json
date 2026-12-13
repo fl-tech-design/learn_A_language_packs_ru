@@ -58,7 +58,25 @@
         "audio/ru/verbs/ru_audio_to_sell/audio_vy_prodavali_f.mp3",
         "audio/ru/verbs/ru_audio_to_sell/audio_oni_prodavali_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_sell/ex_ya_prodal_svoyu_mashinu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_sell/ex_ty_prodal_svoy_telefon_m.mp3",
+        "audio/ru/verbs/ru_audio_to_sell/ex_on_prodal_svoy_velosiped_m.mp3",
+        "audio/ru/verbs/ru_audio_to_sell/ex_my_prodali_nash_dom_m.mp3",
+        "audio/ru/verbs/ru_audio_to_sell/ex_vy_prodali_svoyu_mebel_m.mp3",
+        "audio/ru/verbs/ru_audio_to_sell/ex_oni_prodali_svoyu_mashinu_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_sell/ex_ya_prodal_svoyu_mashinu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_sell/ex_ty_prodal_svoy_telefon_f.mp3",
+        "audio/ru/verbs/ru_audio_to_sell/ex_on_prodal_svoy_velosiped_f.mp3",
+        "audio/ru/verbs/ru_audio_to_sell/ex_my_prodali_nash_dom_f.mp3",
+        "audio/ru/verbs/ru_audio_to_sell/ex_vy_prodali_svoyu_mebel_f.mp3",
+        "audio/ru/verbs/ru_audio_to_sell/ex_oni_prodali_svoyu_mashinu_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/ru/verbs/ru_audio_to_sell/audio_vy_prodayote_f.mp3",
         "audio/ru/verbs/ru_audio_to_sell/audio_oni_prodayut_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_sell/ex_ya_prodayu_svoyu_mashinu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_sell/ex_ty_prodayosh_svoy_telefon_m.mp3",
+        "audio/ru/verbs/ru_audio_to_sell/ex_on_prodayot_svoy_velosiped_m.mp3",
+        "audio/ru/verbs/ru_audio_to_sell/ex_my_prodayom_nash_dom_m.mp3",
+        "audio/ru/verbs/ru_audio_to_sell/ex_vy_prodayote_svoyu_mebel_m.mp3",
+        "audio/ru/verbs/ru_audio_to_sell/ex_oni_prodayut_svoyu_mashinu_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_sell/ex_ya_prodayu_svoyu_mashinu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_sell/ex_ty_prodayosh_svoy_telefon_f.mp3",
+        "audio/ru/verbs/ru_audio_to_sell/ex_on_prodayot_svoy_velosiped_f.mp3",
+        "audio/ru/verbs/ru_audio_to_sell/ex_my_prodayom_nash_dom_f.mp3",
+        "audio/ru/verbs/ru_audio_to_sell/ex_vy_prodayote_svoyu_mebel_f.mp3",
+        "audio/ru/verbs/ru_audio_to_sell/ex_oni_prodayut_svoyu_mashinu_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/ru/verbs/ru_audio_to_sell/audio_vy_budete_prodavat_f.mp3",
         "audio/ru/verbs/ru_audio_to_sell/audio_oni_budut_prodavat_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_sell/ex_ya_prodam_svoyu_mashinu_m.mp3",
+        "audio/ru/verbs/ru_audio_to_sell/ex_ty_prodash_svoy_telefon_m.mp3",
+        "audio/ru/verbs/ru_audio_to_sell/ex_on_prodast_svoy_velosiped_m.mp3",
+        "audio/ru/verbs/ru_audio_to_sell/ex_my_prodadim_nash_dom_m.mp3",
+        "audio/ru/verbs/ru_audio_to_sell/ex_vy_prodadite_svoyu_mebel_m.mp3",
+        "audio/ru/verbs/ru_audio_to_sell/ex_oni_prodadut_svoyu_mashinu_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_sell/ex_ya_prodam_svoyu_mashinu_f.mp3",
+        "audio/ru/verbs/ru_audio_to_sell/ex_ty_prodash_svoy_telefon_f.mp3",
+        "audio/ru/verbs/ru_audio_to_sell/ex_on_prodast_svoy_velosiped_f.mp3",
+        "audio/ru/verbs/ru_audio_to_sell/ex_my_prodadim_nash_dom_f.mp3",
+        "audio/ru/verbs/ru_audio_to_sell/ex_vy_prodadite_svoyu_mebel_f.mp3",
+        "audio/ru/verbs/ru_audio_to_sell/ex_oni_prodadut_svoyu_mashinu_f.mp3"
+      ]
+    }
   }
 }

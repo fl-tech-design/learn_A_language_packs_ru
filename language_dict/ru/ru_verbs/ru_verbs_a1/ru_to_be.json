@@ -58,7 +58,25 @@
         "audio/ru/verbs/ru_audio_to_be/audio_vy_byli_f.mp3",
         "audio/ru/verbs/ru_audio_to_be/audio_oni_byli_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_be/ex_ya_byl_v_parke_m.mp3",
+        "audio/ru/verbs/ru_audio_to_be/ex_ty_byl_ustavshim_m.mp3",
+        "audio/ru/verbs/ru_audio_to_be/ex_on_byl_schastliv_m.mp3",
+        "audio/ru/verbs/ru_audio_to_be/ex_my_byli_doma_m.mp3",
+        "audio/ru/verbs/ru_audio_to_be/ex_vy_opozdali_m.mp3",
+        "audio/ru/verbs/ru_audio_to_be/ex_oni_byli_druzhelyubnymi_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_be/ex_ya_byl_v_parke_f.mp3",
+        "audio/ru/verbs/ru_audio_to_be/ex_ty_byl_ustavshim_f.mp3",
+        "audio/ru/verbs/ru_audio_to_be/ex_on_byl_schastliv_f.mp3",
+        "audio/ru/verbs/ru_audio_to_be/ex_my_byli_doma_f.mp3",
+        "audio/ru/verbs/ru_audio_to_be/ex_vy_opozdali_f.mp3",
+        "audio/ru/verbs/ru_audio_to_be/ex_oni_byli_druzhelyubnymi_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/ru/verbs/ru_audio_to_be/audio_vy_est_f.mp3",
         "audio/ru/verbs/ru_audio_to_be/audio_oni_est_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_be/ex_ya_ustal_m.mp3",
+        "audio/ru/verbs/ru_audio_to_be/ex_ty_druzhelyubnyy_m.mp3",
+        "audio/ru/verbs/ru_audio_to_be/ex_on_schastliv_m.mp3",
+        "audio/ru/verbs/ru_audio_to_be/ex_my_doma_m.mp3",
+        "audio/ru/verbs/ru_audio_to_be/ex_vy_opazdyvaete_m.mp3",
+        "audio/ru/verbs/ru_audio_to_be/ex_oni_druzhelyubnye_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_be/ex_ya_ustal_f.mp3",
+        "audio/ru/verbs/ru_audio_to_be/ex_ty_druzhelyubnyy_f.mp3",
+        "audio/ru/verbs/ru_audio_to_be/ex_on_schastliv_f.mp3",
+        "audio/ru/verbs/ru_audio_to_be/ex_my_doma_f.mp3",
+        "audio/ru/verbs/ru_audio_to_be/ex_vy_opazdyvaete_f.mp3",
+        "audio/ru/verbs/ru_audio_to_be/ex_oni_druzhelyubnye_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/ru/verbs/ru_audio_to_be/audio_vy_budete_f.mp3",
         "audio/ru/verbs/ru_audio_to_be/audio_oni_budut_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/ru/verbs/ru_audio_to_be/ex_ya_budu_tam_m.mp3",
+        "audio/ru/verbs/ru_audio_to_be/ex_ty_budesh_schastliv_m.mp3",
+        "audio/ru/verbs/ru_audio_to_be/ex_on_budet_zdes_m.mp3",
+        "audio/ru/verbs/ru_audio_to_be/ex_my_budem_tam_m.mp3",
+        "audio/ru/verbs/ru_audio_to_be/ex_vy_opozdaete_m.mp3",
+        "audio/ru/verbs/ru_audio_to_be/ex_oni_budut_gotovy_m.mp3"
+      ],
+      "female": [
+        "audio/ru/verbs/ru_audio_to_be/ex_ya_budu_tam_f.mp3",
+        "audio/ru/verbs/ru_audio_to_be/ex_ty_budesh_schastliv_f.mp3",
+        "audio/ru/verbs/ru_audio_to_be/ex_on_budet_zdes_f.mp3",
+        "audio/ru/verbs/ru_audio_to_be/ex_my_budem_tam_f.mp3",
+        "audio/ru/verbs/ru_audio_to_be/ex_vy_opozdaete_f.mp3",
+        "audio/ru/verbs/ru_audio_to_be/ex_oni_budut_gotovy_f.mp3"
+      ]
+    }
   }
 }
