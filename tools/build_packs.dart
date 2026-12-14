@@ -13,7 +13,8 @@
 //
 // ZIP layout (mirrors the app's paths, so extracted packs work unchanged):
 //   pack.json
-//   language_dict/<lang>/<lang>_<category>/...   only this course's level
+//   language_dict/<lang>_<category>/...          only this course's level
+//                                                (flat layout, Ticket #125)
 //   audio/<lang>/...                             audio referenced by the level
 //   grammar/grammar_<lang>/...                   grammar of this level
 //
@@ -29,8 +30,9 @@ import 'dart:convert';
 import 'dart:io';
 
 /// Pack version. Bump for every content change. The matching GitHub Release
-/// tag is `packs-v<version>`; all download URLs derive from it (immutable).
-const String packVersion = '1.7.2';
+/// tag is `<level>-v<version>` (e.g. `a1-v1.8.0`); all download URLs derive
+/// from it (immutable).
+const String packVersion = '1.8.0';
 
 /// Format version of `pack.json` and `manifest/v2/manifest.json`.
 const int schemaVersion = 2;
@@ -42,10 +44,14 @@ const List<String> languageCodes = ['ru'];
 const List<String> levelTokens = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
 
 /// Minimum app version required to install these course packs.
-const String minAppVersion = '1.27.0';
+///
+/// 1.28.0 is the first app version that reads the flat dictionary layout
+/// (Ticket #125). Older versions would install these packs without any usable
+/// dictionaries, so they must be refused (Ticket #126).
+const String minAppVersion = '1.28.0';
 
-/// Base URL for immutable download assets: versioned paths under `dist/` in
-/// this repository's `main` branch (served via raw.githubusercontent.com).
+/// Base URL for the immutable release assets
+/// (`<level>-v<version>/pack_<lang>_<level>.zip` per GitHub Release).
 const String downloadUrlBase =
     'https://github.com/fl-tech-design/learn_A_language_packs_ru/releases/download';
 
@@ -158,6 +164,16 @@ Future<void> main() async {
       final grammar = grammarByLevel[lvl] ?? const <String>[];
       await _copyFiles(root, stage, grammar);
       included.addAll(grammar);
+
+      // Regression guard (Ticket #126): the app (>= 1.28.0) reads ONLY the
+      // flat layout `language_dict/<lang>_<category>/...`. A pack containing
+      // `language_dict/<lang>/...` would install "successfully" but stay
+      // empty, so such a pack must never be built.
+      for (final rel in included) {
+        if (rel.startsWith('language_dict/$lang/')) {
+          _fail('${lang}_$lvl: legacy dictionary path in pack: $rel');
+        }
+      }
 
       final contents = <String>[
         if (await Directory('${stage.path}/language_dict').exists())
@@ -286,22 +302,37 @@ Future<Set<String>> _listFiles(Directory root, String relDir) async {
 
 /// Collects the dictionary units of [lang] by level and registers every
 /// source file. Aborts on layouts without a valid level suffix.
+///
+/// Flat layout (Ticket #125): the category folders live directly below
+/// `language_dict/` and carry the language prefix
+/// (`language_dict/<lang>_<category>/`). The former redundant language folder
+/// (`language_dict/<lang>/<lang>_<category>/`) is a hard error: the app since
+/// 1.28.0 reads only the flat layout, so such a pack would install without any
+/// usable dictionaries.
 Future<Map<String, List<_DictUnit>>> _collectDictUnits(
     Directory root, String lang, Set<String> sourceFiles) async {
   final result = <String, List<_DictUnit>>{};
-  final langDir = Directory('${root.path}/language_dict/$lang');
-  if (!await langDir.exists()) return result;
+  final dictRoot = Directory('${root.path}/language_dict');
+  if (!await dictRoot.exists()) return result;
 
   final categoryPrefix = '${lang}_';
-  await for (final category in langDir.list(followLinks: false)) {
+  await for (final category in dictRoot.list(followLinks: false)) {
     final categoryName = _lastSegment(category.path);
     if (category is! Directory) {
-      _fail('language_dict/$lang: unexpected entry $categoryName');
+      _fail('language_dict: unexpected entry $categoryName');
+    }
+    if (categoryName == lang) {
+      _fail('language_dict/$lang: legacy double folder (Ticket #125) - '
+          'category folders belong directly below language_dict/');
     }
     if (!categoryName.startsWith(categoryPrefix)) {
-      _fail('language_dict/$lang: unexpected folder $categoryName');
+      _fail('language_dict: unexpected folder $categoryName '
+          '(expected "${lang}_<category>")');
     }
     final categoryKey = categoryName.substring(categoryPrefix.length);
+    if (categoryKey.isEmpty) {
+      _fail('language_dict: folder without category name: $categoryName');
+    }
     final levelPrefix = '${lang}_${categoryKey}_';
 
     await for (final entry in category.list(followLinks: false)) {
@@ -313,30 +344,30 @@ Future<Map<String, List<_DictUnit>>> _collectDictUnits(
             ? name.substring(levelPrefix.length)
             : null;
         if (level == null || !levelTokens.contains(level)) {
-          _fail('language_dict/$lang/$categoryName: folder without valid '
+          _fail('language_dict/$categoryName: folder without valid '
               'level: $name');
         }
-        final relPath = 'language_dict/$lang/$categoryName/$name';
+        final relPath = 'language_dict/$categoryName/$name';
         (result[level] ??= <_DictUnit>[]).add(_DictUnit(relPath, true));
         sourceFiles.addAll(await _listFiles(root, relPath));
         continue;
       }
 
       if (entry is! File) {
-        _fail('language_dict/$lang/$categoryName: unexpected entry $name');
+        _fail('language_dict/$categoryName: unexpected entry $name');
       }
       if (!name.endsWith('.json')) {
-        _fail('language_dict/$lang/$categoryName: unexpected file $name');
+        _fail('language_dict/$categoryName: unexpected file $name');
       }
       final stem = name.substring(0, name.length - 5);
       final level = stem.startsWith(levelPrefix)
           ? stem.substring(levelPrefix.length)
           : null;
       if (level == null || !levelTokens.contains(level)) {
-        _fail('language_dict/$lang/$categoryName: file without valid level: '
+        _fail('language_dict/$categoryName: file without valid level: '
             '$name');
       }
-      final relPath = 'language_dict/$lang/$categoryName/$name';
+      final relPath = 'language_dict/$categoryName/$name';
       (result[level] ??= <_DictUnit>[]).add(_DictUnit(relPath, false));
       sourceFiles.add(relPath);
     }
