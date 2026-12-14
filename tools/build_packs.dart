@@ -55,7 +55,7 @@ const String minAppVersion = '1.28.0';
 const String downloadUrlBase =
     'https://github.com/fl-tech-design/learn_A_language_packs_ru/releases/download';
 
-const String licenseNote = 'See repository / app license';
+const String licenseNote = 'Code: GPL-3.0-or-later; Content: CC-BY-SA-4.0; Audio: see NOTICE';
 
 /// Top-level folder of all audio files inside the app data directory.
 const String audioRoot = 'audio';
