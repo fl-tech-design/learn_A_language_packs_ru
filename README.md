@@ -25,6 +25,13 @@ dart run tools/build_packs.dart
 Writes one ZIP per course to `build/dist/<level>/pack_ru_<level>.zip` and
 regenerates `manifest/manifest.json`.
 
+## Version synchronization
+
+All language repos share **one version number**. Work on *all* affected
+packages first; bump `packVersion` and publish the releases only when every
+package is finished - the new shared release version is published for all
+language packs together, never for a single language alone.
+
 ## Release (one release per course)
 
 ```bash
