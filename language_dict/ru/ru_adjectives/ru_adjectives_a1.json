@@ -13,6 +13,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_bolshoy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_bolshoy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_bolshoy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_bolshoy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_bolshoy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_bolshoy_ex2_f.mp3"
+            ]
         }
     },
     "маленький": {
@@ -29,6 +39,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_malenkiy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_malenkiy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_malenkiy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_malenkiy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_malenkiy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_malenkiy_ex2_f.mp3"
+            ]
         }
     },
     "длинный": {
@@ -45,6 +65,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_dlinnyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_dlinnyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_dlinnyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_dlinnyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_dlinnyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_dlinnyy_ex2_f.mp3"
+            ]
         }
     },
     "короткий": {
@@ -61,6 +91,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_korotkiy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_korotkiy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_korotkiy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_korotkiy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_korotkiy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_korotkiy_ex2_f.mp3"
+            ]
         }
     },
     "высокий": {
@@ -77,6 +117,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_vysokiy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_vysokiy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_vysokiy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_vysokiy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_vysokiy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_vysokiy_ex2_f.mp3"
+            ]
         }
     },
     "низкий": {
@@ -93,6 +143,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_nizkiy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_nizkiy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_nizkiy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_nizkiy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_nizkiy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_nizkiy_ex2_f.mp3"
+            ]
         }
     },
     "глубокий": {
@@ -109,6 +169,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_glubokiy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_glubokiy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_glubokiy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_glubokiy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_glubokiy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_glubokiy_ex2_f.mp3"
+            ]
         }
     },
     "широкий": {
@@ -125,6 +195,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_shirokiy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_shirokiy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_shirokiy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_shirokiy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_shirokiy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_shirokiy_ex2_f.mp3"
+            ]
         }
     },
     "узкий": {
@@ -141,6 +221,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_uzkiy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_uzkiy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_uzkiy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_uzkiy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_uzkiy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_uzkiy_ex2_f.mp3"
+            ]
         }
     },
     "толстый": {
@@ -157,6 +247,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_tolstyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_tolstyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_tolstyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_tolstyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_tolstyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_tolstyy_ex2_f.mp3"
+            ]
         }
     },
     "тонкий": {
@@ -173,6 +273,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_tonkiy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_tonkiy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_tonkiy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_tonkiy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_tonkiy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_tonkiy_ex2_f.mp3"
+            ]
         }
     },
     "далёкий": {
@@ -190,6 +300,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_dalyokiy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_dalyokiy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_dalyokiy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_dalyokiy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_dalyokiy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_dalyokiy_ex2_f.mp3"
+            ]
         }
     },
     "тесный": {
@@ -207,6 +327,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_tesnyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_tesnyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_tesnyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_tesnyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_tesnyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_tesnyy_ex2_f.mp3"
+            ]
         }
     },
     "лёгкий": {
@@ -223,6 +353,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_lyogkiy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_lyogkiy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_lyogkiy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_lyogkiy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_lyogkiy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_lyogkiy_ex2_f.mp3"
+            ]
         }
     },
     "тяжёлый": {
@@ -239,6 +379,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_tyazhyolyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_tyazhyolyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_tyazhyolyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_tyazhyolyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_tyazhyolyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_tyazhyolyy_ex2_f.mp3"
+            ]
         }
     },
     "хороший": {
@@ -255,6 +405,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_khoroshiy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_khoroshiy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_khoroshiy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_khoroshiy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_khoroshiy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_khoroshiy_ex2_f.mp3"
+            ]
         }
     },
     "плохой": {
@@ -271,6 +431,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_plokhoy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_plokhoy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_plokhoy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_plokhoy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_plokhoy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_plokhoy_ex2_f.mp3"
+            ]
         }
     },
     "дешёвый": {
@@ -287,6 +457,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_deshyovyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_deshyovyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_deshyovyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_deshyovyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_deshyovyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_deshyovyy_ex2_f.mp3"
+            ]
         }
     },
     "дорогой": {
@@ -303,6 +483,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_dorogoy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_dorogoy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_dorogoy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_dorogoy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_dorogoy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_dorogoy_ex2_f.mp3"
+            ]
         }
     },
     "простой": {
@@ -319,6 +509,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_prostoy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_prostoy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_prostoy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_prostoy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_prostoy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_prostoy_ex2_f.mp3"
+            ]
         }
     },
     "сложный": {
@@ -335,6 +535,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_slozhnyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_slozhnyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_slozhnyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_slozhnyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_slozhnyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_slozhnyy_ex2_f.mp3"
+            ]
         }
     },
     "важный": {
@@ -351,6 +561,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_vazhnyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_vazhnyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_vazhnyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_vazhnyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_vazhnyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_vazhnyy_ex2_f.mp3"
+            ]
         }
     },
     "правильный": {
@@ -365,6 +585,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_pravilnyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_pravilnyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_pravilnyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_pravilnyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_pravilnyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_pravilnyy_ex2_f.mp3"
+            ]
         }
     },
     "неправильный": {
@@ -379,6 +609,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_nepravilnyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_nepravilnyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_nepravilnyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_nepravilnyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_nepravilnyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_nepravilnyy_ex2_f.mp3"
+            ]
         }
     },
     "красивый": {
@@ -395,6 +635,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_krasivyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_krasivyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_krasivyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_krasivyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_krasivyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_krasivyy_ex2_f.mp3"
+            ]
         }
     },
     "некрасивый": {
@@ -412,6 +662,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_nekrasivyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_nekrasivyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_nekrasivyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_nekrasivyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_nekrasivyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_nekrasivyy_ex2_f.mp3"
+            ]
         }
     },
     "интересный": {
@@ -428,6 +688,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_interesnyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_interesnyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_interesnyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_interesnyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_interesnyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_interesnyy_ex2_f.mp3"
+            ]
         }
     },
     "скучный": {
@@ -444,6 +714,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_skuchnyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_skuchnyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_skuchnyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_skuchnyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_skuchnyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_skuchnyy_ex2_f.mp3"
+            ]
         }
     },
     "удобный": {
@@ -460,6 +740,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_udobnyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_udobnyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_udobnyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_udobnyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_udobnyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_udobnyy_ex2_f.mp3"
+            ]
         }
     },
     "практичный": {
@@ -476,6 +766,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_praktichnyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_praktichnyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_praktichnyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_praktichnyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_praktichnyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_praktichnyy_ex2_f.mp3"
+            ]
         }
     },
     "старый": {
@@ -492,6 +792,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_staryy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_staryy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_staryy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_staryy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_staryy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_staryy_ex2_f.mp3"
+            ]
         }
     },
     "молодой": {
@@ -508,6 +818,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_molodoy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_molodoy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_molodoy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_molodoy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_molodoy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_molodoy_ex2_f.mp3"
+            ]
         }
     },
     "новый": {
@@ -524,6 +844,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_novyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_novyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_novyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_novyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_novyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_novyy_ex2_f.mp3"
+            ]
         }
     },
     "готовый": {
@@ -538,6 +868,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_gotovyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_gotovyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_gotovyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_gotovyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_gotovyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_gotovyy_ex2_f.mp3"
+            ]
         }
     },
     "сломанный": {
@@ -552,6 +892,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_slomannyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_slomannyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_slomannyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_slomannyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_slomannyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_slomannyy_ex2_f.mp3"
+            ]
         }
     },
     "открытый": {
@@ -566,6 +916,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_otkrytyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_otkrytyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_otkrytyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_otkrytyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_otkrytyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_otkrytyy_ex2_f.mp3"
+            ]
         }
     },
     "закрытый": {
@@ -580,6 +940,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_zakrytyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_zakrytyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_zakrytyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_zakrytyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_zakrytyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_zakrytyy_ex2_f.mp3"
+            ]
         }
     },
     "свободный": {
@@ -596,6 +966,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_svobodnyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_svobodnyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_svobodnyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_svobodnyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_svobodnyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_svobodnyy_ex2_f.mp3"
+            ]
         }
     },
     "занятый": {
@@ -610,6 +990,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_zanyatyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_zanyatyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_zanyatyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_zanyatyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_zanyatyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_zanyatyy_ex2_f.mp3"
+            ]
         }
     },
     "полный": {
@@ -626,6 +1016,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_polnyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_polnyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_polnyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_polnyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_polnyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_polnyy_ex2_f.mp3"
+            ]
         }
     },
     "пустой": {
@@ -642,6 +1042,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_pustoy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_pustoy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_pustoy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_pustoy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_pustoy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_pustoy_ex2_f.mp3"
+            ]
         }
     },
     "чистый": {
@@ -658,6 +1068,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_chistyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_chistyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_chistyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_chistyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_chistyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_chistyy_ex2_f.mp3"
+            ]
         }
     },
     "грязный": {
@@ -674,6 +1094,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_gryaznyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_gryaznyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_gryaznyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_gryaznyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_gryaznyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_gryaznyy_ex2_f.mp3"
+            ]
         }
     },
     "женатый": {
@@ -689,6 +1119,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_zhenatyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_zhenatyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_zhenatyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_zhenatyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_zhenatyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_zhenatyy_ex2_f.mp3"
+            ]
         }
     },
     "холостой": {
@@ -704,6 +1144,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_kholostoy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_kholostoy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_kholostoy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_kholostoy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_kholostoy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_kholostoy_ex2_f.mp3"
+            ]
         }
     },
     "тёплый": {
@@ -720,6 +1170,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_tyoplyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_tyoplyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_tyoplyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_tyoplyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_tyoplyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_tyoplyy_ex2_f.mp3"
+            ]
         }
     },
     "холодный": {
@@ -736,6 +1196,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_kholodnyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_kholodnyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_kholodnyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_kholodnyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_kholodnyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_kholodnyy_ex2_f.mp3"
+            ]
         }
     },
     "горячий": {
@@ -753,6 +1223,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_goryachiy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_goryachiy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_goryachiy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_goryachiy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_goryachiy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_goryachiy_ex2_f.mp3"
+            ]
         }
     },
     "прохладный": {
@@ -769,6 +1249,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_prokhladnyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_prokhladnyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_prokhladnyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_prokhladnyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_prokhladnyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_prokhladnyy_ex2_f.mp3"
+            ]
         }
     },
     "мокрый": {
@@ -785,6 +1275,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_mokryy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_mokryy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_mokryy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_mokryy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_mokryy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_mokryy_ex2_f.mp3"
+            ]
         }
     },
     "сухой": {
@@ -801,6 +1301,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_sukhoy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_sukhoy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_sukhoy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_sukhoy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_sukhoy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_sukhoy_ex2_f.mp3"
+            ]
         }
     },
     "светлый": {
@@ -817,6 +1327,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_svetlyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_svetlyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_svetlyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_svetlyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_svetlyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_svetlyy_ex2_f.mp3"
+            ]
         }
     },
     "тёмный": {
@@ -833,6 +1353,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_tyomnyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_tyomnyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_tyomnyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_tyomnyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_tyomnyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_tyomnyy_ex2_f.mp3"
+            ]
         }
     },
     "громкий": {
@@ -849,6 +1379,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_gromkiy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_gromkiy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_gromkiy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_gromkiy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_gromkiy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_gromkiy_ex2_f.mp3"
+            ]
         }
     },
     "тихий": {
@@ -865,6 +1405,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_tikhiy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_tikhiy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_tikhiy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_tikhiy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_tikhiy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_tikhiy_ex2_f.mp3"
+            ]
         }
     },
     "здоровый": {
@@ -882,6 +1432,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_zdorovyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_zdorovyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_zdorovyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_zdorovyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_zdorovyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_zdorovyy_ex2_f.mp3"
+            ]
         }
     },
     "больной": {
@@ -898,6 +1458,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_bolnoy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_bolnoy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_bolnoy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_bolnoy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_bolnoy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_bolnoy_ex2_f.mp3"
+            ]
         }
     },
     "голодный": {
@@ -914,6 +1484,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_golodnyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_golodnyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_golodnyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_golodnyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_golodnyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_golodnyy_ex2_f.mp3"
+            ]
         }
     },
     "жаждущий": {
@@ -930,6 +1510,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_zhazhdushchiy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_zhazhdushchiy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_zhazhdushchiy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_zhazhdushchiy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_zhazhdushchiy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_zhazhdushchiy_ex2_f.mp3"
+            ]
         }
     },
     "усталый": {
@@ -947,6 +1537,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_ustalyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_ustalyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_ustalyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_ustalyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_ustalyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_ustalyy_ex2_f.mp3"
+            ]
         }
     },
     "поздний": {
@@ -964,6 +1564,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_pozdniy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_pozdniy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_pozdniy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_pozdniy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_pozdniy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_pozdniy_ex2_f.mp3"
+            ]
         }
     },
     "ранний": {
@@ -981,6 +1591,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_ranniy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_ranniy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_ranniy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_ranniy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_ranniy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_ranniy_ex2_f.mp3"
+            ]
         }
     },
     "быстрый": {
@@ -997,6 +1617,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_bystryy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_bystryy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_bystryy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_bystryy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_bystryy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_bystryy_ex2_f.mp3"
+            ]
         }
     },
     "медленный": {
@@ -1013,6 +1643,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_medlennyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_medlennyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_medlennyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_medlennyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_medlennyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_medlennyy_ex2_f.mp3"
+            ]
         }
     },
     "дружелюбный": {
@@ -1029,6 +1669,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_druzhelyubnyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_druzhelyubnyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_druzhelyubnyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_druzhelyubnyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_druzhelyubnyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_druzhelyubnyy_ex2_f.mp3"
+            ]
         }
     },
     "милый": {
@@ -1045,6 +1695,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_milyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_milyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_milyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_milyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_milyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_milyy_ex2_f.mp3"
+            ]
         }
     },
     "смешной": {
@@ -1061,6 +1721,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_smeshnoy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_smeshnoy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_smeshnoy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_smeshnoy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_smeshnoy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_smeshnoy_ex2_f.mp3"
+            ]
         }
     },
     "грустный": {
@@ -1077,6 +1747,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_grustnyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_grustnyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_grustnyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_grustnyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_grustnyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_grustnyy_ex2_f.mp3"
+            ]
         }
     },
     "счастливый": {
@@ -1093,6 +1773,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_schastlivyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_schastlivyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_schastlivyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_schastlivyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_schastlivyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_schastlivyy_ex2_f.mp3"
+            ]
         }
     },
     "злой": {
@@ -1109,6 +1799,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_zloy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_zloy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_zloy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_zloy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_zloy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_zloy_ex2_f.mp3"
+            ]
         }
     },
     "спокойный": {
@@ -1125,6 +1825,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_spokoynyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_spokoynyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_spokoynyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_spokoynyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_spokoynyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_spokoynyy_ex2_f.mp3"
+            ]
         }
     },
     "вкусный": {
@@ -1140,6 +1850,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_vkusnyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_vkusnyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_vkusnyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_vkusnyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_vkusnyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_vkusnyy_ex2_f.mp3"
+            ]
         }
     },
     "сладкий": {
@@ -1156,6 +1876,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_sladkiy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_sladkiy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_sladkiy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_sladkiy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_sladkiy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_sladkiy_ex2_f.mp3"
+            ]
         }
     },
     "солёный": {
@@ -1171,6 +1901,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_solyonyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_solyonyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_solyonyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_solyonyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_solyonyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_solyonyy_ex2_f.mp3"
+            ]
         }
     },
     "кислый": {
@@ -1187,6 +1927,16 @@
         "audio": {
             "male": "audio/ru/adjectives/ru_audio_kislyy_m.mp3",
             "female": "audio/ru/adjectives/ru_audio_kislyy_f.mp3"
+        },
+        "examples_audio": {
+            "male": [
+                "audio/ru/adjectives/ru_audio_kislyy_ex1_m.mp3",
+                "audio/ru/adjectives/ru_audio_kislyy_ex2_m.mp3"
+            ],
+            "female": [
+                "audio/ru/adjectives/ru_audio_kislyy_ex1_f.mp3",
+                "audio/ru/adjectives/ru_audio_kislyy_ex2_f.mp3"
+            ]
         }
     }
 }

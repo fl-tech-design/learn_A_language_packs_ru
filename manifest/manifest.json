@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "version": "1.7.0",
+  "version": "1.7.1",
   "packs": [
     {
       "id": "ru_a1",
       "lang": "ru",
       "level": "a1",
-      "version": "1.7.0",
-      "url": "https://github.com/fl-tech-design/learn_A_language_packs_ru/releases/download/a1-v1.7.0/pack_ru_a1.zip",
-      "size_bytes": 146604949,
-      "sha256": "74601c477f3f61b819282c2ae20ee4f3e6cc77c075729faf1db212bfbc77812c",
+      "version": "1.7.1",
+      "url": "https://github.com/fl-tech-design/learn_A_language_packs_ru/releases/download/a1-v1.7.1/pack_ru_a1.zip",
+      "size_bytes": 146606513,
+      "sha256": "64ba82f96be78b18cfe1e53bc900134b77d5d41b8966a5ab4529a3116e9031db",
       "min_app_version": "1.27.0",
       "contents": [
         "language_dict",
