@@ -1,6 +1,7 @@
 {
     "большой": {
         "word": "большой",
+        "ipa": "bɐlʲˈʂoj",
         "id": "size_01",
         "group": "size",
         "examples": [
@@ -27,6 +28,7 @@
     },
     "маленький": {
         "word": "маленький",
+        "ipa": "ˈmalʲɪnʲkʲɪj",
         "id": "size_02",
         "group": "size",
         "examples": [
@@ -53,6 +55,7 @@
     },
     "длинный": {
         "word": "длинный",
+        "ipa": "ˈdlʲinnɨj",
         "id": "size_03",
         "group": "size",
         "examples": [
@@ -79,6 +82,7 @@
     },
     "короткий": {
         "word": "короткий",
+        "ipa": "kɐˈrotkʲɪj",
         "id": "size_04",
         "group": "size",
         "examples": [
@@ -105,6 +109,7 @@
     },
     "высокий": {
         "word": "высокий",
+        "ipa": "vɨˈsokʲɪj",
         "id": "size_05",
         "group": "size",
         "examples": [
@@ -131,6 +136,7 @@
     },
     "низкий": {
         "word": "низкий",
+        "ipa": "ˈnʲiskʲɪj",
         "id": "size_06",
         "group": "size",
         "examples": [
@@ -157,6 +163,7 @@
     },
     "глубокий": {
         "word": "глубокий",
+        "ipa": "ɡlʊˈbokʲɪj",
         "id": "size_07",
         "group": "size",
         "examples": [
@@ -183,6 +190,7 @@
     },
     "широкий": {
         "word": "широкий",
+        "ipa": "ʂɨˈrokʲɪj",
         "id": "size_08",
         "group": "size",
         "examples": [
@@ -209,6 +217,7 @@
     },
     "узкий": {
         "word": "узкий",
+        "ipa": "ˈuskʲɪj",
         "id": "size_09",
         "group": "size",
         "examples": [
@@ -235,6 +244,7 @@
     },
     "толстый": {
         "word": "толстый",
+        "ipa": "ˈtolstɨj",
         "id": "size_10",
         "group": "size",
         "examples": [
@@ -261,6 +271,7 @@
     },
     "тонкий": {
         "word": "тонкий",
+        "ipa": "ˈtonkʲɪj",
         "id": "size_11",
         "group": "size",
         "examples": [
@@ -287,6 +298,7 @@
     },
     "далёкий": {
         "word": "далёкий",
+        "ipa": "dɐˈlʲokʲɪj",
         "id": "size_12",
         "group": "size",
         "examples": [
@@ -314,6 +326,7 @@
     },
     "тесный": {
         "word": "тесный",
+        "ipa": "ˈtʲesnɨj",
         "id": "size_13",
         "group": "size",
         "examples": [
@@ -341,6 +354,7 @@
     },
     "лёгкий": {
         "word": "лёгкий",
+        "ipa": "ˈlʲɵxkʲɪj",
         "id": "size_14",
         "group": "size",
         "examples": [
@@ -367,6 +381,7 @@
     },
     "тяжёлый": {
         "word": "тяжёлый",
+        "ipa": "tʲɪˈʐolɨj",
         "id": "size_15",
         "group": "size",
         "examples": [
@@ -393,6 +408,7 @@
     },
     "хороший": {
         "word": "хороший",
+        "ipa": "xɐˈroʂɨj",
         "id": "quality_01",
         "group": "quality",
         "examples": [
@@ -419,6 +435,7 @@
     },
     "плохой": {
         "word": "плохой",
+        "ipa": "plɐˈxoj",
         "id": "quality_02",
         "group": "quality",
         "examples": [
@@ -445,6 +462,7 @@
     },
     "дешёвый": {
         "word": "дешёвый",
+        "ipa": "dʲɪˈʂovɨj",
         "id": "quality_03",
         "group": "quality",
         "examples": [
@@ -471,6 +489,7 @@
     },
     "дорогой": {
         "word": "дорогой",
+        "ipa": "dərɐˈɡoj",
         "id": "quality_04",
         "group": "quality",
         "examples": [
@@ -497,6 +516,7 @@
     },
     "простой": {
         "word": "простой",
+        "ipa": "prɐˈstoj",
         "id": "quality_05",
         "group": "quality",
         "examples": [
@@ -523,6 +543,7 @@
     },
     "сложный": {
         "word": "сложный",
+        "ipa": "ˈsloʐnɨj",
         "id": "quality_06",
         "group": "quality",
         "examples": [
@@ -549,6 +570,7 @@
     },
     "важный": {
         "word": "важный",
+        "ipa": "ˈvaʐnɨj",
         "id": "quality_07",
         "group": "quality",
         "examples": [
@@ -575,6 +597,7 @@
     },
     "правильный": {
         "word": "правильный",
+        "ipa": "ˈpravʲɪlʲnɨj",
         "id": "quality_08",
         "group": "quality",
         "examples": [
@@ -599,6 +622,7 @@
     },
     "неправильный": {
         "word": "неправильный",
+        "ipa": "nʲɪˈpravʲɪlʲnɨj",
         "id": "quality_09",
         "group": "quality",
         "examples": [
@@ -623,6 +647,7 @@
     },
     "красивый": {
         "word": "красивый",
+        "ipa": "krɐˈsʲivɨj",
         "id": "quality_10",
         "group": "quality",
         "examples": [
@@ -649,6 +674,7 @@
     },
     "некрасивый": {
         "word": "некрасивый",
+        "ipa": "nʲɪkrɐˈsʲivɨj",
         "id": "quality_11",
         "group": "quality",
         "examples": [
@@ -676,6 +702,7 @@
     },
     "интересный": {
         "word": "интересный",
+        "ipa": "ɪntʲɪˈrʲesnɨj",
         "id": "quality_12",
         "group": "quality",
         "examples": [
@@ -702,6 +729,7 @@
     },
     "скучный": {
         "word": "скучный",
+        "ipa": "ˈskuʂnɨj",
         "id": "quality_13",
         "group": "quality",
         "examples": [
@@ -728,6 +756,7 @@
     },
     "удобный": {
         "word": "удобный",
+        "ipa": "ʊˈdobnɨj",
         "id": "quality_14",
         "group": "quality",
         "examples": [
@@ -754,6 +783,7 @@
     },
     "практичный": {
         "word": "практичный",
+        "ipa": "prɐkˈtʲitɕnɨj",
         "id": "quality_15",
         "group": "quality",
         "examples": [
@@ -780,6 +810,7 @@
     },
     "старый": {
         "word": "старый",
+        "ipa": "ˈstarɨj",
         "id": "state_01",
         "group": "state",
         "examples": [
@@ -806,6 +837,7 @@
     },
     "молодой": {
         "word": "молодой",
+        "ipa": "məlɐˈdoj",
         "id": "state_02",
         "group": "state",
         "examples": [
@@ -832,6 +864,7 @@
     },
     "новый": {
         "word": "новый",
+        "ipa": "ˈnovɨj",
         "id": "state_03",
         "group": "state",
         "examples": [
@@ -858,6 +891,7 @@
     },
     "готовый": {
         "word": "готовый",
+        "ipa": "ɡɐˈtovɨj",
         "id": "state_04",
         "group": "state",
         "examples": [
@@ -882,6 +916,7 @@
     },
     "сломанный": {
         "word": "сломанный",
+        "ipa": "ˈslomənnɨj",
         "id": "state_05",
         "group": "state",
         "examples": [
@@ -906,6 +941,7 @@
     },
     "открытый": {
         "word": "открытый",
+        "ipa": "ɐˈtkrɨtɨj",
         "id": "state_06",
         "group": "state",
         "examples": [
@@ -930,6 +966,7 @@
     },
     "закрытый": {
         "word": "закрытый",
+        "ipa": "zɐˈkrɨtɨj",
         "id": "state_07",
         "group": "state",
         "examples": [
@@ -954,6 +991,7 @@
     },
     "свободный": {
         "word": "свободный",
+        "ipa": "svɐˈbodnɨj",
         "id": "state_08",
         "group": "state",
         "examples": [
@@ -980,6 +1018,7 @@
     },
     "занятый": {
         "word": "занятый",
+        "ipa": "ˈzanʲɪtɨj",
         "id": "state_09",
         "group": "state",
         "examples": [
@@ -1004,6 +1043,7 @@
     },
     "полный": {
         "word": "полный",
+        "ipa": "ˈpolnɨj",
         "id": "state_10",
         "group": "state",
         "examples": [
@@ -1030,6 +1070,7 @@
     },
     "пустой": {
         "word": "пустой",
+        "ipa": "pʊˈstoj",
         "id": "state_11",
         "group": "state",
         "examples": [
@@ -1056,6 +1097,7 @@
     },
     "чистый": {
         "word": "чистый",
+        "ipa": "ˈtɕistɨj",
         "id": "state_12",
         "group": "state",
         "examples": [
@@ -1082,6 +1124,7 @@
     },
     "грязный": {
         "word": "грязный",
+        "ipa": "ˈɡrʲaznɨj",
         "id": "state_13",
         "group": "state",
         "examples": [
@@ -1108,6 +1151,7 @@
     },
     "женатый": {
         "word": "женатый",
+        "ipa": "ʐɨˈnatɨj",
         "id": "state_14",
         "group": "state",
         "examples": [
@@ -1133,6 +1177,7 @@
     },
     "холостой": {
         "word": "холостой",
+        "ipa": "xəlɐˈstoj",
         "id": "state_15",
         "group": "state",
         "examples": [
@@ -1158,6 +1203,7 @@
     },
     "тёплый": {
         "word": "тёплый",
+        "ipa": "ˈtʲoplɨj",
         "id": "senses_01",
         "group": "senses",
         "examples": [
@@ -1184,6 +1230,7 @@
     },
     "холодный": {
         "word": "холодный",
+        "ipa": "xɐˈlodnɨj",
         "id": "senses_02",
         "group": "senses",
         "examples": [
@@ -1210,6 +1257,7 @@
     },
     "горячий": {
         "word": "горячий",
+        "ipa": "ɡɐˈrʲatɕɪj",
         "id": "senses_03",
         "group": "senses",
         "examples": [
@@ -1237,6 +1285,7 @@
     },
     "прохладный": {
         "word": "прохладный",
+        "ipa": "prɐˈxladnɨj",
         "id": "senses_04",
         "group": "senses",
         "examples": [
@@ -1263,6 +1312,7 @@
     },
     "мокрый": {
         "word": "мокрый",
+        "ipa": "ˈmokrɨj",
         "id": "senses_05",
         "group": "senses",
         "examples": [
@@ -1289,6 +1339,7 @@
     },
     "сухой": {
         "word": "сухой",
+        "ipa": "sʊˈxoj",
         "id": "senses_06",
         "group": "senses",
         "examples": [
@@ -1315,6 +1366,7 @@
     },
     "светлый": {
         "word": "светлый",
+        "ipa": "ˈsvʲetlɨj",
         "id": "senses_07",
         "group": "senses",
         "examples": [
@@ -1341,6 +1393,7 @@
     },
     "тёмный": {
         "word": "тёмный",
+        "ipa": "ˈtʲomnɨj",
         "id": "senses_08",
         "group": "senses",
         "examples": [
@@ -1367,6 +1420,7 @@
     },
     "громкий": {
         "word": "громкий",
+        "ipa": "ˈɡromkʲɪj",
         "id": "senses_09",
         "group": "senses",
         "examples": [
@@ -1393,6 +1447,7 @@
     },
     "тихий": {
         "word": "тихий",
+        "ipa": "ˈtʲixʲɪj",
         "id": "senses_10",
         "group": "senses",
         "examples": [
@@ -1419,6 +1474,7 @@
     },
     "здоровый": {
         "word": "здоровый",
+        "ipa": "zdɐˈrovɨj",
         "id": "senses_11",
         "group": "senses",
         "examples": [
@@ -1446,6 +1502,7 @@
     },
     "больной": {
         "word": "больной",
+        "ipa": "bɐlʲˈnoj",
         "id": "senses_12",
         "group": "senses",
         "examples": [
@@ -1472,6 +1529,7 @@
     },
     "голодный": {
         "word": "голодный",
+        "ipa": "ɡɐˈlodnɨj",
         "id": "senses_13",
         "group": "senses",
         "examples": [
@@ -1498,6 +1556,7 @@
     },
     "жаждущий": {
         "word": "жаждущий",
+        "ipa": "ˈʐaʐdʊɕːɪj",
         "id": "senses_14",
         "group": "senses",
         "examples": [
@@ -1524,6 +1583,7 @@
     },
     "усталый": {
         "word": "усталый",
+        "ipa": "ʊˈstalɨj",
         "id": "senses_15",
         "group": "senses",
         "examples": [
@@ -1551,6 +1611,7 @@
     },
     "поздний": {
         "word": "поздний",
+        "ipa": "ˈpoznʲɪj",
         "id": "feelings_01",
         "group": "feelings",
         "examples": [
@@ -1578,6 +1639,7 @@
     },
     "ранний": {
         "word": "ранний",
+        "ipa": "ˈranʲɪj",
         "id": "feelings_02",
         "group": "feelings",
         "examples": [
@@ -1605,6 +1667,7 @@
     },
     "быстрый": {
         "word": "быстрый",
+        "ipa": "ˈbɨstrɨj",
         "id": "feelings_03",
         "group": "feelings",
         "examples": [
@@ -1631,6 +1694,7 @@
     },
     "медленный": {
         "word": "медленный",
+        "ipa": "ˈmʲedlʲɪnnɨj",
         "id": "feelings_04",
         "group": "feelings",
         "examples": [
@@ -1657,6 +1721,7 @@
     },
     "дружелюбный": {
         "word": "дружелюбный",
+        "ipa": "drʊʐɨˈlʲubnɨj",
         "id": "feelings_05",
         "group": "feelings",
         "examples": [
@@ -1683,6 +1748,7 @@
     },
     "милый": {
         "word": "милый",
+        "ipa": "ˈmʲilɨj",
         "id": "feelings_06",
         "group": "feelings",
         "examples": [
@@ -1709,6 +1775,7 @@
     },
     "смешной": {
         "word": "смешной",
+        "ipa": "smʲɪʂˈnoj",
         "id": "feelings_07",
         "group": "feelings",
         "examples": [
@@ -1735,6 +1802,7 @@
     },
     "грустный": {
         "word": "грустный",
+        "ipa": "ˈɡrusnɨj",
         "id": "feelings_08",
         "group": "feelings",
         "examples": [
@@ -1761,6 +1829,7 @@
     },
     "счастливый": {
         "word": "счастливый",
+        "ipa": "ɕːɪˈslʲivɨj",
         "id": "feelings_09",
         "group": "feelings",
         "examples": [
@@ -1787,6 +1856,7 @@
     },
     "злой": {
         "word": "злой",
+        "ipa": "zloj",
         "id": "feelings_10",
         "group": "feelings",
         "examples": [
@@ -1813,6 +1883,7 @@
     },
     "спокойный": {
         "word": "спокойный",
+        "ipa": "spɐˈkojnɨj",
         "id": "feelings_11",
         "group": "feelings",
         "examples": [
@@ -1839,6 +1910,7 @@
     },
     "вкусный": {
         "word": "вкусный",
+        "ipa": "ˈfkusnɨj",
         "id": "feelings_12",
         "group": "feelings",
         "examples": [
@@ -1864,6 +1936,7 @@
     },
     "сладкий": {
         "word": "сладкий",
+        "ipa": "ˈslatkʲɪj",
         "id": "feelings_13",
         "group": "feelings",
         "examples": [
@@ -1890,6 +1963,7 @@
     },
     "солёный": {
         "word": "солёный",
+        "ipa": "sɐˈlʲonɨj",
         "id": "feelings_14",
         "group": "feelings",
         "examples": [
@@ -1915,6 +1989,7 @@
     },
     "кислый": {
         "word": "кислый",
+        "ipa": "ˈkʲislɨj",
         "id": "feelings_15",
         "group": "feelings",
         "examples": [

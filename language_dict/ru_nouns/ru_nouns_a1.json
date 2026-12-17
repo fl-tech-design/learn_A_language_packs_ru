@@ -8,6 +8,7 @@
       "group": "people",
       "word": "мужчина",
       "plural": "мужчины",
+      "ipa": "mʊˈɕːinə",
       "note": "no article",
       "examples": [
         "Мужчина высокий.",
@@ -37,6 +38,7 @@
       "group": "people",
       "word": "женщина",
       "plural": "женщины",
+      "ipa": "ˈʐenʲɕːɪnə",
       "note": "no article",
       "examples": [
         "Женщина — учительница.",
@@ -66,6 +68,7 @@
       "group": "people",
       "word": "ребёнок",
       "plural": "дети",
+      "ipa": "rʲɪˈbʲɵnək",
       "note": "no article; irregular plural",
       "examples": [
         "Ребёнок играет в саду.",
@@ -95,6 +98,7 @@
       "group": "people",
       "word": "семья",
       "plural": "семьи",
+      "ipa": "sʲɪˈmʲja",
       "note": "no article",
       "examples": [
         "Моя семья большая.",
@@ -124,6 +128,7 @@
       "group": "people",
       "word": "друг",
       "plural": "друзья",
+      "ipa": "druk",
       "note": "no article; irregular plural",
       "examples": [
         "Это мой друг.",
@@ -153,6 +158,7 @@
       "group": "people",
       "word": "подруга",
       "plural": "подруги",
+      "ipa": "pɐˈdruɡə",
       "note": "no article",
       "examples": [
         "Мою подругу зовут Анна.",
@@ -182,6 +188,7 @@
       "group": "people",
       "word": "отец",
       "plural": "отцы",
+      "ipa": "ɐˈtʲets",
       "note": "no article",
       "examples": [
         "Мой отец много работает.",
@@ -211,6 +218,7 @@
       "group": "people",
       "word": "мать",
       "plural": "матери",
+      "ipa": "matʲ",
       "note": "no article",
       "examples": [
         "Моя мать — врач.",
@@ -240,6 +248,7 @@
       "group": "people",
       "word": "брат",
       "plural": "братья",
+      "ipa": "brat",
       "note": "no article; irregular plural",
       "examples": [
         "Моему брату десять лет.",
@@ -269,6 +278,7 @@
       "group": "people",
       "word": "сестра",
       "plural": "сёстры",
+      "ipa": "sʲɪˈstra",
       "note": "no article",
       "examples": [
         "Моя сестра живёт в Гамбурге.",
@@ -298,6 +308,7 @@
       "group": "people",
       "word": "сын",
       "plural": "сыновья",
+      "ipa": "sɨn",
       "note": "no article; irregular plural",
       "examples": [
         "Сын играет в футбол.",
@@ -327,6 +338,7 @@
       "group": "people",
       "word": "дочь",
       "plural": "дочери",
+      "ipa": "dotɕ",
       "note": "no article",
       "examples": [
         "Моя дочь ходит в школу.",
@@ -356,6 +368,7 @@
       "group": "people",
       "word": "мальчик",
       "plural": "мальчики",
+      "ipa": "ˈmalʲtɕɪk",
       "note": "no article",
       "examples": [
         "Мальчик очень милый.",
@@ -385,6 +398,7 @@
       "group": "people",
       "word": "девочка",
       "plural": "девочки",
+      "ipa": "ˈdʲevətɕkə",
       "note": "no article",
       "examples": [
         "Девочка красиво поёт.",
@@ -414,6 +428,7 @@
       "group": "people",
       "word": "сосед",
       "plural": "соседи",
+      "ipa": "sɐˈsʲet",
       "note": "no article",
       "examples": [
         "Мой сосед дружелюбный.",
@@ -443,6 +458,7 @@
       "group": "home",
       "word": "квартира",
       "plural": "квартиры",
+      "ipa": "kvɐrˈtʲirə",
       "note": "no article",
       "examples": [
         "Квартира маленькая.",
@@ -472,6 +488,7 @@
       "group": "home",
       "word": "дом",
       "plural": "дома",
+      "ipa": "dom",
       "note": "no article; plural irregular",
       "examples": [
         "Дом старый.",
@@ -501,6 +518,7 @@
       "group": "home",
       "word": "комната",
       "plural": "комнаты",
+      "ipa": "ˈkomnətə",
       "note": "no article",
       "examples": [
         "Моя комната большая.",
@@ -530,6 +548,7 @@
       "group": "home",
       "word": "кухня",
       "plural": "кухни",
+      "ipa": "ˈkuxnʲə",
       "note": "no article",
       "examples": [
         "Кухня современная.",
@@ -559,6 +578,7 @@
       "group": "home",
       "word": "ванная",
       "plural": "ванные",
+      "ipa": "ˈvannəjə",
       "note": "no article",
       "examples": [
         "Ванная чистая.",
@@ -588,6 +608,7 @@
       "group": "home",
       "word": "спальня",
       "plural": "спальни",
+      "ipa": "ˈspalʲnʲə",
       "note": "no article",
       "examples": [
         "Спальня наверху.",
@@ -617,6 +638,7 @@
       "group": "home",
       "word": "гостиная",
       "plural": "гостиные",
+      "ipa": "ˈɡosʲtʲɪnəjə",
       "note": "no article",
       "examples": [
         "В гостиной стоит диван.",
@@ -646,6 +668,7 @@
       "group": "home",
       "word": "стол",
       "plural": "столы",
+      "ipa": "stol",
       "note": "no article",
       "examples": [
         "Стол большой.",
@@ -675,6 +698,7 @@
       "group": "home",
       "word": "стул",
       "plural": "стулья",
+      "ipa": "stul",
       "note": "no article; irregular plural",
       "examples": [
         "Стул удобный.",
@@ -704,6 +728,7 @@
       "group": "home",
       "word": "кровать",
       "plural": "кровати",
+      "ipa": "krɐˈvatʲ",
       "note": "no article",
       "examples": [
         "Кровать мягкая.",
@@ -733,6 +758,7 @@
       "group": "home",
       "word": "шкаф",
       "plural": "шкафы",
+      "ipa": "ʂkaf",
       "note": "no article",
       "examples": [
         "Шкаф новый.",
@@ -762,6 +788,7 @@
       "group": "home",
       "word": "диван",
       "plural": "диваны",
+      "ipa": "dʲɪˈvan",
       "note": "no article",
       "examples": [
         "Диван серый.",
@@ -791,6 +818,7 @@
       "group": "home",
       "word": "лампа",
       "plural": "лампы",
+      "ipa": "ˈlampə",
       "note": "no article",
       "examples": [
         "Лампа сломана.",
@@ -820,6 +848,7 @@
       "group": "home",
       "word": "дверь",
       "plural": "двери",
+      "ipa": "dvʲerʲ",
       "note": "no article",
       "examples": [
         "Дверь открыта.",
@@ -849,6 +878,7 @@
       "group": "home",
       "word": "окно",
       "plural": "окна",
+      "ipa": "ɐkˈno",
       "note": "no article",
       "examples": [
         "Окно большое.",
@@ -878,6 +908,7 @@
       "group": "home",
       "word": "балкон",
       "plural": "балконы",
+      "ipa": "bɐlˈkon",
       "note": "no article",
       "examples": [
         "У нас есть балкон.",
@@ -907,6 +938,7 @@
       "group": "home",
       "word": "сад",
       "plural": "сады",
+      "ipa": "sat",
       "note": "no article",
       "examples": [
         "Сад красивый.",
@@ -936,6 +968,7 @@
       "group": "home",
       "word": "аренда",
       "plural": "аренды",
+      "ipa": "ɐˈrʲendə",
       "note": "no article",
       "examples": [
         "Аренда дорогая.",
@@ -965,6 +998,7 @@
       "group": "food",
       "word": "хлеб",
       "plural": null,
+      "ipa": "xlʲep",
       "note": "no article; usually singular",
       "examples": [
         "Хлеб свежий.",
@@ -990,6 +1024,7 @@
       "group": "food",
       "word": "сыр",
       "plural": "сыры",
+      "ipa": "sɨr",
       "note": "no article",
       "examples": [
         "Сыр вкусный.",
@@ -1019,6 +1054,7 @@
       "group": "food",
       "word": "яблоко",
       "plural": "яблоки",
+      "ipa": "ˈjabləkə",
       "note": "no article",
       "examples": [
         "Яблоко красное.",
@@ -1048,6 +1084,7 @@
       "group": "food",
       "word": "банан",
       "plural": "бананы",
+      "ipa": "bɐˈnan",
       "note": "no article",
       "examples": [
         "Банан жёлтый.",
@@ -1077,6 +1114,7 @@
       "group": "food",
       "word": "вода",
       "plural": null,
+      "ipa": "vɐˈda",
       "note": "no article; usually singular",
       "examples": [
         "Вода холодная.",
@@ -1102,6 +1140,7 @@
       "group": "food",
       "word": "кофе",
       "plural": null,
+      "ipa": "ˈkofʲɪ",
       "note": "no article; usually singular",
       "examples": [
         "Кофе горячий.",
@@ -1127,6 +1166,7 @@
       "group": "food",
       "word": "чай",
       "plural": "чаи",
+      "ipa": "tɕaj",
       "note": "no article",
       "examples": [
         "Чай вкусный.",
@@ -1156,6 +1196,7 @@
       "group": "food",
       "word": "молоко",
       "plural": null,
+      "ipa": "məlɐˈko",
       "note": "no article; usually no plural",
       "examples": [
         "Молоко свежее.",
@@ -1181,6 +1222,7 @@
       "group": "food",
       "word": "яйцо",
       "plural": "яйца",
+      "ipa": "jɪjˈtso",
       "note": "no article",
       "examples": [
         "Яйцо варёное.",
@@ -1210,6 +1252,7 @@
       "group": "food",
       "word": "рыба",
       "plural": "рыбы",
+      "ipa": "ˈrɨbə",
       "note": "no article",
       "examples": [
         "Рыба вкусная.",
@@ -1239,6 +1282,7 @@
       "group": "food",
       "word": "мясо",
       "plural": null,
+      "ipa": "ˈmʲasə",
       "note": "no article; usually singular",
       "examples": [
         "Мясо дорогое.",
@@ -1264,6 +1308,7 @@
       "group": "food",
       "word": "салат",
       "plural": "салаты",
+      "ipa": "sɐˈlat",
       "note": "no article",
       "examples": [
         "Салат свежий.",
@@ -1293,6 +1338,7 @@
       "group": "food",
       "word": "суп",
       "plural": "супы",
+      "ipa": "sup",
       "note": "no article",
       "examples": [
         "Суп горячий.",
@@ -1322,6 +1368,7 @@
       "group": "food",
       "word": "торт",
       "plural": "торты",
+      "ipa": "tort",
       "note": "no article",
       "examples": [
         "Торт сладкий.",
@@ -1351,6 +1398,7 @@
       "group": "food",
       "word": "мороженое",
       "plural": null,
+      "ipa": "mɐˈroʐɨnəjə",
       "note": "no article; usually singular",
       "examples": [
         "Мороженое холодное.",
@@ -1376,6 +1424,7 @@
       "group": "food",
       "word": "фрукты",
       "plural": null,
+      "ipa": "ˈfruktɨ",
       "note": "no article; usually plural",
       "examples": [
         "Фрукты свежие.",
@@ -1401,6 +1450,7 @@
       "group": "food",
       "word": "овощи",
       "plural": null,
+      "ipa": "ˈovəɕːɪ",
       "note": "no article; usually plural",
       "examples": [
         "Овощи полезные.",
@@ -1426,6 +1476,7 @@
       "group": "food",
       "word": "сок",
       "plural": "соки",
+      "ipa": "sok",
       "note": "no article",
       "examples": [
         "Сок сладкий.",
@@ -1455,6 +1506,7 @@
       "group": "work",
       "word": "работа",
       "plural": "работы",
+      "ipa": "rɐˈbotə",
       "note": "no article",
       "examples": [
         "Работа мне нравится.",
@@ -1484,6 +1536,7 @@
       "group": "work",
       "word": "профессия",
       "plural": "профессии",
+      "ipa": "prɐˈfʲesʲɪjə",
       "note": "no article",
       "examples": [
         "Какая у тебя профессия?",
@@ -1513,6 +1566,7 @@
       "group": "work",
       "word": "офис",
       "plural": "офисы",
+      "ipa": "ˈofʲɪs",
       "note": "no article",
       "examples": [
         "Офис на третьем этаже.",
@@ -1542,6 +1596,7 @@
       "group": "work",
       "word": "встреча",
       "plural": "встречи",
+      "ipa": "ˈfstrʲetɕə",
       "note": "no article",
       "examples": [
         "У меня встреча в 10 часов.",
@@ -1571,6 +1626,7 @@
       "group": "work",
       "word": "перерыв",
       "plural": "перерывы",
+      "ipa": "pʲɪrʲɪˈrɨf",
       "note": "no article",
       "examples": [
         "Мы делаем перерыв.",
@@ -1600,6 +1656,7 @@
       "group": "work",
       "word": "компьютер",
       "plural": "компьютеры",
+      "ipa": "kɐmˈpʲjutʲɪr",
       "note": "no article",
       "examples": [
         "Компьютер новый.",
@@ -1629,6 +1686,7 @@
       "group": "work",
       "word": "телефон",
       "plural": "телефоны",
+      "ipa": "tʲɪlʲɪˈfon",
       "note": "no article",
       "examples": [
         "Телефон звонит.",
@@ -1658,6 +1716,7 @@
       "group": "work",
       "word": "электронная почта",
       "plural": "электронные почты",
+      "ipa": "ɪlʲɪkˈtronnəjə ˈpotɕtə",
       "note": "no article",
       "examples": [
         "Я пишу электронное письмо.",
@@ -1687,6 +1746,7 @@
       "group": "work",
       "word": "день",
       "plural": "дни",
+      "ipa": "dʲenʲ",
       "note": "no article",
       "examples": [
         "День хороший.",
@@ -1716,6 +1776,7 @@
       "group": "work",
       "word": "неделя",
       "plural": "недели",
+      "ipa": "nʲɪˈdʲelʲə",
       "note": "no article",
       "examples": [
         "Неделя длинная.",
@@ -1745,6 +1806,7 @@
       "group": "work",
       "word": "месяц",
       "plural": "месяцы",
+      "ipa": "ˈmʲesʲɪts",
       "note": "no article",
       "examples": [
         "Месяц почти закончился.",
@@ -1774,6 +1836,7 @@
       "group": "work",
       "word": "год",
       "plural": "годы",
+      "ipa": "ɡot",
       "note": "no article",
       "examples": [
         "В году двенадцать месяцев.",
@@ -1803,6 +1866,7 @@
       "group": "work",
       "word": "часы",
       "plural": null,
+      "ipa": "tɕɪˈsɨ",
       "note": "no article; usually plural",
       "examples": [
         "Часы сломаны.",
@@ -1828,6 +1892,7 @@
       "group": "work",
       "word": "утро",
       "plural": "утра",
+      "ipa": "ˈutrə",
       "note": "no article",
       "examples": [
         "Утро спокойное.",
@@ -1857,6 +1922,7 @@
       "group": "work",
       "word": "вечер",
       "plural": "вечера",
+      "ipa": "ˈvʲetɕɪr",
       "note": "no article",
       "examples": [
         "Вечер красивый.",
@@ -1886,6 +1952,7 @@
       "group": "leisure",
       "word": "спорт",
       "plural": null,
+      "ipa": "sport",
       "note": "no article; usually singular",
       "examples": [
         "Спорт полезен.",
@@ -1911,6 +1978,7 @@
       "group": "leisure",
       "word": "кино",
       "plural": "кино",
+      "ipa": "kʲɪˈno",
       "note": "no article; plural same",
       "examples": [
         "Кино новое.",
@@ -1940,6 +2008,7 @@
       "group": "leisure",
       "word": "музыка",
       "plural": null,
+      "ipa": "ˈmuzɨkə",
       "note": "no article; usually singular",
       "examples": [
         "Музыка громкая.",
@@ -1965,6 +2034,7 @@
       "group": "leisure",
       "word": "парк",
       "plural": "парки",
+      "ipa": "park",
       "note": "no article",
       "examples": [
         "Парк большой.",
@@ -1994,6 +2064,7 @@
       "group": "leisure",
       "word": "погода",
       "plural": null,
+      "ipa": "pɐˈɡodə",
       "note": "no article; usually singular",
       "examples": [
         "Погода хорошая.",
@@ -2019,6 +2090,7 @@
       "group": "leisure",
       "word": "книга",
       "plural": "книги",
+      "ipa": "ˈknʲiɡə",
       "note": "no article",
       "examples": [
         "Книга интересная.",
@@ -2048,6 +2120,7 @@
       "group": "leisure",
       "word": "фильм",
       "plural": "фильмы",
+      "ipa": "fʲilʲm",
       "note": "no article",
       "examples": [
         "Фильм хороший.",
@@ -2077,6 +2150,7 @@
       "group": "leisure",
       "word": "игра",
       "plural": "игры",
+      "ipa": "ɪˈɡra",
       "note": "no article",
       "examples": [
         "Игра весёлая.",
@@ -2106,6 +2180,7 @@
       "group": "leisure",
       "word": "мяч",
       "plural": "мячи",
+      "ipa": "mʲatɕ",
       "note": "no article",
       "examples": [
         "Мяч круглый.",
@@ -2135,6 +2210,7 @@
       "group": "leisure",
       "word": "велосипед",
       "plural": "велосипеды",
+      "ipa": "vʲɪləsʲɪˈpʲet",
       "note": "no article",
       "examples": [
         "Велосипед новый.",
@@ -2164,6 +2240,7 @@
       "group": "leisure",
       "word": "озеро",
       "plural": "озёра",
+      "ipa": "ˈozʲɪrə",
       "note": "no article",
       "examples": [
         "Озеро глубокое.",
@@ -2193,6 +2270,7 @@
       "group": "leisure",
       "word": "гора",
       "plural": "горы",
+      "ipa": "ɡɐˈra",
       "note": "no article",
       "examples": [
         "Гора высокая.",
@@ -2222,6 +2300,7 @@
       "group": "leisure",
       "word": "город",
       "plural": "города",
+      "ipa": "ˈɡorət",
       "note": "no article",
       "examples": [
         "Город большой.",
@@ -2251,6 +2330,7 @@
       "group": "leisure",
       "word": "страна",
       "plural": "страны",
+      "ipa": "strɐˈna",
       "note": "no article",
       "examples": [
         "Страна красивая.",
@@ -2280,6 +2360,7 @@
       "group": "leisure",
       "word": "улица",
       "plural": "улицы",
+      "ipa": "ˈulʲɪtsə",
       "note": "no article",
       "examples": [
         "Улица длинная.",
