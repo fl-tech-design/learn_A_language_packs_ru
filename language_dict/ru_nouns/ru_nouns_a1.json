@@ -7,7 +7,9 @@
       "id": "people_01",
       "group": "people",
       "word": "мужчина",
+      "gender": "m",
       "plural": "мужчины",
+      "plural_type": "regular",
       "ipa": "mʊˈɕːinə",
       "note": "no article",
       "examples": [
@@ -37,7 +39,9 @@
       "id": "people_02",
       "group": "people",
       "word": "женщина",
+      "gender": "f",
       "plural": "женщины",
+      "plural_type": "regular",
       "ipa": "ˈʐenʲɕːɪnə",
       "note": "no article",
       "examples": [
@@ -67,7 +71,9 @@
       "id": "people_03",
       "group": "people",
       "word": "ребёнок",
+      "gender": "m",
       "plural": "дети",
+      "plural_type": "irregular",
       "ipa": "rʲɪˈbʲɵnək",
       "note": "no article; irregular plural",
       "examples": [
@@ -97,7 +103,9 @@
       "id": "people_04",
       "group": "people",
       "word": "семья",
+      "gender": "f",
       "plural": "семьи",
+      "plural_type": "regular",
       "ipa": "sʲɪˈmʲja",
       "note": "no article",
       "examples": [
@@ -127,7 +135,9 @@
       "id": "people_05",
       "group": "people",
       "word": "друг",
+      "gender": "m",
       "plural": "друзья",
+      "plural_type": "irregular",
       "ipa": "druk",
       "note": "no article; irregular plural",
       "examples": [
@@ -157,7 +167,9 @@
       "id": "people_06",
       "group": "people",
       "word": "подруга",
+      "gender": "f",
       "plural": "подруги",
+      "plural_type": "regular",
       "ipa": "pɐˈdruɡə",
       "note": "no article",
       "examples": [
@@ -187,7 +199,9 @@
       "id": "people_07",
       "group": "people",
       "word": "отец",
+      "gender": "m",
       "plural": "отцы",
+      "plural_type": "irregular",
       "ipa": "ɐˈtʲets",
       "note": "no article",
       "examples": [
@@ -217,7 +231,9 @@
       "id": "people_08",
       "group": "people",
       "word": "мать",
+      "gender": "f",
       "plural": "матери",
+      "plural_type": "irregular",
       "ipa": "matʲ",
       "note": "no article",
       "examples": [
@@ -247,7 +263,9 @@
       "id": "people_09",
       "group": "people",
       "word": "брат",
+      "gender": "m",
       "plural": "братья",
+      "plural_type": "irregular",
       "ipa": "brat",
       "note": "no article; irregular plural",
       "examples": [
@@ -277,7 +295,9 @@
       "id": "people_10",
       "group": "people",
       "word": "сестра",
+      "gender": "f",
       "plural": "сёстры",
+      "plural_type": "irregular",
       "ipa": "sʲɪˈstra",
       "note": "no article",
       "examples": [
@@ -307,7 +327,9 @@
       "id": "people_11",
       "group": "people",
       "word": "сын",
+      "gender": "m",
       "plural": "сыновья",
+      "plural_type": "irregular",
       "ipa": "sɨn",
       "note": "no article; irregular plural",
       "examples": [
@@ -337,7 +359,9 @@
       "id": "people_12",
       "group": "people",
       "word": "дочь",
+      "gender": "f",
       "plural": "дочери",
+      "plural_type": "irregular",
       "ipa": "dotɕ",
       "note": "no article",
       "examples": [
@@ -367,7 +391,9 @@
       "id": "people_13",
       "group": "people",
       "word": "мальчик",
+      "gender": "m",
       "plural": "мальчики",
+      "plural_type": "regular",
       "ipa": "ˈmalʲtɕɪk",
       "note": "no article",
       "examples": [
@@ -397,7 +423,9 @@
       "id": "people_14",
       "group": "people",
       "word": "девочка",
+      "gender": "f",
       "plural": "девочки",
+      "plural_type": "regular",
       "ipa": "ˈdʲevətɕkə",
       "note": "no article",
       "examples": [
@@ -427,7 +455,9 @@
       "id": "people_15",
       "group": "people",
       "word": "сосед",
+      "gender": "m",
       "plural": "соседи",
+      "plural_type": "regular",
       "ipa": "sɐˈsʲet",
       "note": "no article",
       "examples": [
@@ -457,7 +487,9 @@
       "id": "home_01",
       "group": "home",
       "word": "квартира",
+      "gender": "f",
       "plural": "квартиры",
+      "plural_type": "regular",
       "ipa": "kvɐrˈtʲirə",
       "note": "no article",
       "examples": [
@@ -487,7 +519,9 @@
       "id": "home_02",
       "group": "home",
       "word": "дом",
+      "gender": "m",
       "plural": "дома",
+      "plural_type": "regular",
       "ipa": "dom",
       "note": "no article; plural irregular",
       "examples": [
@@ -517,7 +551,9 @@
       "id": "home_03",
       "group": "home",
       "word": "комната",
+      "gender": "f",
       "plural": "комнаты",
+      "plural_type": "regular",
       "ipa": "ˈkomnətə",
       "note": "no article",
       "examples": [
@@ -547,7 +583,9 @@
       "id": "home_04",
       "group": "home",
       "word": "кухня",
+      "gender": "f",
       "plural": "кухни",
+      "plural_type": "regular",
       "ipa": "ˈkuxnʲə",
       "note": "no article",
       "examples": [
@@ -577,7 +615,9 @@
       "id": "home_05",
       "group": "home",
       "word": "ванная",
+      "gender": "f",
       "plural": "ванные",
+      "plural_type": "regular",
       "ipa": "ˈvannəjə",
       "note": "no article",
       "examples": [
@@ -607,7 +647,9 @@
       "id": "home_06",
       "group": "home",
       "word": "спальня",
+      "gender": "f",
       "plural": "спальни",
+      "plural_type": "regular",
       "ipa": "ˈspalʲnʲə",
       "note": "no article",
       "examples": [
@@ -637,7 +679,9 @@
       "id": "home_07",
       "group": "home",
       "word": "гостиная",
+      "gender": "f",
       "plural": "гостиные",
+      "plural_type": "regular",
       "ipa": "ˈɡosʲtʲɪnəjə",
       "note": "no article",
       "examples": [
@@ -667,7 +711,9 @@
       "id": "home_08",
       "group": "home",
       "word": "стол",
+      "gender": "m",
       "plural": "столы",
+      "plural_type": "regular",
       "ipa": "stol",
       "note": "no article",
       "examples": [
@@ -697,7 +743,9 @@
       "id": "home_09",
       "group": "home",
       "word": "стул",
+      "gender": "m",
       "plural": "стулья",
+      "plural_type": "irregular",
       "ipa": "stul",
       "note": "no article; irregular plural",
       "examples": [
@@ -727,7 +775,9 @@
       "id": "home_10",
       "group": "home",
       "word": "кровать",
+      "gender": "f",
       "plural": "кровати",
+      "plural_type": "regular",
       "ipa": "krɐˈvatʲ",
       "note": "no article",
       "examples": [
@@ -757,7 +807,9 @@
       "id": "home_11",
       "group": "home",
       "word": "шкаф",
+      "gender": "m",
       "plural": "шкафы",
+      "plural_type": "regular",
       "ipa": "ʂkaf",
       "note": "no article",
       "examples": [
@@ -787,7 +839,9 @@
       "id": "home_12",
       "group": "home",
       "word": "диван",
+      "gender": "m",
       "plural": "диваны",
+      "plural_type": "regular",
       "ipa": "dʲɪˈvan",
       "note": "no article",
       "examples": [
@@ -817,7 +871,9 @@
       "id": "home_13",
       "group": "home",
       "word": "лампа",
+      "gender": "f",
       "plural": "лампы",
+      "plural_type": "regular",
       "ipa": "ˈlampə",
       "note": "no article",
       "examples": [
@@ -847,7 +903,9 @@
       "id": "home_14",
       "group": "home",
       "word": "дверь",
+      "gender": "f",
       "plural": "двери",
+      "plural_type": "regular",
       "ipa": "dvʲerʲ",
       "note": "no article",
       "examples": [
@@ -877,7 +935,9 @@
       "id": "home_15",
       "group": "home",
       "word": "окно",
+      "gender": "n",
       "plural": "окна",
+      "plural_type": "regular",
       "ipa": "ɐkˈno",
       "note": "no article",
       "examples": [
@@ -907,7 +967,9 @@
       "id": "home_16",
       "group": "home",
       "word": "балкон",
+      "gender": "m",
       "plural": "балконы",
+      "plural_type": "regular",
       "ipa": "bɐlˈkon",
       "note": "no article",
       "examples": [
@@ -937,7 +999,9 @@
       "id": "home_17",
       "group": "home",
       "word": "сад",
+      "gender": "m",
       "plural": "сады",
+      "plural_type": "regular",
       "ipa": "sat",
       "note": "no article",
       "examples": [
@@ -967,7 +1031,9 @@
       "id": "home_18",
       "group": "home",
       "word": "аренда",
+      "gender": "f",
       "plural": "аренды",
+      "plural_type": "regular",
       "ipa": "ɐˈrʲendə",
       "note": "no article",
       "examples": [
@@ -997,7 +1063,9 @@
       "id": "food_01",
       "group": "food",
       "word": "хлеб",
+      "gender": "m",
       "plural": null,
+      "plural_type": "none",
       "ipa": "xlʲep",
       "note": "no article; usually singular",
       "examples": [
@@ -1023,7 +1091,9 @@
       "id": "food_02",
       "group": "food",
       "word": "сыр",
+      "gender": "m",
       "plural": "сыры",
+      "plural_type": "regular",
       "ipa": "sɨr",
       "note": "no article",
       "examples": [
@@ -1053,7 +1123,9 @@
       "id": "food_03",
       "group": "food",
       "word": "яблоко",
+      "gender": "n",
       "plural": "яблоки",
+      "plural_type": "regular",
       "ipa": "ˈjabləkə",
       "note": "no article",
       "examples": [
@@ -1083,7 +1155,9 @@
       "id": "food_04",
       "group": "food",
       "word": "банан",
+      "gender": "m",
       "plural": "бананы",
+      "plural_type": "regular",
       "ipa": "bɐˈnan",
       "note": "no article",
       "examples": [
@@ -1113,7 +1187,9 @@
       "id": "food_05",
       "group": "food",
       "word": "вода",
+      "gender": "f",
       "plural": null,
+      "plural_type": "none",
       "ipa": "vɐˈda",
       "note": "no article; usually singular",
       "examples": [
@@ -1139,7 +1215,9 @@
       "id": "food_06",
       "group": "food",
       "word": "кофе",
+      "gender": "m",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈkofʲɪ",
       "note": "no article; usually singular",
       "examples": [
@@ -1165,7 +1243,9 @@
       "id": "food_07",
       "group": "food",
       "word": "чай",
+      "gender": "m",
       "plural": "чаи",
+      "plural_type": "regular",
       "ipa": "tɕaj",
       "note": "no article",
       "examples": [
@@ -1195,7 +1275,9 @@
       "id": "food_08",
       "group": "food",
       "word": "молоко",
+      "gender": "n",
       "plural": null,
+      "plural_type": "none",
       "ipa": "məlɐˈko",
       "note": "no article; usually no plural",
       "examples": [
@@ -1221,7 +1303,9 @@
       "id": "food_09",
       "group": "food",
       "word": "яйцо",
+      "gender": "n",
       "plural": "яйца",
+      "plural_type": "regular",
       "ipa": "jɪjˈtso",
       "note": "no article",
       "examples": [
@@ -1251,7 +1335,9 @@
       "id": "food_10",
       "group": "food",
       "word": "рыба",
+      "gender": "f",
       "plural": "рыбы",
+      "plural_type": "regular",
       "ipa": "ˈrɨbə",
       "note": "no article",
       "examples": [
@@ -1281,7 +1367,9 @@
       "id": "food_11",
       "group": "food",
       "word": "мясо",
+      "gender": "n",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈmʲasə",
       "note": "no article; usually singular",
       "examples": [
@@ -1307,7 +1395,9 @@
       "id": "food_12",
       "group": "food",
       "word": "салат",
+      "gender": "m",
       "plural": "салаты",
+      "plural_type": "regular",
       "ipa": "sɐˈlat",
       "note": "no article",
       "examples": [
@@ -1337,7 +1427,9 @@
       "id": "food_13",
       "group": "food",
       "word": "суп",
+      "gender": "m",
       "plural": "супы",
+      "plural_type": "regular",
       "ipa": "sup",
       "note": "no article",
       "examples": [
@@ -1367,7 +1459,9 @@
       "id": "food_14",
       "group": "food",
       "word": "торт",
+      "gender": "m",
       "plural": "торты",
+      "plural_type": "regular",
       "ipa": "tort",
       "note": "no article",
       "examples": [
@@ -1397,7 +1491,9 @@
       "id": "food_15",
       "group": "food",
       "word": "мороженое",
+      "gender": "n",
       "plural": null,
+      "plural_type": "none",
       "ipa": "mɐˈroʐɨnəjə",
       "note": "no article; usually singular",
       "examples": [
@@ -1423,7 +1519,9 @@
       "id": "food_16",
       "group": "food",
       "word": "фрукты",
+      "gender": "pl",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈfruktɨ",
       "note": "no article; usually plural",
       "examples": [
@@ -1449,7 +1547,9 @@
       "id": "food_17",
       "group": "food",
       "word": "овощи",
+      "gender": "pl",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈovəɕːɪ",
       "note": "no article; usually plural",
       "examples": [
@@ -1475,7 +1575,9 @@
       "id": "food_18",
       "group": "food",
       "word": "сок",
+      "gender": "m",
       "plural": "соки",
+      "plural_type": "regular",
       "ipa": "sok",
       "note": "no article",
       "examples": [
@@ -1505,7 +1607,9 @@
       "id": "work_01",
       "group": "work",
       "word": "работа",
+      "gender": "f",
       "plural": "работы",
+      "plural_type": "regular",
       "ipa": "rɐˈbotə",
       "note": "no article",
       "examples": [
@@ -1535,7 +1639,9 @@
       "id": "work_02",
       "group": "work",
       "word": "профессия",
+      "gender": "f",
       "plural": "профессии",
+      "plural_type": "regular",
       "ipa": "prɐˈfʲesʲɪjə",
       "note": "no article",
       "examples": [
@@ -1565,7 +1671,9 @@
       "id": "work_03",
       "group": "work",
       "word": "офис",
+      "gender": "m",
       "plural": "офисы",
+      "plural_type": "regular",
       "ipa": "ˈofʲɪs",
       "note": "no article",
       "examples": [
@@ -1595,7 +1703,9 @@
       "id": "work_04",
       "group": "work",
       "word": "встреча",
+      "gender": "f",
       "plural": "встречи",
+      "plural_type": "regular",
       "ipa": "ˈfstrʲetɕə",
       "note": "no article",
       "examples": [
@@ -1625,7 +1735,9 @@
       "id": "work_05",
       "group": "work",
       "word": "перерыв",
+      "gender": "m",
       "plural": "перерывы",
+      "plural_type": "regular",
       "ipa": "pʲɪrʲɪˈrɨf",
       "note": "no article",
       "examples": [
@@ -1655,7 +1767,9 @@
       "id": "work_06",
       "group": "work",
       "word": "компьютер",
+      "gender": "m",
       "plural": "компьютеры",
+      "plural_type": "regular",
       "ipa": "kɐmˈpʲjutʲɪr",
       "note": "no article",
       "examples": [
@@ -1685,7 +1799,9 @@
       "id": "work_07",
       "group": "work",
       "word": "телефон",
+      "gender": "m",
       "plural": "телефоны",
+      "plural_type": "regular",
       "ipa": "tʲɪlʲɪˈfon",
       "note": "no article",
       "examples": [
@@ -1715,7 +1831,9 @@
       "id": "work_08",
       "group": "work",
       "word": "электронная почта",
+      "gender": "f",
       "plural": "электронные почты",
+      "plural_type": "regular",
       "ipa": "ɪlʲɪkˈtronnəjə ˈpotɕtə",
       "note": "no article",
       "examples": [
@@ -1745,7 +1863,9 @@
       "id": "work_09",
       "group": "work",
       "word": "день",
+      "gender": "m",
       "plural": "дни",
+      "plural_type": "irregular",
       "ipa": "dʲenʲ",
       "note": "no article",
       "examples": [
@@ -1775,7 +1895,9 @@
       "id": "work_10",
       "group": "work",
       "word": "неделя",
+      "gender": "f",
       "plural": "недели",
+      "plural_type": "regular",
       "ipa": "nʲɪˈdʲelʲə",
       "note": "no article",
       "examples": [
@@ -1805,7 +1927,9 @@
       "id": "work_11",
       "group": "work",
       "word": "месяц",
+      "gender": "m",
       "plural": "месяцы",
+      "plural_type": "regular",
       "ipa": "ˈmʲesʲɪts",
       "note": "no article",
       "examples": [
@@ -1835,7 +1959,9 @@
       "id": "work_12",
       "group": "work",
       "word": "год",
+      "gender": "m",
       "plural": "годы",
+      "plural_type": "regular",
       "ipa": "ɡot",
       "note": "no article",
       "examples": [
@@ -1865,7 +1991,9 @@
       "id": "work_13",
       "group": "work",
       "word": "часы",
+      "gender": "pl",
       "plural": null,
+      "plural_type": "none",
       "ipa": "tɕɪˈsɨ",
       "note": "no article; usually plural",
       "examples": [
@@ -1891,7 +2019,9 @@
       "id": "work_14",
       "group": "work",
       "word": "утро",
+      "gender": "n",
       "plural": "утра",
+      "plural_type": "regular",
       "ipa": "ˈutrə",
       "note": "no article",
       "examples": [
@@ -1921,7 +2051,9 @@
       "id": "work_15",
       "group": "work",
       "word": "вечер",
+      "gender": "m",
       "plural": "вечера",
+      "plural_type": "regular",
       "ipa": "ˈvʲetɕɪr",
       "note": "no article",
       "examples": [
@@ -1951,7 +2083,9 @@
       "id": "leisure_01",
       "group": "leisure",
       "word": "спорт",
+      "gender": "m",
       "plural": null,
+      "plural_type": "none",
       "ipa": "sport",
       "note": "no article; usually singular",
       "examples": [
@@ -1977,7 +2111,9 @@
       "id": "leisure_02",
       "group": "leisure",
       "word": "кино",
+      "gender": "n",
       "plural": "кино",
+      "plural_type": "irregular",
       "ipa": "kʲɪˈno",
       "note": "no article; plural same",
       "examples": [
@@ -2007,7 +2143,9 @@
       "id": "leisure_03",
       "group": "leisure",
       "word": "музыка",
+      "gender": "f",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈmuzɨkə",
       "note": "no article; usually singular",
       "examples": [
@@ -2033,7 +2171,9 @@
       "id": "leisure_04",
       "group": "leisure",
       "word": "парк",
+      "gender": "m",
       "plural": "парки",
+      "plural_type": "regular",
       "ipa": "park",
       "note": "no article",
       "examples": [
@@ -2063,7 +2203,9 @@
       "id": "leisure_05",
       "group": "leisure",
       "word": "погода",
+      "gender": "f",
       "plural": null,
+      "plural_type": "none",
       "ipa": "pɐˈɡodə",
       "note": "no article; usually singular",
       "examples": [
@@ -2089,7 +2231,9 @@
       "id": "leisure_06",
       "group": "leisure",
       "word": "книга",
+      "gender": "f",
       "plural": "книги",
+      "plural_type": "regular",
       "ipa": "ˈknʲiɡə",
       "note": "no article",
       "examples": [
@@ -2119,7 +2263,9 @@
       "id": "leisure_07",
       "group": "leisure",
       "word": "фильм",
+      "gender": "m",
       "plural": "фильмы",
+      "plural_type": "regular",
       "ipa": "fʲilʲm",
       "note": "no article",
       "examples": [
@@ -2149,7 +2295,9 @@
       "id": "leisure_08",
       "group": "leisure",
       "word": "игра",
+      "gender": "f",
       "plural": "игры",
+      "plural_type": "regular",
       "ipa": "ɪˈɡra",
       "note": "no article",
       "examples": [
@@ -2179,7 +2327,9 @@
       "id": "leisure_09",
       "group": "leisure",
       "word": "мяч",
+      "gender": "m",
       "plural": "мячи",
+      "plural_type": "regular",
       "ipa": "mʲatɕ",
       "note": "no article",
       "examples": [
@@ -2209,7 +2359,9 @@
       "id": "leisure_10",
       "group": "leisure",
       "word": "велосипед",
+      "gender": "m",
       "plural": "велосипеды",
+      "plural_type": "regular",
       "ipa": "vʲɪləsʲɪˈpʲet",
       "note": "no article",
       "examples": [
@@ -2239,7 +2391,9 @@
       "id": "leisure_11",
       "group": "leisure",
       "word": "озеро",
+      "gender": "n",
       "plural": "озёра",
+      "plural_type": "irregular",
       "ipa": "ˈozʲɪrə",
       "note": "no article",
       "examples": [
@@ -2269,7 +2423,9 @@
       "id": "leisure_12",
       "group": "leisure",
       "word": "гора",
+      "gender": "f",
       "plural": "горы",
+      "plural_type": "regular",
       "ipa": "ɡɐˈra",
       "note": "no article",
       "examples": [
@@ -2299,7 +2455,9 @@
       "id": "leisure_13",
       "group": "leisure",
       "word": "город",
+      "gender": "m",
       "plural": "города",
+      "plural_type": "regular",
       "ipa": "ˈɡorət",
       "note": "no article",
       "examples": [
@@ -2329,7 +2487,9 @@
       "id": "leisure_14",
       "group": "leisure",
       "word": "страна",
+      "gender": "f",
       "plural": "страны",
+      "plural_type": "regular",
       "ipa": "strɐˈna",
       "note": "no article",
       "examples": [
@@ -2359,7 +2519,9 @@
       "id": "leisure_15",
       "group": "leisure",
       "word": "улица",
+      "gender": "f",
       "plural": "улицы",
+      "plural_type": "regular",
       "ipa": "ˈulʲɪtsə",
       "note": "no article",
       "examples": [
