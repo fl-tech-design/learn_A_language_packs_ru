@@ -1,0 +1,107 @@
+{
+    "pack": "satzmuster_ru_a1",
+    "language": "ru",
+    "level": "A1",
+    "type": "sentence_patterns",
+    "version": "1.0",
+    "groups": [
+        {
+            "id": "wunsch_besitz",
+            "title": "Желания и обладание",
+            "level": "A1",
+            "patterns": [
+                {
+                    "id": "want_01",
+                    "pattern": "Я хочу {X}.",
+                    "example": "Я хочу кофе.",
+                    "variations": [
+                        "Я хочу воду.",
+                        "Я хочу чай.",
+                        "Я хочу сэндвич."
+                    ],
+                    "note": "Akkusativ; höflicher: 'Я бы хотел(а) ...'."
+                },
+                {
+                    "id": "have_01",
+                    "pattern": "У меня есть {X}.",
+                    "example": "У меня есть собака.",
+                    "variations": [
+                        "У меня есть машина.",
+                        "У меня есть вопрос.",
+                        "У меня есть время."
+                    ],
+                    "note": "Konstruktion 'у меня есть' + Nominativ."
+                }
+            ]
+        },
+        {
+            "id": "fragen",
+            "title": "Вопросы",
+            "level": "A1",
+            "patterns": [
+                {
+                    "id": "where_01",
+                    "pattern": "Где {X}?",
+                    "example": "Где вокзал?",
+                    "variations": [
+                        "Где туалет?",
+                        "Где гостиница?",
+                        "Где аптека?"
+                    ],
+                    "note": "Nominativ; es gibt keinen Artikel."
+                },
+                {
+                    "id": "cost_01",
+                    "pattern": "Сколько стоит {X}?",
+                    "example": "Сколько стоит хлеб?",
+                    "variations": [
+                        "Сколько стоит кофе?",
+                        "Сколько стоит билет?",
+                        "Сколько стоит комната?"
+                    ],
+                    "note": "'стоит' im Singular, 'стоят' im Plural."
+                }
+            ]
+        },
+        {
+            "id": "person",
+            "title": "Происхождение, жильё и профессия",
+            "level": "A1",
+            "patterns": [
+                {
+                    "id": "from_01",
+                    "pattern": "Я из {X}.",
+                    "example": "Я из Германии.",
+                    "variations": [
+                        "Я из Испании.",
+                        "Я из Турции.",
+                        "Я из Швейцарии."
+                    ],
+                    "note": "Genitiv nach 'из': из Германии, из Испании."
+                },
+                {
+                    "id": "live_01",
+                    "pattern": "Я живу в {X}.",
+                    "example": "Я живу в Берлине.",
+                    "variations": [
+                        "Я живу в Гамбурге.",
+                        "Я живу в маленьком городе.",
+                        "Я живу в деревне."
+                    ],
+                    "note": "'жить в' + Präpositiv: в Берлине, в городе."
+                },
+                {
+                    "id": "work_01",
+                    "pattern": "Я работаю {X}.",
+                    "example": "Я работаю учителем.",
+                    "variations": [
+                        "Я работаю врачом.",
+                        "Я работаю поваром.",
+                        "Я работаю продавцом."
+                    ],
+                    "note": "Instrumental: Beruf im Instrumental, kein 'как'."
+                }
+            ]
+        }
+    ]
+}
