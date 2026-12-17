@@ -8,6 +8,11 @@
       "group": "numbers",
       "word": "ноль",
       "ipa": "nolʲ",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "У меня ноль ошибок.",
         "Температура — ноль градусов."
@@ -32,6 +37,11 @@
       "group": "numbers",
       "word": "один",
       "ipa": "ɐˈdʲin",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "перед существительным: один/одна/одно",
       "examples": [
         "Один, два, три!",
@@ -57,6 +67,11 @@
       "group": "numbers",
       "word": "два",
       "ipa": "dva",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "У меня два ребёнка.",
         "Два кофе, пожалуйста."
@@ -81,6 +96,11 @@
       "group": "numbers",
       "word": "три",
       "ipa": "trʲi",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Нас три человека.",
         "Я живу в комнате номер три."
@@ -105,6 +125,11 @@
       "group": "numbers",
       "word": "четыре",
       "ipa": "tɕɪˈtɨrʲɪ",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "У стола четыре ножки.",
         "Я приду в четыре."
@@ -129,6 +154,11 @@
       "group": "numbers",
       "word": "пять",
       "ipa": "pʲatʲ",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Я работаю пять дней в неделю.",
         "Это стоит пять евро."
@@ -153,6 +183,11 @@
       "group": "numbers",
       "word": "шесть",
       "ipa": "ʂesʲtʲ",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Моему ребёнку шесть лет.",
         "Я встаю в шесть."
@@ -177,6 +212,11 @@
       "group": "numbers",
       "word": "семь",
       "ipa": "sʲemʲ",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "В неделе семь дней.",
         "Я встаю в семь."
@@ -201,6 +241,11 @@
       "group": "numbers",
       "word": "восемь",
       "ipa": "ˈvosʲɪmʲ",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Курс начинается в восемь.",
         "Я работаю восемь часов."
@@ -225,6 +270,11 @@
       "group": "numbers",
       "word": "девять",
       "ipa": "ˈdʲevʲɪtʲ",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Магазин открывается в девять.",
         "Девять часов — это слишком поздно."
@@ -249,6 +299,11 @@
       "group": "numbers",
       "word": "десять",
       "ipa": "ˈdʲesʲɪtʲ",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Я считаю до десяти.",
         "Десять минут, пожалуйста."
@@ -273,6 +328,11 @@
       "group": "numbers",
       "word": "одиннадцать",
       "ipa": "ɐˈdʲinnətsətʲ",
+      "tags": {
+        "topic": "numbers",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Сейчас одиннадцать часов.",
         "Здесь одиннадцать детей."
@@ -297,6 +357,11 @@
       "group": "numbers",
       "word": "двенадцать",
       "ipa": "dvʲɪˈnatsətʲ",
+      "tags": {
+        "topic": "numbers",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "В году двенадцать месяцев.",
         "Сейчас двенадцать часов."
@@ -321,6 +386,11 @@
       "group": "numbers",
       "word": "тринадцать",
       "ipa": "trʲɪˈnatsətʲ",
+      "tags": {
+        "topic": "numbers",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Моему сыну тринадцать лет.",
         "Нас тринадцать человек."
@@ -345,6 +415,11 @@
       "group": "numbers",
       "word": "двадцать",
       "ipa": "ˈdvatsətʲ",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Это стоит двадцать евро.",
         "Мне двадцать лет."
@@ -369,6 +444,11 @@
       "group": "numbers",
       "word": "тридцать",
       "ipa": "ˈtrʲitsətʲ",
+      "tags": {
+        "topic": "numbers",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "В месяце тридцать дней.",
         "Мне нужно тридцать минут."
@@ -393,6 +473,11 @@
       "group": "numbers",
       "word": "сто",
       "ipa": "sto",
+      "tags": {
+        "topic": "numbers",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Это стоит сто евро.",
         "Я считаю до ста."
@@ -417,6 +502,11 @@
       "group": "numbers",
       "word": "тысяча",
       "ipa": "ˈtɨsʲɪtɕə",
+      "tags": {
+        "topic": "numbers",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Это стоит тысячу евро.",
         "Тысяча благодарностей!"
@@ -441,6 +531,11 @@
       "group": "numbers",
       "word": "первый",
       "ipa": "ˈpʲervɨj",
+      "tags": {
+        "topic": "numbers",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "порядковое, склоняется",
       "examples": [
         "Это мой первый день.",
@@ -466,6 +561,11 @@
       "group": "numbers",
       "word": "второй",
       "ipa": "ftɐˈroj",
+      "tags": {
+        "topic": "numbers",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "порядковое, склоняется",
       "examples": [
         "Я живу на втором этаже.",
@@ -491,6 +591,11 @@
       "group": "time",
       "word": "Который час?",
       "ipa": "kɐˈtorɨj tɕas",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Который час?",
         "Который сейчас час?"
@@ -515,6 +620,11 @@
       "group": "time",
       "word": "восемь часов",
       "ipa": "ˈvosʲɪmʲ tɕɪˈsof",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Сейчас восемь часов.",
         "Поезд приходит в восемь часов."
@@ -539,6 +649,11 @@
       "group": "time",
       "word": "полдевятого",
       "ipa": "pəldʲɪˈvʲatəvə",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "полдевятого = 8:30",
       "examples": [
         "Сейчас полдевятого.",
@@ -564,6 +679,11 @@
       "group": "time",
       "word": "четверть девятого",
       "ipa": "ˈtɕetvʲɪrtʲ dʲɪˈvʲatəvə",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "= 8:15",
       "examples": [
         "Сейчас четверть девятого.",
@@ -589,6 +709,11 @@
       "group": "time",
       "word": "без четверти девять",
       "ipa": "bʲes ˈtɕetvʲɪrtʲɪ ˈdʲevʲɪtʲ",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "= 8:45",
       "examples": [
         "Сейчас без четверти девять.",
@@ -614,6 +739,11 @@
       "group": "time",
       "word": "ровно в восемь",
       "ipa": "ˈrovnə v ˈvosʲɪmʲ",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "точно 8:00",
       "examples": [
         "Встреча ровно в восемь.",
@@ -639,6 +769,11 @@
       "group": "time",
       "word": "чуть позже восьми",
       "ipa": "tɕutʲ ˈpoʐːɨ vɐsʲˈmʲi",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "ок. 8:05",
       "examples": [
         "Сейчас чуть позже восьми.",
@@ -664,6 +799,11 @@
       "group": "time",
       "word": "чуть раньше восьми",
       "ipa": "tɕutʲ ˈranʲʂɨ vɐsʲˈmʲi",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "ок. 7:55",
       "examples": [
         "Сейчас чуть раньше восьми.",
@@ -689,6 +829,11 @@
       "group": "time",
       "word": "полдень",
       "ipa": "ˈpoldʲɪnʲ",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Сейчас полдень.",
         "Мы обедаем в полдень."
@@ -713,6 +858,11 @@
       "group": "time",
       "word": "полночь",
       "ipa": "ˈpolnətɕ",
+      "tags": {
+        "topic": "time",
+        "freq": "low",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Сейчас полночь.",
         "Поезд отправляется в полночь."
@@ -737,6 +887,11 @@
       "group": "time",
       "word": "утром",
       "ipa": "ˈutrəm",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "рано утром",
       "examples": [
         "Я встаю в семь утра.",
@@ -762,6 +917,11 @@
       "group": "time",
       "word": "утром",
       "ipa": "ˈutrəm",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "до обеда",
       "examples": [
         "Курс утром.",
@@ -787,6 +947,11 @@
       "group": "time",
       "word": "в полдень",
       "ipa": "f ˈpoldʲɪnʲ",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Мы обедаем в полдень.",
         "В полдень улица полна."
@@ -811,6 +976,11 @@
       "group": "time",
       "word": "днём",
       "ipa": "dnʲom",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Днём у меня есть время.",
         "Я учу немецкий днём."
@@ -835,6 +1005,11 @@
       "group": "time",
       "word": "вечером",
       "ipa": "ˈvʲetɕɪrəm",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "начало вечера",
       "examples": [
         "Вечером я смотрю телевизор.",
@@ -860,6 +1035,11 @@
       "group": "time",
       "word": "ночью",
       "ipa": "ˈnotɕju",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "поздняя ночь",
       "examples": [
         "Ночью тихо.",
@@ -885,6 +1065,11 @@
       "group": "time",
       "word": "рано",
       "ipa": "ˈranə",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Я встаю рано.",
         "Утром ещё рано."
@@ -909,6 +1094,11 @@
       "group": "time",
       "word": "поздно",
       "ipa": "ˈpoznə",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Уже поздно.",
         "Я прихожу домой поздно."
@@ -933,6 +1123,11 @@
       "group": "days",
       "word": "понедельник",
       "ipa": "pənʲɪˈdʲelʲnʲɪk",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Сегодня понедельник.",
         "В понедельник у меня встреча."
@@ -957,6 +1152,11 @@
       "group": "days",
       "word": "вторник",
       "ipa": "ˈftornʲɪk",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Завтра вторник.",
         "Во вторник я работаю."
@@ -981,6 +1181,11 @@
       "group": "days",
       "word": "среда",
       "ipa": "srʲɪˈda",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Сегодня среда.",
         "В среду есть курс."
@@ -1005,6 +1210,11 @@
       "group": "days",
       "word": "четверг",
       "ipa": "tɕɪtˈvʲerk",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Встреча в четверг.",
         "В четверг я иду плавать."
@@ -1029,6 +1239,11 @@
       "group": "days",
       "word": "пятница",
       "ipa": "ˈpʲatnʲɪtsə",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "В пятницу я заканчиваю работу.",
         "Пятница — мой любимый день."
@@ -1053,6 +1268,11 @@
       "group": "days",
       "word": "суббота",
       "ipa": "sʊˈbotə",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "В субботу я делаю покупки.",
         "По субботам я долго сплю."
@@ -1077,6 +1297,11 @@
       "group": "days",
       "word": "воскресенье",
       "ipa": "vɐskrʲɪˈsʲenʲjə",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "В воскресенье я навещаю семью.",
         "По воскресеньям всё закрыто."
@@ -1101,6 +1326,11 @@
       "group": "days",
       "word": "выходные",
       "ipa": "vɨxɐdˈnɨjə",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "На выходных я свободен.",
         "Хороших выходных!"
@@ -1125,6 +1355,11 @@
       "group": "days",
       "word": "рабочий день",
       "ipa": "rɐˈbotɕɪj dʲenʲ",
+      "tags": {
+        "topic": "time",
+        "freq": "low",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "В рабочие дни я работаю.",
         "В рабочие дни здесь шумно."
@@ -1149,6 +1384,11 @@
       "group": "days",
       "word": "праздник",
       "ipa": "ˈprazʲnʲɪk",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "официальный выходной",
       "examples": [
         "Сегодня праздник.",
@@ -1174,6 +1414,11 @@
       "group": "days",
       "word": "повседневная жизнь",
       "ipa": "pəfsʲɪdʲˈnʲevnəjə ʐɨzʲnʲ",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "В повседневной жизни у меня мало времени.",
         "Повседневная жизнь иногда напряжённая."
@@ -1198,6 +1443,11 @@
       "group": "months",
       "word": "январь",
       "ipa": "jɪnˈvarʲ",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "В январе холодно.",
         "Мой день рождения в январе."
@@ -1222,6 +1472,11 @@
       "group": "months",
       "word": "февраль",
       "ipa": "fʲɪvˈralʲ",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "В феврале карнавал.",
         "В феврале 28 дней."
@@ -1246,6 +1501,11 @@
       "group": "months",
       "word": "март",
       "ipa": "mart",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "В марте начинается весна.",
         "Мой курс начинается в марте."
@@ -1270,6 +1530,11 @@
       "group": "months",
       "word": "апрель",
       "ipa": "ɐˈprʲelʲ",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "В апреле часто идёт дождь.",
         "Первое апреля!"
@@ -1294,6 +1559,11 @@
       "group": "months",
       "word": "май",
       "ipa": "maj",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "В мае красиво.",
         "В мае 31 день."
@@ -1318,6 +1588,11 @@
       "group": "months",
       "word": "июнь",
       "ipa": "ɪˈjunʲ",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "В июне приходит лето.",
         "Мой отпуск в июне."
@@ -1342,6 +1617,11 @@
       "group": "months",
       "word": "июль",
       "ipa": "ɪˈjulʲ",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "В июле жарко.",
         "Каникулы в июле."
@@ -1366,6 +1646,11 @@
       "group": "months",
       "word": "август",
       "ipa": "ˈavɡʊst",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "В августе мы едем на море.",
         "Август тёплый."
@@ -1390,6 +1675,11 @@
       "group": "months",
       "word": "сентябрь",
       "ipa": "sʲɪnˈtʲabrʲ",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "В сентябре начинается школа.",
         "Осень начинается в сентябре."
@@ -1414,6 +1704,11 @@
       "group": "months",
       "word": "октябрь",
       "ipa": "ɐkˈtʲabrʲ",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "В октябре Октоберфест.",
         "В октябре падают листья."
@@ -1438,6 +1733,11 @@
       "group": "months",
       "word": "ноябрь",
       "ipa": "nɐˈjabrʲ",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "В ноябре серо.",
         "Ноябрь холодный."
@@ -1462,6 +1762,11 @@
       "group": "months",
       "word": "декабрь",
       "ipa": "dʲɪˈkabrʲ",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "В декабре Рождество.",
         "Декабрь — мой любимый месяц."
@@ -1486,6 +1791,11 @@
       "group": "seasons",
       "word": "весна",
       "ipa": "vʲɪsˈna",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Весна пришла.",
         "Весной цветут цветы."
@@ -1510,6 +1820,11 @@
       "group": "seasons",
       "word": "лето",
       "ipa": "ˈlʲetə",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Лето жаркое.",
         "Летом мы идём купаться."
@@ -1534,6 +1849,11 @@
       "group": "seasons",
       "word": "осень",
       "ipa": "ˈosʲɪnʲ",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Осень красочная.",
         "Осенью часто идёт дождь."
@@ -1558,6 +1878,11 @@
       "group": "seasons",
       "word": "зима",
       "ipa": "zʲɪˈma",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Зима холодная.",
         "Зимой идёт снег."
@@ -1582,6 +1907,11 @@
       "group": "seasons",
       "word": "весной",
       "ipa": "vʲɪsˈnoj",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "наречие времени",
       "examples": [
         "Весной тепло.",
@@ -1607,6 +1937,11 @@
       "group": "seasons",
       "word": "летом",
       "ipa": "ˈlʲetəm",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "наречие времени",
       "examples": [
         "Летом мы едем на море.",
@@ -1632,6 +1967,11 @@
       "group": "seasons",
       "word": "осенью",
       "ipa": "ˈosʲɪnʲju",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "наречие времени",
       "examples": [
         "Осенью листья разноцветные.",
@@ -1657,6 +1997,11 @@
       "group": "seasons",
       "word": "зимой",
       "ipa": "zʲɪˈmoj",
+      "tags": {
+        "topic": "time",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "наречие времени",
       "examples": [
         "Зимой темнеет рано.",
@@ -1682,6 +2027,11 @@
       "group": "colors",
       "word": "красный",
       "ipa": "ˈkrasnɨj",
+      "tags": {
+        "topic": "colours",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "прилагательное, склоняется по роду/числу",
       "examples": [
         "Роза красная.",
@@ -1707,6 +2057,11 @@
       "group": "colors",
       "word": "синий",
       "ipa": "ˈsʲinʲɪj",
+      "tags": {
+        "topic": "colours",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "прилагательное, склоняется",
       "examples": [
         "Небо синее.",
@@ -1732,6 +2087,11 @@
       "group": "colors",
       "word": "жёлтый",
       "ipa": "ˈʐoltɨj",
+      "tags": {
+        "topic": "colours",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "прилагательное, склоняется",
       "examples": [
         "Солнце жёлтое.",
@@ -1757,6 +2117,11 @@
       "group": "colors",
       "word": "зелёный",
       "ipa": "zʲɪˈlʲonɨj",
+      "tags": {
+        "topic": "colours",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "прилагательное, склоняется",
       "examples": [
         "Трава зелёная.",
@@ -1782,6 +2147,11 @@
       "group": "colors",
       "word": "чёрный",
       "ipa": "ˈtɕornɨj",
+      "tags": {
+        "topic": "colours",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "прилагательное, склоняется",
       "examples": [
         "Кофе чёрный.",
@@ -1807,6 +2177,11 @@
       "group": "colors",
       "word": "белый",
       "ipa": "ˈbʲelɨj",
+      "tags": {
+        "topic": "colours",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "прилагательное, склоняется",
       "examples": [
         "Снег белый.",
@@ -1832,6 +2207,11 @@
       "group": "colors",
       "word": "серый",
       "ipa": "ˈsʲerɨj",
+      "tags": {
+        "topic": "colours",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "прилагательное, склоняется",
       "examples": [
         "Небо серое.",
@@ -1857,6 +2237,11 @@
       "group": "colors",
       "word": "коричневый",
       "ipa": "kɐˈrʲitɕnʲɪvɨj",
+      "tags": {
+        "topic": "colours",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "прилагательное, склоняется",
       "examples": [
         "Стол коричневый.",
@@ -1882,6 +2267,11 @@
       "group": "colors",
       "word": "оранжевый",
       "ipa": "ɐˈranʐɨvɨj",
+      "tags": {
+        "topic": "colours",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "прилагательное, склоняется",
       "examples": [
         "Апельсин оранжевый.",
@@ -1907,6 +2297,11 @@
       "group": "colors",
       "word": "розовый",
       "ipa": "ˈrozəvɨj",
+      "tags": {
+        "topic": "colours",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "прилагательное, склоняется",
       "examples": [
         "Платье розовое.",
@@ -1932,6 +2327,11 @@
       "group": "colors",
       "word": "фиолетовый",
       "ipa": "fʲɪɐˈlʲetəvɨj",
+      "tags": {
+        "topic": "colours",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "прилагательное, склоняется",
       "examples": [
         "Цветок фиолетовый.",
@@ -1957,6 +2357,11 @@
       "group": "colors",
       "word": "цвет",
       "ipa": "tsvʲet",
+      "tags": {
+        "topic": "colours",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Какой цвет тебе нравится?",
         "Синий — мой любимый цвет."
@@ -1981,6 +2386,11 @@
       "group": "prepositions",
       "word": "в",
       "ipa": "v",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "внутри (предложный падеж)",
       "examples": [
         "Я в школе.",
@@ -2006,6 +2416,11 @@
       "group": "prepositions",
       "word": "на",
       "ipa": "na",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "на вертикальной поверхности",
       "examples": [
         "Картина висит на стене.",
@@ -2031,6 +2446,11 @@
       "group": "prepositions",
       "word": "на",
       "ipa": "na",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "на поверхности сверху",
       "examples": [
         "Книга лежит на столе.",
@@ -2056,6 +2476,11 @@
       "group": "prepositions",
       "word": "под",
       "ipa": "pot",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "под чем-то",
       "examples": [
         "Кошка под столом.",
@@ -2081,6 +2506,11 @@
       "group": "prepositions",
       "word": "над",
       "ipa": "nat",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "над чем-то",
       "examples": [
         "Лампа висит над столом.",
@@ -2106,6 +2536,11 @@
       "group": "prepositions",
       "word": "перед",
       "ipa": "ˈpʲerʲɪt",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "перед чем-то",
       "examples": [
         "Я стою перед дверью.",
@@ -2131,6 +2566,11 @@
       "group": "prepositions",
       "word": "за",
       "ipa": "za",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "позади чего-то",
       "examples": [
         "Сад за домом.",
@@ -2156,6 +2596,11 @@
       "group": "prepositions",
       "word": "рядом с",
       "ipa": "ˈrʲadəm s",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "рядом с чем-то",
       "examples": [
         "Скамейка рядом с деревом.",
@@ -2181,6 +2626,11 @@
       "group": "prepositions",
       "word": "между",
       "ipa": "ˈmʲeʐdʊ",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "между чем-то",
       "examples": [
         "Книга между CD.",
@@ -2206,6 +2656,11 @@
       "group": "prepositions",
       "word": "с",
       "ipa": "s",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "сопровождение (творительный падеж)",
       "examples": [
         "Я иду в кино с другом.",
@@ -2231,6 +2686,11 @@
       "group": "prepositions",
       "word": "без",
       "ipa": "bʲes",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "отсутствие (родительный падеж)",
       "examples": [
         "Я пью кофе без сахара.",
@@ -2256,6 +2716,11 @@
       "group": "prepositions",
       "word": "у",
       "ipa": "u",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "у кого-то (родительный падеж) / в компании",
       "examples": [
         "Я живу у родителей.",
@@ -2281,6 +2746,11 @@
       "group": "prepositions",
       "word": "к",
       "ipa": "k",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "по направлению к (дательный падеж)",
       "examples": [
         "Я иду пешком.",
@@ -2306,6 +2776,11 @@
       "group": "prepositions",
       "word": "с / от",
       "ipa": "s / ot",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "откуда (родительный падеж)",
       "examples": [
         "Я иду с работы.",
@@ -2331,6 +2806,11 @@
       "group": "prepositions",
       "word": "в / после",
       "ipa": "v / ˈposʲlʲɪ",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "в (города/страны), после (время)",
       "examples": [
         "Я еду в Берлин.",
@@ -2356,6 +2836,11 @@
       "group": "prepositions",
       "word": "из",
       "ipa": "ɪs",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "откуда (родительный падеж)",
       "examples": [
         "Я из Испании.",
@@ -2381,6 +2866,11 @@
       "group": "prepositions",
       "word": "уже / с",
       "ipa": "ʊˈʐe / s",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "уже + длительность / с + момент",
       "examples": [
         "Я учу немецкий уже год.",
@@ -2406,6 +2896,11 @@
       "group": "prepositions",
       "word": "для / за",
       "ipa": "dlʲa / za",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "для (кому), за (за что благодарят)",
       "examples": [
         "Подарок для тебя.",
@@ -2431,6 +2926,11 @@
       "group": "question_words",
       "word": "кто",
       "ipa": "kto",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "люди",
       "examples": [
         "Кто это?",
@@ -2456,6 +2956,11 @@
       "group": "question_words",
       "word": "что",
       "ipa": "ʂto",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "вещи",
       "examples": [
         "Что это?",
@@ -2481,6 +2986,11 @@
       "group": "question_words",
       "word": "где",
       "ipa": "ɡdʲe",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "место",
       "examples": [
         "Где ты живёшь?",
@@ -2506,6 +3016,11 @@
       "group": "question_words",
       "word": "когда",
       "ipa": "kɐɡˈda",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "время",
       "examples": [
         "Когда ты придёшь?",
@@ -2531,6 +3046,11 @@
       "group": "question_words",
       "word": "как",
       "ipa": "kak",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "образ действия",
       "examples": [
         "Как дела?",
@@ -2556,6 +3076,11 @@
       "group": "question_words",
       "word": "почему",
       "ipa": "pətɕɪˈmu",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "причина",
       "examples": [
         "Почему ты учишь немецкий?",
@@ -2581,6 +3106,11 @@
       "group": "question_words",
       "word": "откуда",
       "ipa": "ɐtˈkudə",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "происхождение",
       "examples": [
         "Откуда ты?",
@@ -2606,6 +3136,11 @@
       "group": "question_words",
       "word": "куда",
       "ipa": "kʊˈda",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "направление",
       "examples": [
         "Куда ты идёшь?",
@@ -2631,6 +3166,11 @@
       "group": "question_words",
       "word": "сколько",
       "ipa": "ˈskolʲkə",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "количество (с ед. ч. и с деньгами/временем)",
       "examples": [
         "Сколько это стоит?",
@@ -2656,6 +3196,11 @@
       "group": "question_words",
       "word": "сколько",
       "ipa": "ˈskolʲkə",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "количество (с мн. ч.)",
       "examples": [
         "Сколько у тебя детей?",
@@ -2681,6 +3226,11 @@
       "group": "question_words",
       "word": "какой",
       "ipa": "kɐˈkoj",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "выбор (склоняется)",
       "examples": [
         "Какой поезд идёт в Берлин?",
@@ -2706,6 +3256,11 @@
       "group": "question_words",
       "word": "как долго",
       "ipa": "kak ˈdolɡə",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "длительность",
       "examples": [
         "Как долго ты учишь немецкий?",
@@ -2731,6 +3286,11 @@
       "group": "question_words",
       "word": "как часто",
       "ipa": "kak ˈtɕastə",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "частота",
       "examples": [
         "Как часто ты ходишь в кино?",
@@ -2756,6 +3316,11 @@
       "group": "question_words",
       "word": "сколько лет",
       "ipa": "ˈskolʲkə lʲet",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "возраст",
       "examples": [
         "Сколько тебе лет?",
@@ -2781,6 +3346,11 @@
       "group": "possessives",
       "word": "мой",
       "ipa": "moj",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "я → мой (м. р.)",
       "examples": [
         "Это мой брат.",
@@ -2806,6 +3376,11 @@
       "group": "possessives",
       "word": "твой",
       "ipa": "tvoj",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "ты → твой (м. р.)",
       "examples": [
         "Это твоя книга?",
@@ -2831,6 +3406,11 @@
       "group": "possessives",
       "word": "его",
       "ipa": "jɪˈvo",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "он → его (не изменяется)",
       "examples": [
         "Это его отец.",
@@ -2856,6 +3436,11 @@
       "group": "possessives",
       "word": "её",
       "ipa": "jɪˈjo",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "она → её (не изменяется)",
       "examples": [
         "Это её брат.",
@@ -2881,6 +3466,11 @@
       "group": "possessives",
       "word": "наш",
       "ipa": "naʂ",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "мы → наш",
       "examples": [
         "Это наш дом.",
@@ -2906,6 +3496,11 @@
       "group": "possessives",
       "word": "ваш",
       "ipa": "vaʂ",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "вы → ваш",
       "examples": [
         "Это ваша собака?",
@@ -2931,6 +3526,11 @@
       "group": "possessives",
       "word": "их",
       "ipa": "ix",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "они → их (не изменяется)",
       "examples": [
         "Это их дом.",
@@ -2956,6 +3556,11 @@
       "group": "possessives",
       "word": "Ваш",
       "ipa": "vaʂ",
+      "tags": {
+        "topic": "grammar",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "Вы (вежл.) → Ваш (с заглавной)",
       "examples": [
         "Это Ваше пальто?",
@@ -2981,6 +3586,11 @@
       "group": "possessives",
       "word": "моя",
       "ipa": "mɐˈja",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "я → моя (ж. р.)",
       "examples": [
         "Моя мама — врач.",
@@ -3006,6 +3616,11 @@
       "group": "possessives",
       "word": "твоя",
       "ipa": "tvɐˈja",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "ты → твоя (ж. р.)",
       "examples": [
         "Твоя сумка красивая.",
@@ -3031,6 +3646,11 @@
       "group": "possessives",
       "word": "его",
       "ipa": "jɪˈvo",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "он → его + ж. р. (не изменяется)",
       "examples": [
         "Его сестра симпатичная.",
@@ -3056,6 +3676,11 @@
       "group": "possessives",
       "word": "её",
       "ipa": "jɪˈjo",
+      "tags": {
+        "topic": "grammar",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "она → её + ж. р. (не изменяется)",
       "examples": [
         "Её дочь ходит в школу.",

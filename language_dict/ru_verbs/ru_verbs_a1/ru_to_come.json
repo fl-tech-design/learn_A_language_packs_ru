@@ -1,6 +1,11 @@
 {
   "infinitive": "приходить",
   "ipa": "prʲɪxɐˈdʲitʲ",
+  "tags": {
+    "topic": "transport",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "irregular",
   "collocations": [
     "приходить домой",

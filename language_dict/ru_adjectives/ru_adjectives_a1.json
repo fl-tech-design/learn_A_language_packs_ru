@@ -2,6 +2,11 @@
     "большой": {
         "word": "большой",
         "ipa": "bɐlʲˈʂoj",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "size_01",
         "group": "size",
         "examples": [
@@ -32,6 +37,11 @@
     "маленький": {
         "word": "маленький",
         "ipa": "ˈmalʲɪnʲkʲɪj",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "size_02",
         "group": "size",
         "examples": [
@@ -62,6 +72,11 @@
     "длинный": {
         "word": "длинный",
         "ipa": "ˈdlʲinnɨj",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "size_03",
         "group": "size",
         "examples": [
@@ -89,6 +104,11 @@
     "короткий": {
         "word": "короткий",
         "ipa": "kɐˈrotkʲɪj",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "size_04",
         "group": "size",
         "examples": [
@@ -116,6 +136,11 @@
     "высокий": {
         "word": "высокий",
         "ipa": "vɨˈsokʲɪj",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "size_05",
         "group": "size",
         "examples": [
@@ -143,6 +168,11 @@
     "низкий": {
         "word": "низкий",
         "ipa": "ˈnʲiskʲɪj",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "size_06",
         "group": "size",
         "examples": [
@@ -170,6 +200,11 @@
     "глубокий": {
         "word": "глубокий",
         "ipa": "ɡlʊˈbokʲɪj",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "size_07",
         "group": "size",
         "examples": [
@@ -197,6 +232,11 @@
     "широкий": {
         "word": "широкий",
         "ipa": "ʂɨˈrokʲɪj",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "size_08",
         "group": "size",
         "examples": [
@@ -224,6 +264,11 @@
     "узкий": {
         "word": "узкий",
         "ipa": "ˈuskʲɪj",
+        "tags": {
+            "topic": "description",
+            "freq": "low",
+            "sublevel": "a1_2"
+        },
         "id": "size_09",
         "group": "size",
         "examples": [
@@ -254,6 +299,11 @@
     "толстый": {
         "word": "толстый",
         "ipa": "ˈtolstɨj",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "size_10",
         "group": "size",
         "examples": [
@@ -281,6 +331,11 @@
     "тонкий": {
         "word": "тонкий",
         "ipa": "ˈtonkʲɪj",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "size_11",
         "group": "size",
         "examples": [
@@ -308,6 +363,11 @@
     "далёкий": {
         "word": "далёкий",
         "ipa": "dɐˈlʲokʲɪj",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "size_12",
         "group": "size",
         "examples": [
@@ -336,6 +396,11 @@
     "тесный": {
         "word": "тесный",
         "ipa": "ˈtʲesnɨj",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "size_13",
         "group": "size",
         "examples": [
@@ -364,6 +429,11 @@
     "лёгкий": {
         "word": "лёгкий",
         "ipa": "ˈlʲɵxkʲɪj",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "size_14",
         "group": "size",
         "examples": [
@@ -391,6 +461,11 @@
     "тяжёлый": {
         "word": "тяжёлый",
         "ipa": "tʲɪˈʐolɨj",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "size_15",
         "group": "size",
         "examples": [
@@ -418,6 +493,11 @@
     "хороший": {
         "word": "хороший",
         "ipa": "xɐˈroʂɨj",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "quality_01",
         "group": "quality",
         "examples": [
@@ -448,6 +528,11 @@
     "плохой": {
         "word": "плохой",
         "ipa": "plɐˈxoj",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "quality_02",
         "group": "quality",
         "examples": [
@@ -478,6 +563,11 @@
     "дешёвый": {
         "word": "дешёвый",
         "ipa": "dʲɪˈʂovɨj",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "quality_03",
         "group": "quality",
         "examples": [
@@ -508,6 +598,11 @@
     "дорогой": {
         "word": "дорогой",
         "ipa": "dərɐˈɡoj",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "quality_04",
         "group": "quality",
         "examples": [
@@ -535,6 +630,11 @@
     "простой": {
         "word": "простой",
         "ipa": "prɐˈstoj",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "quality_05",
         "group": "quality",
         "examples": [
@@ -565,6 +665,11 @@
     "сложный": {
         "word": "сложный",
         "ipa": "ˈsloʐnɨj",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "quality_06",
         "group": "quality",
         "examples": [
@@ -595,6 +700,11 @@
     "важный": {
         "word": "важный",
         "ipa": "ˈvaʐnɨj",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "quality_07",
         "group": "quality",
         "examples": [
@@ -622,6 +732,11 @@
     "правильный": {
         "word": "правильный",
         "ipa": "ˈpravʲɪlʲnɨj",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "quality_08",
         "group": "quality",
         "examples": [
@@ -650,6 +765,11 @@
     "неправильный": {
         "word": "неправильный",
         "ipa": "nʲɪˈpravʲɪlʲnɨj",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "quality_09",
         "group": "quality",
         "examples": [
@@ -675,6 +795,11 @@
     "красивый": {
         "word": "красивый",
         "ipa": "krɐˈsʲivɨj",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "quality_10",
         "group": "quality",
         "examples": [
@@ -705,6 +830,11 @@
     "некрасивый": {
         "word": "некрасивый",
         "ipa": "nʲɪkrɐˈsʲivɨj",
+        "tags": {
+            "topic": "description",
+            "freq": "low",
+            "sublevel": "a1_2"
+        },
         "id": "quality_11",
         "group": "quality",
         "examples": [
@@ -733,6 +863,11 @@
     "интересный": {
         "word": "интересный",
         "ipa": "ɪntʲɪˈrʲesnɨj",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "quality_12",
         "group": "quality",
         "examples": [
@@ -763,6 +898,11 @@
     "скучный": {
         "word": "скучный",
         "ipa": "ˈskuʂnɨj",
+        "tags": {
+            "topic": "description",
+            "freq": "low",
+            "sublevel": "a1_2"
+        },
         "id": "quality_13",
         "group": "quality",
         "examples": [
@@ -790,6 +930,11 @@
     "удобный": {
         "word": "удобный",
         "ipa": "ʊˈdobnɨj",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "quality_14",
         "group": "quality",
         "examples": [
@@ -820,6 +965,11 @@
     "практичный": {
         "word": "практичный",
         "ipa": "prɐkˈtʲitɕnɨj",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "quality_15",
         "group": "quality",
         "examples": [
@@ -850,6 +1000,11 @@
     "старый": {
         "word": "старый",
         "ipa": "ˈstarɨj",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "state_01",
         "group": "state",
         "examples": [
@@ -877,6 +1032,11 @@
     "молодой": {
         "word": "молодой",
         "ipa": "məlɐˈdoj",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "state_02",
         "group": "state",
         "examples": [
@@ -904,6 +1064,11 @@
     "новый": {
         "word": "новый",
         "ipa": "ˈnovɨj",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "state_03",
         "group": "state",
         "examples": [
@@ -931,6 +1096,11 @@
     "готовый": {
         "word": "готовый",
         "ipa": "ɡɐˈtovɨj",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "state_04",
         "group": "state",
         "examples": [
@@ -956,6 +1126,11 @@
     "сломанный": {
         "word": "сломанный",
         "ipa": "ˈslomənnɨj",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "state_05",
         "group": "state",
         "examples": [
@@ -984,6 +1159,11 @@
     "открытый": {
         "word": "открытый",
         "ipa": "ɐˈtkrɨtɨj",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "state_06",
         "group": "state",
         "examples": [
@@ -1009,6 +1189,11 @@
     "закрытый": {
         "word": "закрытый",
         "ipa": "zɐˈkrɨtɨj",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "state_07",
         "group": "state",
         "examples": [
@@ -1034,6 +1219,11 @@
     "свободный": {
         "word": "свободный",
         "ipa": "svɐˈbodnɨj",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "state_08",
         "group": "state",
         "examples": [
@@ -1061,6 +1251,11 @@
     "занятый": {
         "word": "занятый",
         "ipa": "ˈzanʲɪtɨj",
+        "tags": {
+            "topic": "description",
+            "freq": "low",
+            "sublevel": "a1_2"
+        },
         "id": "state_09",
         "group": "state",
         "examples": [
@@ -1086,6 +1281,11 @@
     "полный": {
         "word": "полный",
         "ipa": "ˈpolnɨj",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "state_10",
         "group": "state",
         "examples": [
@@ -1113,6 +1313,11 @@
     "пустой": {
         "word": "пустой",
         "ipa": "pʊˈstoj",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "state_11",
         "group": "state",
         "examples": [
@@ -1140,6 +1345,11 @@
     "чистый": {
         "word": "чистый",
         "ipa": "ˈtɕistɨj",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "state_12",
         "group": "state",
         "examples": [
@@ -1167,6 +1377,11 @@
     "грязный": {
         "word": "грязный",
         "ipa": "ˈɡrʲaznɨj",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "state_13",
         "group": "state",
         "examples": [
@@ -1194,6 +1409,11 @@
     "женатый": {
         "word": "женатый",
         "ipa": "ʐɨˈnatɨj",
+        "tags": {
+            "topic": "people",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "state_14",
         "group": "state",
         "examples": [
@@ -1220,6 +1440,11 @@
     "холостой": {
         "word": "холостой",
         "ipa": "xəlɐˈstoj",
+        "tags": {
+            "topic": "people",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "state_15",
         "group": "state",
         "examples": [
@@ -1246,6 +1471,11 @@
     "тёплый": {
         "word": "тёплый",
         "ipa": "ˈtʲoplɨj",
+        "tags": {
+            "topic": "weather",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "senses_01",
         "group": "senses",
         "examples": [
@@ -1273,6 +1503,11 @@
     "холодный": {
         "word": "холодный",
         "ipa": "xɐˈlodnɨj",
+        "tags": {
+            "topic": "weather",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "senses_02",
         "group": "senses",
         "examples": [
@@ -1300,6 +1535,11 @@
     "горячий": {
         "word": "горячий",
         "ipa": "ɡɐˈrʲatɕɪj",
+        "tags": {
+            "topic": "weather",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "senses_03",
         "group": "senses",
         "examples": [
@@ -1328,6 +1568,11 @@
     "прохладный": {
         "word": "прохладный",
         "ipa": "prɐˈxladnɨj",
+        "tags": {
+            "topic": "weather",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "senses_04",
         "group": "senses",
         "examples": [
@@ -1355,6 +1600,11 @@
     "мокрый": {
         "word": "мокрый",
         "ipa": "ˈmokrɨj",
+        "tags": {
+            "topic": "weather",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "senses_05",
         "group": "senses",
         "examples": [
@@ -1382,6 +1632,11 @@
     "сухой": {
         "word": "сухой",
         "ipa": "sʊˈxoj",
+        "tags": {
+            "topic": "weather",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "senses_06",
         "group": "senses",
         "examples": [
@@ -1409,6 +1664,11 @@
     "светлый": {
         "word": "светлый",
         "ipa": "ˈsvʲetlɨj",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "senses_07",
         "group": "senses",
         "examples": [
@@ -1436,6 +1696,11 @@
     "тёмный": {
         "word": "тёмный",
         "ipa": "ˈtʲomnɨj",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "senses_08",
         "group": "senses",
         "examples": [
@@ -1463,6 +1728,11 @@
     "громкий": {
         "word": "громкий",
         "ipa": "ˈɡromkʲɪj",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "senses_09",
         "group": "senses",
         "examples": [
@@ -1490,6 +1760,11 @@
     "тихий": {
         "word": "тихий",
         "ipa": "ˈtʲixʲɪj",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "senses_10",
         "group": "senses",
         "examples": [
@@ -1517,6 +1792,11 @@
     "здоровый": {
         "word": "здоровый",
         "ipa": "zdɐˈrovɨj",
+        "tags": {
+            "topic": "health",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "senses_11",
         "group": "senses",
         "examples": [
@@ -1545,6 +1825,11 @@
     "больной": {
         "word": "больной",
         "ipa": "bɐlʲˈnoj",
+        "tags": {
+            "topic": "health",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "senses_12",
         "group": "senses",
         "examples": [
@@ -1572,6 +1857,11 @@
     "голодный": {
         "word": "голодный",
         "ipa": "ɡɐˈlodnɨj",
+        "tags": {
+            "topic": "food",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "senses_13",
         "group": "senses",
         "examples": [
@@ -1599,6 +1889,11 @@
     "жаждущий": {
         "word": "жаждущий",
         "ipa": "ˈʐaʐdʊɕːɪj",
+        "tags": {
+            "topic": "food",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "senses_14",
         "group": "senses",
         "examples": [
@@ -1626,6 +1921,11 @@
     "усталый": {
         "word": "усталый",
         "ipa": "ʊˈstalɨj",
+        "tags": {
+            "topic": "health",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "senses_15",
         "group": "senses",
         "examples": [
@@ -1654,6 +1954,11 @@
     "поздний": {
         "word": "поздний",
         "ipa": "ˈpoznʲɪj",
+        "tags": {
+            "topic": "time",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_01",
         "group": "feelings",
         "examples": [
@@ -1682,6 +1987,11 @@
     "ранний": {
         "word": "ранний",
         "ipa": "ˈranʲɪj",
+        "tags": {
+            "topic": "time",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_02",
         "group": "feelings",
         "examples": [
@@ -1710,6 +2020,11 @@
     "быстрый": {
         "word": "быстрый",
         "ipa": "ˈbɨstrɨj",
+        "tags": {
+            "topic": "description",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_03",
         "group": "feelings",
         "examples": [
@@ -1737,6 +2052,11 @@
     "медленный": {
         "word": "медленный",
         "ipa": "ˈmʲedlʲɪnnɨj",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_04",
         "group": "feelings",
         "examples": [
@@ -1764,6 +2084,11 @@
     "дружелюбный": {
         "word": "дружелюбный",
         "ipa": "drʊʐɨˈlʲubnɨj",
+        "tags": {
+            "topic": "people",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_05",
         "group": "feelings",
         "examples": [
@@ -1794,6 +2119,11 @@
     "милый": {
         "word": "милый",
         "ipa": "ˈmʲilɨj",
+        "tags": {
+            "topic": "people",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_06",
         "group": "feelings",
         "examples": [
@@ -1824,6 +2154,11 @@
     "смешной": {
         "word": "смешной",
         "ipa": "smʲɪʂˈnoj",
+        "tags": {
+            "topic": "feelings",
+            "freq": "medium",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_07",
         "group": "feelings",
         "examples": [
@@ -1854,6 +2189,11 @@
     "грустный": {
         "word": "грустный",
         "ipa": "ˈɡrusnɨj",
+        "tags": {
+            "topic": "feelings",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_08",
         "group": "feelings",
         "examples": [
@@ -1881,6 +2221,11 @@
     "счастливый": {
         "word": "счастливый",
         "ipa": "ɕːɪˈslʲivɨj",
+        "tags": {
+            "topic": "feelings",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_09",
         "group": "feelings",
         "examples": [
@@ -1911,6 +2256,11 @@
     "злой": {
         "word": "злой",
         "ipa": "zloj",
+        "tags": {
+            "topic": "feelings",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "feelings_10",
         "group": "feelings",
         "examples": [
@@ -1938,6 +2288,11 @@
     "спокойный": {
         "word": "спокойный",
         "ipa": "spɐˈkojnɨj",
+        "tags": {
+            "topic": "description",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "feelings_11",
         "group": "feelings",
         "examples": [
@@ -1965,6 +2320,11 @@
     "вкусный": {
         "word": "вкусный",
         "ipa": "ˈfkusnɨj",
+        "tags": {
+            "topic": "food",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_12",
         "group": "feelings",
         "examples": [
@@ -1994,6 +2354,11 @@
     "сладкий": {
         "word": "сладкий",
         "ipa": "ˈslatkʲɪj",
+        "tags": {
+            "topic": "food",
+            "freq": "high",
+            "sublevel": "a1_1"
+        },
         "id": "feelings_13",
         "group": "feelings",
         "examples": [
@@ -2021,6 +2386,11 @@
     "солёный": {
         "word": "солёный",
         "ipa": "sɐˈlʲonɨj",
+        "tags": {
+            "topic": "food",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "feelings_14",
         "group": "feelings",
         "examples": [
@@ -2047,6 +2417,11 @@
     "кислый": {
         "word": "кислый",
         "ipa": "ˈkʲislɨj",
+        "tags": {
+            "topic": "food",
+            "freq": "medium",
+            "sublevel": "a1_2"
+        },
         "id": "feelings_15",
         "group": "feelings",
         "examples": [

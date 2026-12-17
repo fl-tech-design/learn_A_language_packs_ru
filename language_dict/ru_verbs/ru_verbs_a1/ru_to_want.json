@@ -1,6 +1,11 @@
 {
   "infinitive": "хотеть",
   "ipa": "xɐˈtʲetʲ",
+  "tags": {
+    "topic": "grammar",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "mixed",
   "past": {
     "translations": [

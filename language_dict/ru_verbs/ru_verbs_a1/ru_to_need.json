@@ -1,6 +1,11 @@
 {
   "infinitive": "нуждаться",
   "ipa": "nʊʐˈdatsə",
+  "tags": {
+    "topic": "grammar",
+    "freq": "medium",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "regular",
   "past": {
     "translations": [

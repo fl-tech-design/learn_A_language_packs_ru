@@ -1,6 +1,11 @@
 {
   "infinitive": "продавать",
   "ipa": "prədɐˈvatʲ",
+  "tags": {
+    "topic": "work",
+    "freq": "medium",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "regular",
   "collocations": [
     "продавать машину",

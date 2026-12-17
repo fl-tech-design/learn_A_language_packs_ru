@@ -1,6 +1,11 @@
 {
   "infinitive": "покупать",
   "ipa": "pəkʊˈpatʲ",
+  "tags": {
+    "topic": "work",
+    "freq": "medium",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "regular",
   "collocations": [
     "покупать машину",

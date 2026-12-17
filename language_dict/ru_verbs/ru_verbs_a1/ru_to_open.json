@@ -1,6 +1,11 @@
 {
   "infinitive": "открывать",
   "ipa": "ɐtkrɨˈvatʲ",
+  "tags": {
+    "topic": "home",
+    "freq": "medium",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "regular",
   "collocations": [
     "открывать дверь",

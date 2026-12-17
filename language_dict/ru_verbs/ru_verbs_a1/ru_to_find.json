@@ -1,6 +1,11 @@
 {
   "infinitive": "находить",
   "ipa": "nəxɐˈdʲitʲ",
+  "tags": {
+    "topic": "description",
+    "freq": "medium",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "irregular",
   "past": {
     "translations": [

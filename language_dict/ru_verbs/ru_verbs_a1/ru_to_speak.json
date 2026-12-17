@@ -1,6 +1,11 @@
 {
   "infinitive": "говорить",
   "ipa": "ɡəvɐˈrʲitʲ",
+  "tags": {
+    "topic": "people",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "regular",
   "collocations": [
     "говорить по-русски",

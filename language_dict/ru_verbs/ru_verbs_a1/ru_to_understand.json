@@ -1,6 +1,11 @@
 {
   "infinitive": "понимать",
   "ipa": "pənʲɪˈmatʲ",
+  "tags": {
+    "topic": "people",
+    "freq": "medium",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "regular",
   "past": {
     "translations": [

@@ -1,6 +1,11 @@
 {
   "infinitive": "жить",
   "ipa": "ʐɨtʲ",
+  "tags": {
+    "topic": "home",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "irregular",
   "past": {
     "translations": [

@@ -1,6 +1,11 @@
 {
   "infinitive": "работать",
   "ipa": "rɐˈbotətʲ",
+  "tags": {
+    "topic": "work",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "regular",
   "collocations": [
     "работать в офисе",

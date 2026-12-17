@@ -1,6 +1,11 @@
 {
   "infinitive": "закрывать",
   "ipa": "zəkrɨˈvatʲ",
+  "tags": {
+    "topic": "home",
+    "freq": "medium",
+    "sublevel": "a1_2"
+  },
   "conjugation_type": "regular",
   "collocations": [
     "закрывать дверь",

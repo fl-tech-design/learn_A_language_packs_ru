@@ -1,6 +1,11 @@
 {
   "infinitive": "начинать",
   "ipa": "nətɕɪˈnatʲ",
+  "tags": {
+    "topic": "time",
+    "freq": "medium",
+    "sublevel": "a1_2"
+  },
   "conjugation_type": "regular",
   "collocations": [
     "начинать работу",

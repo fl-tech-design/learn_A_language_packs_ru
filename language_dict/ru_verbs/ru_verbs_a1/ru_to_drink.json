@@ -1,6 +1,11 @@
 {
   "infinitive": "пить",
   "ipa": "pʲitʲ",
+  "tags": {
+    "topic": "food",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "irregular",
   "past": {
     "translations": [

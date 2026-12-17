@@ -11,6 +11,11 @@
       "plural": "мужчины",
       "plural_type": "regular",
       "ipa": "mʊˈɕːinə",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Мужчина высокий.",
@@ -43,6 +48,11 @@
       "plural": "женщины",
       "plural_type": "regular",
       "ipa": "ˈʐenʲɕːɪnə",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Женщина — учительница.",
@@ -75,6 +85,11 @@
       "plural": "дети",
       "plural_type": "irregular",
       "ipa": "rʲɪˈbʲɵnək",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article; irregular plural",
       "examples": [
         "Ребёнок играет в саду.",
@@ -107,6 +122,11 @@
       "plural": "семьи",
       "plural_type": "regular",
       "ipa": "sʲɪˈmʲja",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Моя семья большая.",
@@ -139,6 +159,11 @@
       "plural": "друзья",
       "plural_type": "irregular",
       "ipa": "druk",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article; irregular plural",
       "examples": [
         "Это мой друг.",
@@ -171,6 +196,11 @@
       "plural": "подруги",
       "plural_type": "regular",
       "ipa": "pɐˈdruɡə",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Мою подругу зовут Анна.",
@@ -203,6 +233,11 @@
       "plural": "отцы",
       "plural_type": "irregular",
       "ipa": "ɐˈtʲets",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Мой отец много работает.",
@@ -235,6 +270,11 @@
       "plural": "матери",
       "plural_type": "irregular",
       "ipa": "matʲ",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Моя мать — врач.",
@@ -267,6 +307,11 @@
       "plural": "братья",
       "plural_type": "irregular",
       "ipa": "brat",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article; irregular plural",
       "examples": [
         "Моему брату десять лет.",
@@ -299,6 +344,11 @@
       "plural": "сёстры",
       "plural_type": "irregular",
       "ipa": "sʲɪˈstra",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Моя сестра живёт в Гамбурге.",
@@ -331,6 +381,11 @@
       "plural": "сыновья",
       "plural_type": "irregular",
       "ipa": "sɨn",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_2"
+      },
       "note": "no article; irregular plural",
       "examples": [
         "Сын играет в футбол.",
@@ -363,6 +418,11 @@
       "plural": "дочери",
       "plural_type": "irregular",
       "ipa": "dotɕ",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_2"
+      },
       "note": "no article",
       "examples": [
         "Моя дочь ходит в школу.",
@@ -395,6 +455,11 @@
       "plural": "мальчики",
       "plural_type": "regular",
       "ipa": "ˈmalʲtɕɪk",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Мальчик очень милый.",
@@ -427,6 +492,11 @@
       "plural": "девочки",
       "plural_type": "regular",
       "ipa": "ˈdʲevətɕkə",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Девочка красиво поёт.",
@@ -459,6 +529,11 @@
       "plural": "соседи",
       "plural_type": "regular",
       "ipa": "sɐˈsʲet",
+      "tags": {
+        "topic": "people",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "no article",
       "examples": [
         "Мой сосед дружелюбный.",
@@ -491,6 +566,11 @@
       "plural": "квартиры",
       "plural_type": "regular",
       "ipa": "kvɐrˈtʲirə",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Квартира маленькая.",
@@ -527,6 +607,11 @@
       "plural": "дома",
       "plural_type": "regular",
       "ipa": "dom",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article; plural irregular",
       "examples": [
         "Дом старый.",
@@ -559,6 +644,11 @@
       "plural": "комнаты",
       "plural_type": "regular",
       "ipa": "ˈkomnətə",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Моя комната большая.",
@@ -595,6 +685,11 @@
       "plural": "кухни",
       "plural_type": "regular",
       "ipa": "ˈkuxnʲə",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Кухня современная.",
@@ -627,6 +722,11 @@
       "plural": "ванные",
       "plural_type": "regular",
       "ipa": "ˈvannəjə",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Ванная чистая.",
@@ -659,6 +759,11 @@
       "plural": "спальни",
       "plural_type": "regular",
       "ipa": "ˈspalʲnʲə",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "no article",
       "examples": [
         "Спальня наверху.",
@@ -691,6 +796,11 @@
       "plural": "гостиные",
       "plural_type": "regular",
       "ipa": "ˈɡosʲtʲɪnəjə",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "no article",
       "examples": [
         "В гостиной стоит диван.",
@@ -723,6 +833,11 @@
       "plural": "столы",
       "plural_type": "regular",
       "ipa": "stol",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Стол большой.",
@@ -755,6 +870,11 @@
       "plural": "стулья",
       "plural_type": "irregular",
       "ipa": "stul",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article; irregular plural",
       "examples": [
         "Стул удобный.",
@@ -787,6 +907,11 @@
       "plural": "кровати",
       "plural_type": "regular",
       "ipa": "krɐˈvatʲ",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Кровать мягкая.",
@@ -819,6 +944,11 @@
       "plural": "шкафы",
       "plural_type": "regular",
       "ipa": "ʂkaf",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "no article",
       "examples": [
         "Шкаф новый.",
@@ -851,6 +981,11 @@
       "plural": "диваны",
       "plural_type": "regular",
       "ipa": "dʲɪˈvan",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "no article",
       "examples": [
         "Диван серый.",
@@ -883,6 +1018,11 @@
       "plural": "лампы",
       "plural_type": "regular",
       "ipa": "ˈlampə",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "no article",
       "examples": [
         "Лампа сломана.",
@@ -915,6 +1055,11 @@
       "plural": "двери",
       "plural_type": "regular",
       "ipa": "dvʲerʲ",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Дверь открыта.",
@@ -947,6 +1092,11 @@
       "plural": "окна",
       "plural_type": "regular",
       "ipa": "ɐkˈno",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Окно большое.",
@@ -979,6 +1129,11 @@
       "plural": "балконы",
       "plural_type": "regular",
       "ipa": "bɐlˈkon",
+      "tags": {
+        "topic": "home",
+        "freq": "low",
+        "sublevel": "a1_2"
+      },
       "note": "no article",
       "examples": [
         "У нас есть балкон.",
@@ -1011,6 +1166,11 @@
       "plural": "сады",
       "plural_type": "regular",
       "ipa": "sat",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "no article",
       "examples": [
         "Сад красивый.",
@@ -1043,6 +1203,11 @@
       "plural": "аренды",
       "plural_type": "regular",
       "ipa": "ɐˈrʲendə",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "no article",
       "examples": [
         "Аренда дорогая.",
@@ -1075,6 +1240,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "xlʲep",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article; usually singular",
       "examples": [
         "Хлеб свежий.",
@@ -1103,6 +1273,11 @@
       "plural": "сыры",
       "plural_type": "regular",
       "ipa": "sɨr",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Сыр вкусный.",
@@ -1135,6 +1310,11 @@
       "plural": "яблоки",
       "plural_type": "regular",
       "ipa": "ˈjabləkə",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Яблоко красное.",
@@ -1167,6 +1347,11 @@
       "plural": "бананы",
       "plural_type": "regular",
       "ipa": "bɐˈnan",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Банан жёлтый.",
@@ -1199,6 +1384,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "vɐˈda",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article; usually singular",
       "examples": [
         "Вода холодная.",
@@ -1227,6 +1417,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈkofʲɪ",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article; usually singular",
       "examples": [
         "Кофе горячий.",
@@ -1259,6 +1454,11 @@
       "plural": "чаи",
       "plural_type": "regular",
       "ipa": "tɕaj",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Чай вкусный.",
@@ -1291,6 +1491,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "məlɐˈko",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article; usually no plural",
       "examples": [
         "Молоко свежее.",
@@ -1319,6 +1524,11 @@
       "plural": "яйца",
       "plural_type": "regular",
       "ipa": "jɪjˈtso",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Яйцо варёное.",
@@ -1351,6 +1561,11 @@
       "plural": "рыбы",
       "plural_type": "regular",
       "ipa": "ˈrɨbə",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Рыба вкусная.",
@@ -1383,6 +1598,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈmʲasə",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "no article; usually singular",
       "examples": [
         "Мясо дорогое.",
@@ -1411,6 +1631,11 @@
       "plural": "салаты",
       "plural_type": "regular",
       "ipa": "sɐˈlat",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "no article",
       "examples": [
         "Салат свежий.",
@@ -1443,6 +1668,11 @@
       "plural": "супы",
       "plural_type": "regular",
       "ipa": "sup",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "no article",
       "examples": [
         "Суп горячий.",
@@ -1475,6 +1705,11 @@
       "plural": "торты",
       "plural_type": "regular",
       "ipa": "tort",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Торт сладкий.",
@@ -1507,6 +1742,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "mɐˈroʐɨnəjə",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "no article; usually singular",
       "examples": [
         "Мороженое холодное.",
@@ -1535,6 +1775,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈfruktɨ",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "no article; usually plural",
       "examples": [
         "Фрукты свежие.",
@@ -1563,6 +1808,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈovəɕːɪ",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "no article; usually plural",
       "examples": [
         "Овощи полезные.",
@@ -1591,6 +1841,11 @@
       "plural": "соки",
       "plural_type": "regular",
       "ipa": "sok",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "no article",
       "examples": [
         "Сок сладкий.",
@@ -1623,6 +1878,11 @@
       "plural": "работы",
       "plural_type": "regular",
       "ipa": "rɐˈbotə",
+      "tags": {
+        "topic": "work",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Работа мне нравится.",
@@ -1659,6 +1919,11 @@
       "plural": "профессии",
       "plural_type": "regular",
       "ipa": "prɐˈfʲesʲɪjə",
+      "tags": {
+        "topic": "work",
+        "freq": "high",
+        "sublevel": "a1_2"
+      },
       "note": "no article",
       "examples": [
         "Какая у тебя профессия?",
@@ -1691,6 +1956,11 @@
       "plural": "офисы",
       "plural_type": "regular",
       "ipa": "ˈofʲɪs",
+      "tags": {
+        "topic": "work",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "no article",
       "examples": [
         "Офис на третьем этаже.",
@@ -1723,6 +1993,11 @@
       "plural": "встречи",
       "plural_type": "regular",
       "ipa": "ˈfstrʲetɕə",
+      "tags": {
+        "topic": "work",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "У меня встреча в 10 часов.",
@@ -1759,6 +2034,11 @@
       "plural": "перерывы",
       "plural_type": "regular",
       "ipa": "pʲɪrʲɪˈrɨf",
+      "tags": {
+        "topic": "work",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Мы делаем перерыв.",
@@ -1795,6 +2075,11 @@
       "plural": "компьютеры",
       "plural_type": "regular",
       "ipa": "kɐmˈpʲjutʲɪr",
+      "tags": {
+        "topic": "work",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Компьютер новый.",
@@ -1827,6 +2112,11 @@
       "plural": "телефоны",
       "plural_type": "regular",
       "ipa": "tʲɪlʲɪˈfon",
+      "tags": {
+        "topic": "work",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Телефон звонит.",
@@ -1859,6 +2149,11 @@
       "plural": "электронные почты",
       "plural_type": "regular",
       "ipa": "ɪlʲɪkˈtronnəjə ˈpotɕtə",
+      "tags": {
+        "topic": "work",
+        "freq": "high",
+        "sublevel": "a1_2"
+      },
       "note": "no article",
       "examples": [
         "Я пишу электронное письмо.",
@@ -1895,6 +2190,11 @@
       "plural": "дни",
       "plural_type": "irregular",
       "ipa": "dʲenʲ",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "День хороший.",
@@ -1927,6 +2227,11 @@
       "plural": "недели",
       "plural_type": "regular",
       "ipa": "nʲɪˈdʲelʲə",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Неделя длинная.",
@@ -1959,6 +2264,11 @@
       "plural": "месяцы",
       "plural_type": "regular",
       "ipa": "ˈmʲesʲɪts",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Месяц почти закончился.",
@@ -1991,6 +2301,11 @@
       "plural": "годы",
       "plural_type": "regular",
       "ipa": "ɡot",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "В году двенадцать месяцев.",
@@ -2023,6 +2338,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "tɕɪˈsɨ",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article; usually plural",
       "examples": [
         "Часы сломаны.",
@@ -2051,6 +2371,11 @@
       "plural": "утра",
       "plural_type": "regular",
       "ipa": "ˈutrə",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Утро спокойное.",
@@ -2083,6 +2408,11 @@
       "plural": "вечера",
       "plural_type": "regular",
       "ipa": "ˈvʲetɕɪr",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Вечер красивый.",
@@ -2115,6 +2445,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "sport",
+      "tags": {
+        "topic": "leisure",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article; usually singular",
       "examples": [
         "Спорт полезен.",
@@ -2147,6 +2482,11 @@
       "plural": "кино",
       "plural_type": "irregular",
       "ipa": "kʲɪˈno",
+      "tags": {
+        "topic": "leisure",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "no article; plural same",
       "examples": [
         "Кино новое.",
@@ -2183,6 +2523,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈmuzɨkə",
+      "tags": {
+        "topic": "leisure",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article; usually singular",
       "examples": [
         "Музыка громкая.",
@@ -2215,6 +2560,11 @@
       "plural": "парки",
       "plural_type": "regular",
       "ipa": "park",
+      "tags": {
+        "topic": "leisure",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Парк большой.",
@@ -2247,6 +2597,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "pɐˈɡodə",
+      "tags": {
+        "topic": "weather",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article; usually singular",
       "examples": [
         "Погода хорошая.",
@@ -2275,6 +2630,11 @@
       "plural": "книги",
       "plural_type": "regular",
       "ipa": "ˈknʲiɡə",
+      "tags": {
+        "topic": "leisure",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Книга интересная.",
@@ -2307,6 +2667,11 @@
       "plural": "фильмы",
       "plural_type": "regular",
       "ipa": "fʲilʲm",
+      "tags": {
+        "topic": "leisure",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Фильм хороший.",
@@ -2339,6 +2704,11 @@
       "plural": "игры",
       "plural_type": "regular",
       "ipa": "ɪˈɡra",
+      "tags": {
+        "topic": "leisure",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Игра весёлая.",
@@ -2371,6 +2741,11 @@
       "plural": "мячи",
       "plural_type": "regular",
       "ipa": "mʲatɕ",
+      "tags": {
+        "topic": "leisure",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Мяч круглый.",
@@ -2403,6 +2778,11 @@
       "plural": "велосипеды",
       "plural_type": "regular",
       "ipa": "vʲɪləsʲɪˈpʲet",
+      "tags": {
+        "topic": "transport",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Велосипед новый.",
@@ -2435,6 +2815,11 @@
       "plural": "озёра",
       "plural_type": "irregular",
       "ipa": "ˈozʲɪrə",
+      "tags": {
+        "topic": "nature",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "no article",
       "examples": [
         "Озеро глубокое.",
@@ -2467,6 +2852,11 @@
       "plural": "горы",
       "plural_type": "regular",
       "ipa": "ɡɐˈra",
+      "tags": {
+        "topic": "nature",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Гора высокая.",
@@ -2499,6 +2889,11 @@
       "plural": "города",
       "plural_type": "regular",
       "ipa": "ˈɡorət",
+      "tags": {
+        "topic": "nature",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Город большой.",
@@ -2531,6 +2926,11 @@
       "plural": "страны",
       "plural_type": "regular",
       "ipa": "strɐˈna",
+      "tags": {
+        "topic": "nature",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Страна красивая.",
@@ -2563,6 +2963,11 @@
       "plural": "улицы",
       "plural_type": "regular",
       "ipa": "ˈulʲɪtsə",
+      "tags": {
+        "topic": "transport",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "no article",
       "examples": [
         "Улица длинная.",
