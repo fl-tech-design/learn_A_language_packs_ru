@@ -2,6 +2,14 @@
   "infinitive": "работать",
   "ipa": "rɐˈbotətʲ",
   "conjugation_type": "regular",
+  "collocations": [
+    "работать в офисе",
+    "работать учителем"
+  ],
+  "word_family": [
+    "работа",
+    "работник"
+  ],
   "past": {
     "translations": [
       "я работал",

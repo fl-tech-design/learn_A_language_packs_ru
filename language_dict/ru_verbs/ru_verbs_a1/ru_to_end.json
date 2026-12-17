@@ -2,6 +2,20 @@
   "infinitive": "заканчивать",
   "ipa": "zɐˈkantɕɪvətʲ",
   "conjugation_type": "regular",
+  "collocations": [
+    "заканчивать хорошо",
+    "заканчивать плохо"
+  ],
+  "word_family": [
+    "конец",
+    "окончание"
+  ],
+  "synonyms": [
+    "завершать"
+  ],
+  "antonyms": [
+    "начинать"
+  ],
   "past": {
     "translations": [
       "я заканчивал",

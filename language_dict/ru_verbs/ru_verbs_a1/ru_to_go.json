@@ -2,6 +2,16 @@
   "infinitive": "идти",
   "ipa": "ɪˈtʲi",
   "conjugation_type": "irregular",
+  "collocations": [
+    "идти домой",
+    "идти за покупками"
+  ],
+  "synonyms": [
+    "отправляться"
+  ],
+  "antonyms": [
+    "приходить"
+  ],
   "past": {
     "translations": [
       "я шёл",

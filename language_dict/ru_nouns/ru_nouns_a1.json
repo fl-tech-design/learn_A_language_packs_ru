@@ -496,6 +496,10 @@
         "Квартира маленькая.",
         "Я ищу квартиру."
       ],
+      "collocations": [
+        "снимать квартиру",
+        "жить в квартире"
+      ],
       "audio": {
         "male": "audio/ru/nouns/ru_noun_kvartira_m.mp3",
         "female": "audio/ru/nouns/ru_noun_kvartira_f.mp3"
@@ -559,6 +563,10 @@
       "examples": [
         "Моя комната большая.",
         "В комнате есть окно."
+      ],
+      "collocations": [
+        "бронировать комнату",
+        "убирать комнату"
       ],
       "audio": {
         "male": "audio/ru/nouns/ru_noun_komnata_m.mp3",
@@ -1224,6 +1232,10 @@
         "Кофе горячий.",
         "Я хотел бы кофе, пожалуйста."
       ],
+      "collocations": [
+        "пить кофе",
+        "варить кофе"
+      ],
       "audio": {
         "male": "audio/ru/nouns/ru_noun_kofe_m.mp3",
         "female": "audio/ru/nouns/ru_noun_kofe_f.mp3"
@@ -1616,6 +1628,10 @@
         "Работа мне нравится.",
         "Я иду на работу."
       ],
+      "collocations": [
+        "идти на работу",
+        "искать работу"
+      ],
       "audio": {
         "male": "audio/ru/nouns/ru_noun_rabota_m.mp3",
         "female": "audio/ru/nouns/ru_noun_rabota_f.mp3"
@@ -1712,6 +1728,10 @@
         "У меня встреча в 10 часов.",
         "Встреча важная."
       ],
+      "collocations": [
+        "назначить встречу",
+        "прийти на встречу"
+      ],
       "audio": {
         "male": "audio/ru/nouns/ru_noun_vstrecha_m.mp3",
         "female": "audio/ru/nouns/ru_noun_vstrecha_f.mp3"
@@ -1743,6 +1763,10 @@
       "examples": [
         "Мы делаем перерыв.",
         "Перерыв в 12 часов."
+      ],
+      "collocations": [
+        "делать перерыв",
+        "иметь перерыв"
       ],
       "audio": {
         "male": "audio/ru/nouns/ru_noun_pereryv_m.mp3",
@@ -1839,6 +1863,10 @@
       "examples": [
         "Я пишу электронное письмо.",
         "Я получил электронное письмо."
+      ],
+      "collocations": [
+        "писать электронное письмо",
+        "отправлять электронное письмо"
       ],
       "audio": {
         "male": "audio/ru/nouns/ru_noun_elektronnaya_pochta_m.mp3",
@@ -2092,6 +2120,10 @@
         "Спорт полезен.",
         "Я занимаюсь спортом каждый день."
       ],
+      "collocations": [
+        "заниматься спортом",
+        "любить спорт"
+      ],
       "audio": {
         "male": "audio/ru/nouns/ru_noun_sport_m.mp3",
         "female": "audio/ru/nouns/ru_noun_sport_f.mp3"
@@ -2119,6 +2151,10 @@
       "examples": [
         "Кино новое.",
         "Мы идём в кино."
+      ],
+      "collocations": [
+        "идти в кино",
+        "смотреть фильм в кино"
       ],
       "audio": {
         "male": "audio/ru/nouns/ru_noun_kino_m.mp3",
@@ -2151,6 +2187,10 @@
       "examples": [
         "Музыка громкая.",
         "Я люблю слушать музыку."
+      ],
+      "collocations": [
+        "слушать музыку",
+        "играть музыку"
       ],
       "audio": {
         "male": "audio/ru/nouns/ru_noun_muzyka_m.mp3",

@@ -2,6 +2,16 @@
   "infinitive": "начинать",
   "ipa": "nətɕɪˈnatʲ",
   "conjugation_type": "regular",
+  "collocations": [
+    "начинать работу",
+    "начинать разговор"
+  ],
+  "synonyms": [
+    "приступать"
+  ],
+  "antonyms": [
+    "заканчивать"
+  ],
   "past": {
     "translations": [
       "я начинал",

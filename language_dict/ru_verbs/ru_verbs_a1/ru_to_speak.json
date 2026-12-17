@@ -2,6 +2,17 @@
   "infinitive": "говорить",
   "ipa": "ɡəvɐˈrʲitʲ",
   "conjugation_type": "regular",
+  "collocations": [
+    "говорить по-русски",
+    "говорить по телефону"
+  ],
+  "word_family": [
+    "разговор",
+    "говорящий"
+  ],
+  "synonyms": [
+    "разговаривать"
+  ],
   "past": {
     "translations": [
       "я говорил",

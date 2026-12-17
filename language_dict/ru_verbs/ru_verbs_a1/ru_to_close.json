@@ -2,6 +2,17 @@
   "infinitive": "закрывать",
   "ipa": "zəkrɨˈvatʲ",
   "conjugation_type": "regular",
+  "collocations": [
+    "закрывать дверь",
+    "закрывать окно"
+  ],
+  "word_family": [
+    "закрытый",
+    "закрытие"
+  ],
+  "antonyms": [
+    "открывать"
+  ],
   "past": {
     "translations": [
       "я закрыл",

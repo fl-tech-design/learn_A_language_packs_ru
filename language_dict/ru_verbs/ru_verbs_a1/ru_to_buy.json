@@ -2,6 +2,17 @@
   "infinitive": "покупать",
   "ipa": "pəkʊˈpatʲ",
   "conjugation_type": "regular",
+  "collocations": [
+    "покупать машину",
+    "покупать хлеб"
+  ],
+  "word_family": [
+    "покупка",
+    "покупатель"
+  ],
+  "antonyms": [
+    "продавать"
+  ],
   "past": {
     "translations": [
       "я покупал",

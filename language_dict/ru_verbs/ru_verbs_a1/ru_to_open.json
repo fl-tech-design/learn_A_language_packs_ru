@@ -2,6 +2,17 @@
   "infinitive": "открывать",
   "ipa": "ɐtkrɨˈvatʲ",
   "conjugation_type": "regular",
+  "collocations": [
+    "открывать дверь",
+    "открывать окно"
+  ],
+  "word_family": [
+    "открытый",
+    "открытие"
+  ],
+  "antonyms": [
+    "закрывать"
+  ],
   "past": {
     "translations": [
       "я открыл",

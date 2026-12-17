@@ -2,6 +2,17 @@
   "infinitive": "продавать",
   "ipa": "prədɐˈvatʲ",
   "conjugation_type": "regular",
+  "collocations": [
+    "продавать машину",
+    "продавать дом"
+  ],
+  "word_family": [
+    "продажа",
+    "продавец"
+  ],
+  "antonyms": [
+    "покупать"
+  ],
   "past": {
     "translations": [
       "я продавал",

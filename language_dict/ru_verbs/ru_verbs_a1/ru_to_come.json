@@ -2,6 +2,16 @@
   "infinitive": "приходить",
   "ipa": "prʲɪxɐˈdʲitʲ",
   "conjugation_type": "irregular",
+  "collocations": [
+    "приходить домой",
+    "приходить поздно"
+  ],
+  "synonyms": [
+    "прибывать"
+  ],
+  "antonyms": [
+    "идти"
+  ],
   "past": {
     "translations": [
       "я пришёл",
