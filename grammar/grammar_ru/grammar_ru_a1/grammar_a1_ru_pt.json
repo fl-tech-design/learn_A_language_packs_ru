@@ -1,0 +1,1696 @@
+{
+ "schema_version": "2.0.0",
+ "content_version": "0.1.0",
+ "generated": "2026-12-19",
+ "framework": "CEFR",
+ "direction": {
+  "l1": "ru",
+  "l2": "pt"
+ },
+ "ui_languages": [
+  "ru"
+ ],
+ "l1_variant": "ru-RU",
+ "l2_variant": "pt-PT",
+ "content_status": "draft",
+ "review": {
+  "status": "draft",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "sources": [
+   "CEFR A1 descriptors",
+   "CIPLE (CAPLE)"
+  ]
+ },
+ "field_docs": {
+  "id": "stabil, eindeutig, nie wiederverwenden. Empfehlung: L2-Präfix, z. B. gr_a1_pt_syn_001",
+  "level": "CEFR-Stufe, z. B. A1",
+  "category": "ID einer Kategorie aus categories",
+  "order": "Sortierung innerhalb der Kategorie, in 10er-Schritten",
+  "title": "UI-Titel, keyed by ui_languages",
+  "summary": "Ein Satz für die Listenansicht, keyed by ui_languages",
+  "explanation": "Ausführliche Erklärung, keyed by ui_languages",
+  "contrast": "Kernunterschied L1 - L2, keyed by ui_languages",
+  "examples": "Liste aus {l1, l2, hint?}",
+  "pitfall": "{wrong, correct, why}",
+  "quick_check": "{task, solution, accepted?}",
+  "prerequisites": "optional, IDs von Blöcken",
+  "exam_focus": "optional, Prüfungshinweis",
+  "tags": "freie Schlagworte"
+ },
+ "levels": [
+  "A1"
+ ],
+ "levels_info": [
+  {
+   "level": "A1",
+   "title": {
+    "ru": "Первые шаги",
+    "pt": "Iniciante"
+   },
+   "can_do": {
+    "ru": "Понимать и строить простые предложения о себе и повседневной жизни.",
+    "pt": "Compreender e construir frases simples sobre si mesmo e o dia a dia."
+   },
+   "exams": [
+    "CIPLE"
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "id": "sentence_structure",
+   "order": 1,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "ru": "Структура предложения и порядок слов",
+    "pt": "Estrutura da frase e ordem das palavras"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "verbs_tenses",
+   "order": 2,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "ru": "Глаголы и времена",
+    "pt": "Verbos e tempos"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "be_and_have",
+   "order": 3,
+   "scope": "pt",
+   "parent": "verbs_tenses",
+   "title": {
+    "ru": "ser, estar и ter",
+    "pt": "ser, estar e ter"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "modal_verbs",
+   "order": 4,
+   "scope": "shared",
+   "parent": "verbs_tenses",
+   "title": {
+    "ru": "Модальные глаголы",
+    "pt": "Verbos modais"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "questions_negation",
+   "order": 5,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "ru": "Вопросы и отрицание",
+    "pt": "Perguntas e negação"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "nouns_articles",
+   "order": 6,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "ru": "Существительные и артикли",
+    "pt": "Substantivos e artigos"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "determiners_quantifiers",
+   "order": 7,
+   "scope": "shared",
+   "parent": "nouns_articles",
+   "title": {
+    "ru": "Определители и квантификаторы",
+    "pt": "Determinantes e quantificadores"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "pronouns",
+   "order": 8,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "ru": "Местоимения",
+    "pt": "Pronomes"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "adjectives_adverbs",
+   "order": 9,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "ru": "Прилагательные, наречия, степени сравнения",
+    "pt": "Adjetivos, advérbios, graus"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "prepositions",
+   "order": 10,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "ru": "Предлоги",
+    "pt": "Preposições"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "conjunctions",
+   "order": 11,
+   "scope": "shared",
+   "parent": "sentence_structure",
+   "title": {
+    "ru": "Союзы",
+    "pt": "Conjunções"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "personal_infinitive",
+   "order": 12,
+   "scope": "pt",
+   "parent": null,
+   "title": {
+    "ru": "Личный инфинитив",
+    "pt": "Infinitivo pessoal"
+   },
+   "levels": [
+    "A1"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "id": "gr_a1_pt_syn_001",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 10,
+   "title": {
+    "ru": "Фиксированный порядок слов: SVO",
+    "pt": "Ordem fixa: SVO"
+   },
+   "summary": {
+    "ru": "В португальском, в отличие от русского, порядок слов строго фиксирован: подлежащее - сказуемое - дополнение.",
+    "pt": "Ao contrário do russo, o português segue uma ordem estrita: sujeito - verbo - objeto."
+   },
+   "explanation": {
+    "ru": "Русский язык использует падежи, поэтому порядок слов может быть свободным для выделения смысла. В португальском падежей нет, и роль слова в предложении определяется его позицией. Стандартный порядок: подлежащее, затем глагол, затем дополнение (SVO).",
+    "pt": "O russo usa casos, permitindo ordem livre para dar ênfase. O português não tem casos gramaticais e a função da palavra depende da sua posição. A ordem padrão é sujeito, verbo e objeto (SVO)."
+   },
+   "contrast": {
+    "ru": "Русский: свободный порядок слов благодаря падежам. Португальский: строгий порядок SVO, так как падежей нет.",
+    "pt": "Russo: ordem livre graças aos casos. Português: ordem estrita SVO, sem casos gramaticais."
+   },
+   "examples": [
+    {
+     "l1": "Я читаю книгу.",
+     "l2": "Eu leio um livro."
+    },
+    {
+     "l1": "Сегодня я работаю.",
+     "l2": "Hoje eu trabalho.",
+     "hint": {
+      "ru": "обстоятельство времени в начале, но SVO сохраняется",
+      "pt": "advérbio no início, mas SVO mantém-se"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Um livro leio eu.",
+    "correct": "Eu leio um livro.",
+    "why": {
+     "ru": "Португальский не позволяет инверсию подлежащего и глагола в обычных утверждениях, в отличие от русского.",
+     "pt": "O português não permite a inversão de sujeito e verbo em afirmações normais, ao contrário do russo."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Она пьет воду.'",
+     "pt": "Traduza: 'Она пьет воду.'"
+    },
+    "solution": "Ela bebe água.",
+    "accepted": []
+   },
+   "tags": [
+    "word_order",
+    "svo"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_syn_002",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 20,
+   "title": {
+    "ru": "Конструкции с 'есть': haver и ter",
+    "pt": "Haver e ter em vez de 'есть'"
+   },
+   "summary": {
+    "ru": "Русское 'есть' или нулевая связка переводится как 'há' (официально) или 'tem' (разговорное).",
+    "pt": "O russo 'есть' traduz-se por 'há' (formal) ou 'tem' (informal)."
+   },
+   "explanation": {
+    "ru": "Для обозначения наличия чего-либо в португальском используется безличный глагол 'haver' (в форме 'há') или, в разговорной речи, 'ter'. Русское 'есть' или просто пропуск глагола-связки ('Тут есть парк' / 'Тут парк') требует обязательного 'há' или 'tem'. Глагол 'ser' (быть) для этого не подходит.",
+    "pt": "Para indicar existência, o português usa o verbo impessoal 'haver' (na forma 'há') ou, na fala quotidiana, 'ter'. O russo 'есть' ou a omissão do verbo exige 'há' ou 'tem'. O verbo 'ser' não se usa para existência."
+   },
+   "contrast": {
+    "ru": "Русский: 'есть' или нулевая связка. Португальский: 'há' или 'tem' для наличия.",
+    "pt": "Russo: 'есть' ou omissão. Português: 'há' ou 'tem' para existência."
+   },
+   "examples": [
+    {
+     "l1": "Здесь есть парк.",
+     "l2": "Há um parque aqui.",
+     "hint": {
+      "ru": "официальный вариант",
+      "pt": "opção formal"
+     }
+    },
+    {
+     "l1": "У меня есть время.",
+     "l2": "Tenho tempo.",
+     "hint": {
+      "ru": "ter для наличия у лица",
+      "pt": "ter para posse"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "É um parque aqui.",
+    "correct": "Há um parque aqui.",
+    "why": {
+     "ru": "Глагол 'ser' (é) описывает суть, а не наличие. Для 'есть' нужно 'há'.",
+     "pt": "O verbo 'ser' (é) descreve essência, não existência. Para 'есть' usa-se 'há'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Здесь есть кафе.'",
+     "pt": "Traduza: 'Здесь есть кафе.'"
+    },
+    "solution": "Há um café aqui.",
+    "accepted": [
+     "Tem um café aqui."
+    ]
+   },
+   "tags": [
+    "existential",
+    "haver",
+    "ter"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_syn_003",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 30,
+   "title": {
+    "ru": "Повелительное наклонение: Imperativo",
+    "pt": "Imperativo"
+   },
+   "summary": {
+    "ru": "Для приказов и просьб используется форма imperativo, которая отличается для 'tu' и 'você'.",
+    "pt": "Para ordens e pedidos usa-se o imperativo, diferente para 'tu' e 'você'."
+   },
+   "explanation": {
+    "ru": "В русском повелительное наклонение образуется с помощью суффиксов (-и, -ь). В португальском оно зависит от того, к кому вы обращаетесь: к другу на 'tu' или вежливо на 'você'. Для 'tu' берется форма настоящего времени без окончания 's' (tu falas -> fala!), для 'você' используется форма 3-го лица (fale!).",
+    "pt": "O imperativo em português depende do tratamento: 'tu' (informal) ou 'você' (formal). Para 'tu', retira-se o 's' do presente (tu falas -> fala!). Para 'você', usa-se a forma da 3ª pessoa (fale!)."
+   },
+   "contrast": {
+    "ru": "Русский: одна форма для 'ты' и 'вы' (сделай, сделайте). Португальский: разные формы для 'tu' и 'você'.",
+    "pt": "Russo: formas para 'tu' e 'vós'. Português: formas distintas para 'tu' e 'você'."
+   },
+   "examples": [
+    {
+     "l1": "Открой дверь! (другу)",
+     "l2": "Abre a porta!"
+    },
+    {
+     "l1": "Откройте дверь! (вежливо)",
+     "l2": "Abra a porta!"
+    }
+   ],
+   "pitfall": {
+    "wrong": "Tu abre a porta!",
+    "correct": "Abre a porta!",
+    "why": {
+     "ru": "В повелительном наклонении местоимение 'tu' обычно опускается, а глагол имеет специальную форму.",
+     "pt": "No imperativo o pronome 'tu' omite-se e o verbo tem forma própria."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите (вежливо): 'Говорите медленно.'",
+     "pt": "Traduza (formal): 'Говорите медленно.'"
+    },
+    "solution": "Fale devagar.",
+    "accepted": []
+   },
+   "tags": [
+    "imperative",
+    "tu",
+    "voce"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_con_001",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 10,
+   "title": {
+    "ru": "e, mas, ou, porque: союзы без изменения порядка",
+    "pt": "e, mas, ou, porque: conjunções sem mudança de ordem"
+   },
+   "summary": {
+    "ru": "Португальские союзы не меняют прямой порядок слов (SVO) в придаточной части.",
+    "pt": "As conjunções portuguesas não alteram a ordem direta (SVO) na oração subordinada."
+   },
+   "explanation": {
+    "ru": "Самые частые союзы: 'e' (и), 'mas' (но), 'ou' (или), 'porque' (потому что). В русском языке после 'потому что' порядок слов может варьироваться. В португальском после 'porque' всегда сохраняется строгий порядок: подлежащее - глагол - дополнение. Никаких инверсий или перемещений глагола в конец.",
+    "pt": "As conjunções mais comuns são 'e', 'mas', 'ou', 'porque'. Em português, após 'porque', mantém-se sempre a ordem estrita: sujeito - verbo - objeto. Não há inversões."
+   },
+   "contrast": {
+    "ru": "Русский: гибкий порядок после союзов. Португальский: строгий SVO после 'porque'.",
+    "pt": "Russo: ordem flexível após conjunções. Português: SVO estrito após 'porque'."
+   },
+   "examples": [
+    {
+     "l1": "Я учу португальский, потому что мне это нужно.",
+     "l2": "Eu aprendo português porque preciso."
+    },
+    {
+     "l1": "Я устал, но счастлив.",
+     "l2": "Estou cansado, mas feliz."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Eu aprendo português porque preciso eu.",
+    "correct": "Eu aprendo português porque preciso.",
+    "why": {
+     "ru": "После 'porque' порядок слов остается прямым, подлежащее не повторяется в конце и не смещается.",
+     "pt": "Após 'porque' a ordem mantém-se direta, o sujeito não se repete no fim."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Я читаю, потому что мне нравится.'",
+     "pt": "Traduza: 'Я читаю, потому что мне нравится.'"
+    },
+    "solution": "Eu leio porque gosto.",
+    "accepted": [
+     "Leio porque gosto."
+    ]
+   },
+   "tags": [
+    "conjunctions",
+    "porque",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_vrb_001",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 10,
+   "title": {
+    "ru": "Настоящее время: Presente do Indicativo",
+    "pt": "Presente do Indicativo"
+   },
+   "summary": {
+    "ru": "Одно настоящее время в русском соответствует португальскому presente, с разными окончаниями для -ar, -er, -ir.",
+    "pt": "O presente português tem terminações diferentes para verbos -ar, -er, -ir."
+   },
+   "explanation": {
+    "ru": "В португальском языке три спряжения: глаголы на -ar (falar), -er (comer), -ir (partir). В настоящем времени каждое лицо (eu, tu, ele...) имеет свое окончание. В отличие от русского, где глагол меняется только по родам в прошедшем времени, здесь спряжение обязательно для каждого предложения.",
+    "pt": "O português tem três conjugações: -ar (falar), -er (comer), -ir (partir). No presente, cada pessoa tem a sua terminação. A conjugação é obrigatória em todas as frases."
+   },
+   "contrast": {
+    "ru": "Русский: настоящее время не имеет личных окончаний в таком разнообразии. Португальский: строгие личные окончания для -ar, -er, -ir.",
+    "pt": "Russo: presente sem tantas variações. Português: terminações pessoais estritas."
+   },
+   "examples": [
+    {
+     "l1": "Я говорю.",
+     "l2": "Eu falo."
+    },
+    {
+     "l1": "Ты ешь.",
+     "l2": "Tu comes."
+    },
+    {
+     "l1": "Он уезжает.",
+     "l2": "Ele parte."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Eu falar português.",
+    "correct": "Eu falo português.",
+    "why": {
+     "ru": "В настоящем времени глагол должен быть спрягаем, инфинитив не используется как сказуемое.",
+     "pt": "No presente o verbo conjuga-se, o infinitivo não funciona como predicado."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Поставьте в настоящую форму: 'Nós (estudar) muito.'",
+     "pt": "Conjugue no presente: 'Nós (estudar) muito.'"
+    },
+    "solution": "estudamos",
+    "accepted": []
+   },
+   "exam_focus": {
+    "ru": "Спряжение правильных глаголов в настоящем времени — база для экзамена CIPLE.",
+    "pt": "A conjugação de verbos regulares no presente é a base do exame CIPLE."
+   },
+   "tags": [
+    "present_tense",
+    "conjugation"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_vrb_002",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 20,
+   "title": {
+    "ru": "Прошедшее время: Pretérito Perfeito",
+    "pt": "Pretérito Perfeito"
+   },
+   "summary": {
+    "ru": "Для завершенных действий в прошлом используется pretérito perfeito.",
+    "pt": "Para ações concluídas no passado usa-se o pretérito perfeito."
+   },
+   "explanation": {
+    "ru": "Когда вы говорите о действии, которое произошло и закончилось в конкретный момент прошлого (вчера, в 2020 году), используйте Pretérito Perfeito. Оно соответствует русскому совершенному виду прошедшего времени. Окончания отличаются от настоящего времени: falei, comeste, partiu.",
+    "pt": "Para ações que aconteceram e terminaram num momento específico do passado (ontem, em 2020), usa-se o Pretérito Perfeito. Corresponde ao aspeto perfeito russo."
+   },
+   "contrast": {
+    "ru": "Русский: совершенный вид прошедшего времени. Португальский: Pretérito Perfeito для фактов в прошлом.",
+    "pt": "Russo: aspeto perfeito no passado. Português: Pretérito Perfeito para factos passados."
+   },
+   "examples": [
+    {
+     "l1": "Я говорил с ним вчера.",
+     "l2": "Eu falei com ele ontem."
+    },
+    {
+     "l1": "Мы купили дом.",
+     "l2": "Nós comprámos uma casa."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Eu falava ontem.",
+    "correct": "Eu falei ontem.",
+    "why": {
+     "ru": "Для завершенного действия в конкретный момент прошлого используется Pretérito Perfeito (falei), а не Imperfeito (falava).",
+     "pt": "Para ação concluída num momento específico usa-se o Pretérito Perfeito, não o Imperfeito."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Я выпил кофе.'",
+     "pt": "Traduza: 'Я выпил кофе.'"
+    },
+    "solution": "Eu bebi café.",
+    "accepted": [
+     "Bebi café."
+    ]
+   },
+   "tags": [
+    "past_tense",
+    "preterito_perfeito"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_vrb_003",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 30,
+   "title": {
+    "ru": "Ближайшее будущее: ir + инфинитив",
+    "pt": "Futuro próximo: ir + infinitivo"
+   },
+   "summary": {
+    "ru": "Вместо сложного будущего времени чаще используется конструкция 'ir + инфинитив'.",
+    "pt": "Em vez do futuro simples, usa-se frequentemente a estrutura 'ir + infinitivo'."
+   },
+   "explanation": {
+    "ru": "Чтобы сказать о планах на будущее, португальцы редко используют специальное будущее время (falarei). На уровне А1 достаточно спрягать глагол 'ir' (идти) в настоящем времени и добавлять смысловой глагол в инфинитиве: 'Eu vou falar' (Я буду говорить / Я собираюсь говорить).",
+    "pt": "Para falar do futuro, raramente se usa o futuro simples (falarei). Conjuga-se o verbo 'ir' no presente e junta-se o infinitivo: 'Eu vou falar'."
+   },
+   "contrast": {
+    "ru": "Русский: 'буду' + инфинитив. Португальский: 'ir' (в настоящем) + инфинитив.",
+    "pt": "Russo: 'буду' + infinitivo. Português: 'ir' (no presente) + infinitivo."
+   },
+   "examples": [
+    {
+     "l1": "Я буду есть.",
+     "l2": "Eu vou comer."
+    },
+    {
+     "l1": "Ты пойдешь домой?",
+     "l2": "Tu vais para casa?",
+     "hint": {
+      "ru": "ir + para",
+      "pt": "ir + para"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Eu vou falo.",
+    "correct": "Eu vou falar.",
+    "why": {
+     "ru": "В конструкции 'ir + инфинитив' спрягается только глагол 'ir', второй глагол остается в неопределенной форме.",
+     "pt": "Na estrutura 'ir + infinitivo', só o verbo 'ir' se conjuga."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Мы будем работать.'",
+     "pt": "Traduza: 'Мы будем работать.'"
+    },
+    "solution": "Nós vamos trabalhar.",
+    "accepted": [
+     "Vamos trabalhar."
+    ]
+   },
+   "tags": [
+    "future",
+    "ir",
+    "infinitive"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_bhv_001",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 10,
+   "title": {
+    "ru": "ser и estar: два глагола 'быть'",
+    "pt": "ser e estar: dois verbos para 'ser/estar'"
+   },
+   "summary": {
+    "ru": "В русском один глагол 'быть'. В португальском 'ser' для постоянного, 'estar' для временного.",
+    "pt": "O russo tem um verbo 'ser'. O português usa 'ser' para permanente e 'estar' para temporário."
+   },
+   "explanation": {
+    "ru": "Русское 'быть' (или пропуск глагола в настоящем) в португальском разделяется на два: 'ser' и 'estar'. 'Ser' описывает постоянные качества, национальность, профессию (Eu sou russo). 'Estar' описывает временные состояния, чувства, местоположение (Eu estou cansado, Eu estou em casa).",
+    "pt": "O verbo 'ser' descreve qualidades permanentes, nacionalidade e profissão. O verbo 'estar' descreve estados temporários, sentimentos e localização."
+   },
+   "contrast": {
+    "ru": "Русский: одно слово или пропуск. Португальский: 'ser' (суть) и 'estar' (состояние).",
+    "pt": "Russo: uma palavra ou omissão. Português: 'ser' (essência) e 'estar' (estado)."
+   },
+   "examples": [
+    {
+     "l1": "Я русский.",
+     "l2": "Eu sou russo."
+    },
+    {
+     "l1": "Я устал.",
+     "l2": "Eu estou cansado."
+    },
+    {
+     "l1": "Я дома.",
+     "l2": "Eu estou em casa."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Eu sou cansado.",
+    "correct": "Eu estou cansado.",
+    "why": {
+     "ru": "'ser' используется для постоянных качеств, а 'estar' для временных состояний (усталость).",
+     "pt": "'ser' é para características permanentes, 'estar' para estados temporários."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Выберите правильное: 'Ela (é / está) médica.'",
+     "pt": "Escolha o correto: 'Ela (é / está) médica.'"
+    },
+    "solution": "é",
+    "accepted": []
+   },
+   "tags": [
+    "ser",
+    "estar",
+    "copula"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_bhv_002",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 20,
+   "title": {
+    "ru": "ter для состояний: 'иметь' вместо 'быть'",
+    "pt": "ter para estados: 'ter' em vez de 'ser/estar'"
+   },
+   "summary": {
+    "ru": "Возраст, голод, страх выражаются через 'ter' (иметь), а не 'быть'.",
+    "pt": "Idade, fome e medo exprimem-se com 'ter' (ter), não com 'ser/estar'."
+   },
+   "explanation": {
+    "ru": "Многие состояния, которые в русском выражаются глаголом 'быть' (мне 20 лет, я голоден), в португальском требуют глагола 'ter' (иметь): 'ter 20 anos', 'ter fome', 'ter medo'. Буквально: 'я имею 20 лет', 'я имею голод'.",
+    "pt": "Muitos estados que em russo usam o verbo 'ser/estar' (idade, fome), em português exigem 'ter': 'ter 20 anos', 'ter fome'. Literalmente: ter anos, ter fome."
+   },
+   "contrast": {
+    "ru": "Русский: 'мне 20 лет' (быть). Португальский: 'tenho 20 anos' (иметь).",
+    "pt": "Russo: 'мне 20 лет' (ser). Português: 'tenho 20 anos' (ter)."
+   },
+   "examples": [
+    {
+     "l1": "Мне 20 лет.",
+     "l2": "Eu tenho 20 anos."
+    },
+    {
+     "l1": "Я боюсь.",
+     "l2": "Eu tenho medo."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Eu sou 20 anos.",
+    "correct": "Eu tenho 20 anos.",
+    "why": {
+     "ru": "Возраст в португальском выражается через 'ter' (иметь годы), а не 'ser' (быть).",
+     "pt": "A idade exprime-se com 'ter' (ter anos), não com 'ser'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Я хочу пить (имею жажду).'",
+     "pt": "Traduza: 'Я хочу пить (имею жажду).'"
+    },
+    "solution": "Eu tenho sede.",
+    "accepted": [
+     "Tenho sede."
+    ]
+   },
+   "tags": [
+    "ter",
+    "states",
+    "age"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_mdl_001",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 10,
+   "title": {
+    "ru": "Модальные глаголы: poder, ter de, dever",
+    "pt": "Verbos modais: poder, ter de, dever"
+   },
+   "summary": {
+    "ru": "Модальные глаголы спрягаются, а смысловой глагол идет в инфинитиве без 'to' или 'de'.",
+    "pt": "Os verbos modais conjugam-se e o verbo principal vai no infinitivo sem preposição."
+   },
+   "explanation": {
+    "ru": "Основные модальные глаголы: 'poder' (мочь), 'ter de' / 'ter que' (быть должным), 'dever' (быть должным/предположение). Они спрягаются по лицам (eu posso, tu podes), а следующий за ними глагол всегда стоит в начальной форме (инфинитиве) без предлога 'de' (кроме самого 'ter de').",
+    "pt": "Os principais modais são 'poder' (poder), 'ter de' (ter de), 'dever' (dever). Conjugam-se (eu posso, tu podes) e o verbo seguinte fica no infinitivo sem preposição."
+   },
+   "contrast": {
+    "ru": "Русский: мочь + инфинитив. Португальский: poder + инфинитив (без 'de').",
+    "pt": "Russo: мочь + infinitivo. Português: poder + infinitivo (sem 'de')."
+   },
+   "examples": [
+    {
+     "l1": "Я могу войти?",
+     "l2": "Posso entrar?"
+    },
+    {
+     "l1": "Я должен идти.",
+     "l2": "Tenho de ir."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Eu posso de entrar.",
+    "correct": "Eu posso entrar.",
+    "why": {
+     "ru": "После 'poder' (мочь) инфинитив идет напрямую без предлога 'de'.",
+     "pt": "Após 'poder' o infinitivo liga-se diretamente, sem preposição."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Ты можешь помочь.'",
+     "pt": "Traduza: 'Ты можешь помочь.'"
+    },
+    "solution": "Tu podes ajudar.",
+    "accepted": [
+     "Você pode ajudar."
+    ]
+   },
+   "tags": [
+    "modal_verbs",
+    "poder",
+    "ter_de"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_qst_001",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 10,
+   "title": {
+    "ru": "Вопросы да/нет: интонация и 'é que'",
+    "pt": "Perguntas sim/não: entoação e 'é que'"
+   },
+   "summary": {
+    "ru": "Вопросы строятся интонацией или с помощью 'é que', инверсия не требуется.",
+    "pt": "As perguntas fazem-se por entoação ou com 'é que', sem inversão."
+   },
+   "explanation": {
+    "ru": "В русском языке вопрос часто образуется перестановкой слов (Ты читаешь? Читаешь ты?). В португальском порядок слов в вопросе остается таким же, как в утверждении. Вопрос задается повышением интонации в конце или добавлением конструкции 'é que' (Tu falas? / É que tu falas?).",
+    "pt": "Em português, a ordem das palavras na pergunta é igual à da afirmação. A pergunta faz-se subindo a entoação ou usando 'é que'."
+   },
+   "contrast": {
+    "ru": "Русский: инверсия (Ты идешь? Идешь ты?). Португальский: прямой порядок + интонация.",
+    "pt": "Russo: inversão. Português: ordem direta + entoação."
+   },
+   "examples": [
+    {
+     "l1": "Ты говоришь по-португальски?",
+     "l2": "Tu falas português?",
+     "hint": {
+      "ru": "только интонация",
+      "pt": "apenas entoação"
+     }
+    },
+    {
+     "l1": "Ты говоришь по-португальски?",
+     "l2": "É que tu falas português?",
+     "hint": {
+      "ru": "с 'é que'",
+      "pt": "com 'é que'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Falas tu português?",
+    "correct": "Tu falas português?",
+    "why": {
+     "ru": "В португальском вопросы строятся интонацией или с помощью 'é que', инверсия подлежащего и глагола не используется.",
+     "pt": "Perguntas fazem-se por entoação ou 'é que', sem inversão."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Сделайте вопросом: 'Ela tem um carro.'",
+     "pt": "Transforme em pergunta: 'Ela tem um carro.'"
+    },
+    "solution": "Ela tem um carro?",
+    "accepted": [
+     "É que ela tem um carro?"
+    ]
+   },
+   "tags": [
+    "questions",
+    "intonation",
+    "e_que"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_qst_002",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 20,
+   "title": {
+    "ru": "Специальные вопросы: o que, onde, quem",
+    "pt": "Perguntas com palavras interrogativas"
+   },
+   "summary": {
+    "ru": "Вопросительные слова часто требуют артикль 'o' (o que, o qual).",
+    "pt": "As palavras interrogativas muitas vezes exigem o artigo 'o' (o que, o qual)."
+   },
+   "explanation": {
+    "ru": "Основные вопросительные слова: 'o que' (что), 'onde' (где), 'quem' (кто), 'quando' (когда). Обратите внимание, что 'что' обычно переводится как 'o que' в начале предложения, а в конце как 'o quê'. Слово 'quem' (кто) не требует предлога перед собой, но может требовать его после себя.",
+    "pt": "Principais palavras: 'o que', 'onde', 'quem', 'quando'. Note que 'o que' usa-se no início, e 'o quê' no fim."
+   },
+   "contrast": {
+    "ru": "Русский: что, где, кто. Португальский: o que, onde, quem (с артиклями).",
+    "pt": "Russo: что, где, quem. Português: o que, onde, quem (com artigos)."
+   },
+   "examples": [
+    {
+     "l1": "Что это?",
+     "l2": "O que é isto?"
+    },
+    {
+     "l1": "Где ты живешь?",
+     "l2": "Onde moras?"
+    },
+    {
+     "l1": "Кто это?",
+     "l2": "Quem é?"
+    }
+   ],
+   "pitfall": {
+    "wrong": "Que é isto?",
+    "correct": "O que é isto?",
+    "why": {
+     "ru": "Вопросительное местоимение 'что' обычно требует артикль 'o' перед 'que'.",
+     "pt": "O pronome interrogativo 'o que' exige o artigo 'o'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Когда ты работаешь?'",
+     "pt": "Traduza: 'Когда ты работаешь?'"
+    },
+    "solution": "Quando trabalhas?",
+    "accepted": [
+     "Quando é que trabalhas?"
+    ]
+   },
+   "tags": [
+    "wh_questions",
+    "o_que",
+    "onde"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_qst_003",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 30,
+   "title": {
+    "ru": "Отрицание: não и двойное отрицание",
+    "pt": "Negação: não e dupla negação"
+   },
+   "summary": {
+    "ru": "'não' ставится перед глаголом. Двойное отрицание (não ... nada) обязательно.",
+    "pt": "'não' coloca-se antes do verbo. A dupla negação (não ... nada) é obrigatória."
+   },
+   "explanation": {
+    "ru": "Чтобы сделать предложение отрицательным, поставьте 'não' перед глаголом. Если вы используете слова 'nada' (ничего) или 'ninguém' (никто), 'não' перед глаголом все равно обязательно. Это называется двойным отрицанием, и в португальском оно грамматически правильно.",
+    "pt": "Para negar, coloque 'não' antes do verbo. Se usar 'nada' ou 'ninguém', o 'não' antes do verbo continua obrigatório. É a dupla negação."
+   },
+   "contrast": {
+    "ru": "Русский: 'не' + глагол + 'ничего'. Португальский: não + глагол + nada.",
+    "pt": "Russo: 'не' + verbo + 'nada'. Português: não + verbo + nada."
+   },
+   "examples": [
+    {
+     "l1": "Я не ем.",
+     "l2": "Eu não como."
+    },
+    {
+     "l1": "Я ничего не вижу.",
+     "l2": "Eu não vejo nada."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Eu vejo nada.",
+    "correct": "Eu não vejo nada.",
+    "why": {
+     "ru": "В португальском обязательно первое отрицание 'não' перед глаголом, даже если есть 'nada'.",
+     "pt": "É obrigatório o 'não' antes do verbo, mesmo com 'nada'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Я никого не знаю.'",
+     "pt": "Traduza: 'Я никого не знаю.'"
+    },
+    "solution": "Eu não conheço ninguém.",
+    "accepted": [
+     "Não conheço ninguém."
+    ]
+   },
+   "tags": [
+    "negation",
+    "nao",
+    "nada"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_nou_001",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 10,
+   "title": {
+    "ru": "Род и артикли: o/a, um/uma",
+    "pt": "Género e artigos: o/a, um/uma"
+   },
+   "summary": {
+    "ru": "В португальском два рода (мужской и женский) и обязательные артикли.",
+    "pt": "O português tem dois géneros (masculino e feminino) e artigos obrigatórios."
+   },
+   "explanation": {
+    "ru": "В русском нет артиклей. В португальском каждое существительное имеет род (мужской или женский) и требует артикля. Определенные: 'o' (м.р.), 'a' (ж.р.). Неопределенные: 'um' (м.р.), 'uma' (ж.р.). Опускать артикль перед исчисляемыми существительными нельзя.",
+    "pt": "O russo não tem artigos. Em português, cada substantivo tem género e exige artigo. Definidos: 'o', 'a'. Indefinidos: 'um', 'uma'. Não se omite o artigo."
+   },
+   "contrast": {
+    "ru": "Русский: нет артиклей. Португальский: обязательные o/a, um/uma.",
+    "pt": "Russo: sem artigos. Português: o/a, um/uma obrigatórios."
+   },
+   "examples": [
+    {
+     "l1": "Книга.",
+     "l2": "O livro."
+    },
+    {
+     "l1": "Дом.",
+     "l2": "A casa."
+    },
+    {
+     "l1": "Машина.",
+     "l2": "Um carro."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Eu tenho carro.",
+    "correct": "Eu tenho um carro.",
+    "why": {
+     "ru": "В отличие от русского, португальский требует артикль перед исчисляемыми существительными в единственном числе.",
+     "pt": "O português exige artigo antes de substantivos contáveis no singular."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Выберите артикль: '___ água' (вода, ж.р.)",
+     "pt": "Escolha o artigo: '___ água' (água, fem.)"
+    },
+    "solution": "A",
+    "accepted": [
+     "a"
+    ]
+   },
+   "tags": [
+    "articles",
+    "gender",
+    "o_a"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_nou_002",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 20,
+   "title": {
+    "ru": "Множественное число: окончание -s",
+    "pt": "Plural: terminação -s"
+   },
+   "summary": {
+    "ru": "Множественное число образуется простым добавлением '-s' к слову и артиклю.",
+    "pt": "O plural forma-se adicionando '-s' ao substantivo e ao artigo."
+   },
+   "explanation": {
+    "ru": "В русском языке множественное число имеет сложные окончания и часто меняет корень. В португальском правило очень простое: добавьте '-s' к существительному и измените артикль на множественный (o -> os, a -> as, um -> uns, uma -> umas).",
+    "pt": "Em russo o plural é complexo. Em português é simples: adicione '-s' ao substantivo e mude o artigo para o plural (o -> os, a -> as)."
+   },
+   "contrast": {
+    "ru": "Русский: разные окончания, изменения корней. Португальский: просто добавить '-s'.",
+    "pt": "Russo: terminações variadas. Português: apenas adicionar '-s'."
+   },
+   "examples": [
+    {
+     "l1": "Книги.",
+     "l2": "Os livros."
+    },
+    {
+     "l1": "Дома.",
+     "l2": "As casas."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Os livro.",
+    "correct": "Os livros.",
+    "why": {
+     "ru": "Множественное число образуется добавлением '-s' к существительному и артиклю.",
+     "pt": "O plural forma-se adicionando '-s' ao substantivo e ao artigo."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Поставьте во множественное число: 'um carro'",
+     "pt": "Ponha no plural: 'um carro'"
+    },
+    "solution": "uns carros",
+    "accepted": []
+   },
+   "tags": [
+    "plural",
+    "nouns"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_det_001",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 10,
+   "title": {
+    "ru": "algum и nenhum: неопределенность и отрицание",
+    "pt": "algum e nenhum: indefinição e negação"
+   },
+   "summary": {
+    "ru": "'algum' (какой-то) в отрицании превращается в 'nenhum' (никакой).",
+    "pt": "'algum' (algum) em frases negativas torna-se 'nenhum' (nenhum)."
+   },
+   "explanation": {
+    "ru": "Слово 'algum' (какой-нибудь) стоит после существительного в отрицательных предложениях и меняет смысл на 'никакой' (nenhum). В утверждениях 'algum' стоит перед существительным. 'Nenhum' всегда стоит перед существительным и требует 'não' перед глаголом.",
+    "pt": "'algum' depois do substantivo em frases negativas significa 'nenhum'. Em afirmações, 'algum' vem antes. 'Nenhum' vem antes do substantivo e exige 'não' antes do verbo."
+   },
+   "contrast": {
+    "ru": "Русский: какой-то / никакой. Португальский: algum / nenhum (согласуются в роде).",
+    "pt": "Russo: algum / nenhum. Português: algum / nenhum (concordam em género)."
+   },
+   "examples": [
+    {
+     "l1": "У меня есть какая-то проблема.",
+     "l2": "Tenho algum problema."
+    },
+    {
+     "l1": "У меня нет никакой проблемы.",
+     "l2": "Não tenho nenhum problema."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Eu não tenho algum problema.",
+    "correct": "Eu não tenho nenhum problema.",
+    "why": {
+     "ru": "В отрицательных предложениях 'algum' заменяется на 'nenhum' (никакой).",
+     "pt": "Em frases negativas 'algum' substitui-se por 'nenhum'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Никаких идей.'",
+     "pt": "Traduza: 'Никаких идей.'"
+    },
+    "solution": "Nenhuma ideia.",
+    "accepted": [
+     "Não tenho nenhuma ideia."
+    ]
+   },
+   "tags": [
+    "quantifiers",
+    "algum",
+    "nenhum"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_det_002",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 20,
+   "title": {
+    "ru": "muito и pouco: количество",
+    "pt": "muito e pouco: quantidade"
+   },
+   "summary": {
+    "ru": "'muito' и 'pouco' согласуются в роде и числе с существительным.",
+    "pt": "'muito' e 'pouco' concordam em género e número com o substantivo."
+   },
+   "explanation": {
+    "ru": "Слова 'muito' (много) и 'pouco' (мало) ведут себя как прилагательные: они должны совпадать в роде и числе с существительным, к которому относятся. 'Muito tempo' (много времени - м.р.), 'Muita água' (много воды - ж.р.).",
+    "pt": "'muito' e 'pouco' concordam em género e número com o substantivo a que se referem. 'Muito tempo' (masc.), 'Muita água' (fem.)."
+   },
+   "contrast": {
+    "ru": "Русский: много/мало (неизменяемо для рода). Португальский: muito/muita, pouco/pouca.",
+    "pt": "Russo: muito/pouco (fixo). Português: muito/muita, pouco/pouca."
+   },
+   "examples": [
+    {
+     "l1": "Много времени.",
+     "l2": "Muito tempo."
+    },
+    {
+     "l1": "Много воды.",
+     "l2": "Muita água."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Muito água.",
+    "correct": "Muita água.",
+    "why": {
+     "ru": "'muito' и 'pouco' согласуются в роде и числе с существительным (água - женский род).",
+     "pt": "'muito' e 'pouco' concordam em género e número com o substantivo."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Выберите форму: '___ amigos' (друзья, м.р. мн.ч.)",
+     "pt": "Escolha a forma: '___ amigos' (amigos, masc. pl.)"
+    },
+    "solution": "Muitos",
+    "accepted": [
+     "muitos",
+     "Poucos",
+     "poucos"
+    ]
+   },
+   "tags": [
+    "quantifiers",
+    "muito",
+    "agreement"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_pro_001",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 10,
+   "title": {
+    "ru": "Личные местоимения: tu и você",
+    "pt": "Pronomes pessoais: tu e você"
+   },
+   "summary": {
+    "ru": "'você' грамматически требует глаголов в 3-м лице, как 'ele/ela'.",
+    "pt": "'você' gramaticalmente exige verbos na 3ª pessoa do singular."
+   },
+   "explanation": {
+    "ru": "В португальском есть два способа обратиться к собеседнику на 'ты': 'tu' (неформальное) и 'você' (формальное, но очень частое). Важно: 'você' спрягается не как 2-е лицо, а как 3-е (как ele/ela). 'Tu falas', но 'Você fala'.",
+    "pt": "Há duas formas de tratamento: 'tu' (informal) e 'você' (formal). 'você' conjuga-se na 3ª pessoa (como ele/ela). 'Tu falas', mas 'Você fala'."
+   },
+   "contrast": {
+    "ru": "Русский: ты (2-е лицо). Португальский: tu (2-е лицо) и você (3-е лицо).",
+    "pt": "Russo: ты (2ª pessoa). Português: tu (2ª pessoa) e você (3ª pessoa)."
+   },
+   "examples": [
+    {
+     "l1": "Ты говоришь (другу).",
+     "l2": "Tu falas."
+    },
+    {
+     "l1": "Вы говорите (вежливо).",
+     "l2": "Você fala."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Você falas.",
+    "correct": "Você fala.",
+    "why": {
+     "ru": "'Você' грамматически требует глаголов в 3-м лице единственного числа, как 'ele/ela'.",
+     "pt": "'você' gramaticalmente exige verbos na 3ª pessoa do singular."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Выберите глагол: 'Você (é / és) meu amigo.'",
+     "pt": "Escolha o verbo: 'Você (é / és) meu amigo.'"
+    },
+    "solution": "é",
+    "accepted": []
+   },
+   "tags": [
+    "pronouns",
+    "tu",
+    "voce"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_pro_002",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 20,
+   "title": {
+    "ru": "Притяжательные местоимения: meu, teu, seu",
+    "pt": "Pronomes possessivos: meu, teu, seu"
+   },
+   "summary": {
+    "ru": "Притяжательные местоимения согласуются в роде с предметом, а не с владельцем.",
+    "pt": "Os possessivos concordam em género com a coisa possuída, não com o dono."
+   },
+   "explanation": {
+    "ru": "В русском мы говорим 'мой друг' и 'моя подруга' (окончание зависит от друга). В португальском то же самое: 'o meu amigo' (м.р.) и 'a minha amiga' (ж.р.). Род местоимения зависит от того, КТО принадлежит, а не от того, КТО владеет. 'Seu' может означать 'его', 'её' или 'Ваш' (для você).",
+    "pt": "Em russo, o possessivo concorda com o objeto. Em português é igual: 'o meu amigo' (masc.), 'a minha amiga' (fem.). O género depende da coisa possuída."
+   },
+   "contrast": {
+    "ru": "Русский: мой/моя. Португальский: meu/minha (зависит от предмета).",
+    "pt": "Russo: meu/minha. Português: meu/minha (depende do objeto)."
+   },
+   "examples": [
+    {
+     "l1": "Мой друг (мужчина).",
+     "l2": "O meu amigo."
+    },
+    {
+     "l1": "Моя подруга.",
+     "l2": "A minha amiga."
+    }
+   ],
+   "pitfall": {
+    "wrong": "O meu amiga.",
+    "correct": "A minha amiga.",
+    "why": {
+     "ru": "Притяжательные местоимения согласуются в роде с принадлежащим предметом, а не с владельцем.",
+     "pt": "Os possessivos concordam em género com a coisa possuída."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Моя машина (a casa).'",
+     "pt": "Traduza: 'Моя машина (a casa).'"
+    },
+    "solution": "A minha casa.",
+    "accepted": []
+   },
+   "tags": [
+    "possessives",
+    "meu",
+    "agreement"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_adj_001",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 10,
+   "title": {
+    "ru": "Прилагательные: согласование и позиция после существительного",
+    "pt": "Adjetivos: concordância e posição pós-nominal"
+   },
+   "summary": {
+    "ru": "Прилагательные ставятся после существительного и согласуются с ним в роде и числе.",
+    "pt": "Os adjetivos ficam geralmente depois do substantivo e concordam em género e número."
+   },
+   "explanation": {
+    "ru": "В отличие от русского языка, где прилагательное обычно стоит перед существительным, в португальском оно чаще всего идет после него: 'um carro vermelho' (красная машина). Прилагательное всегда принимает род и число существительного, к которому относится.",
+    "pt": "Ao contrário do russo, em português o adjetivo geralmente vem depois do substantivo: 'um carro vermelho'. O adjetivo concorda em género e número."
+   },
+   "contrast": {
+    "ru": "Русский: прилагательное + существительное. Португальский: существительное + прилагательное.",
+    "pt": "Russo: adjetivo + substantivo. Português: substantivo + adjetivo."
+   },
+   "examples": [
+    {
+     "l1": "Красная машина.",
+     "l2": "Um carro vermelho."
+    },
+    {
+     "l1": "Большие дома.",
+     "l2": "Casas grandes."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Um vermelho carro.",
+    "correct": "Um carro vermelho.",
+    "why": {
+     "ru": "В португальском прилагательные обычно стоят после существительного.",
+     "pt": "Em português os adjetivos ficam geralmente depois do substantivo."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Хорошая книга (o livro).'",
+     "pt": "Traduza: 'Хорошая книга (o livro).'"
+    },
+    "solution": "Um livro bom.",
+    "accepted": [
+     "O livro bom."
+    ]
+   },
+   "tags": [
+    "adjectives",
+    "word_order",
+    "agreement"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_adj_002",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 20,
+   "title": {
+    "ru": "Степени сравнения: mais ... que",
+    "pt": "Graus: mais ... que"
+   },
+   "summary": {
+    "ru": "Для сравнения используется 'mais ... que' (или 'do que'), а не предлог 'de'.",
+    "pt": "Para comparar usa-se 'mais ... que' (ou 'do que'), não a preposição 'de'."
+   },
+   "explanation": {
+    "ru": "Чтобы сказать 'больше, чем', используйте конструкцию 'mais ... que' (или 'mais ... do que'). Для превосходной степени добавьте артикль: 'o mais alto' (самый высокий). Не используйте предлог 'de' для связи с объектом сравнения, как это иногда бывает в других романских языках.",
+    "pt": "Para dizer 'больше, чем', use 'mais ... que' (ou 'do que'). Para o superlativo, adicione o artigo: 'o mais alto'. Não use a preposição 'de' para ligar o termo de comparação."
+   },
+   "contrast": {
+    "ru": "Русский: -ее / более ... чем. Португальский: mais ... que.",
+    "pt": "Russo: -ее / mais ... que. Português: mais ... que."
+   },
+   "examples": [
+    {
+     "l1": "Он выше меня.",
+     "l2": "Ele é mais alto que eu.",
+     "hint": {
+      "ru": "или do que eu",
+      "pt": "ou do que eu"
+     }
+    },
+    {
+     "l1": "Самый высокий.",
+     "l2": "O mais alto."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Mais alto de mim.",
+    "correct": "Mais alto que eu.",
+    "why": {
+     "ru": "При сравнении используется союз 'que' (или 'do que'), а не предлог 'de'.",
+     "pt": "Na comparação usa-se 'que' (ou 'do que'), não a preposição 'de'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Эта книга интереснее (mais interessante).'",
+     "pt": "Traduza: 'Эта книга интереснее (mais interessante).'"
+    },
+    "solution": "Este livro é mais interessante.",
+    "accepted": [
+     "Este livro é mais interessante que o outro."
+    ]
+   },
+   "tags": [
+    "comparatives",
+    "mais",
+    "que"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_adj_003",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 30,
+   "title": {
+    "ru": "Наречия: bem, mal, muito",
+    "pt": "Advérbios: bem, mal, muito"
+   },
+   "summary": {
+    "ru": "После глагола используется наречие 'bem' (хорошо), а не прилагательное 'bom'.",
+    "pt": "Após o verbo usa-se o advérbio 'bem', não o adjetivo 'bom'."
+   },
+   "explanation": {
+    "ru": "Наречия описывают, как происходит действие. 'Bem' (хорошо) и 'mal' (плохо) — это основные наречия образа действия. Не путайте 'bem' с прилагательным 'bom' (хороший). 'Muito' может быть и наречием (очень), и квантификатором.",
+    "pt": "Os advérbios descrevem como a ação acontece. 'Bem' e 'mal' são advérbios de modo. Não confunda 'bem' com o adjetivo 'bom'."
+   },
+   "contrast": {
+    "ru": "Русский: хорошо / плохой. Португальский: bem (наречие) / bom (прилагательное).",
+    "pt": "Russo: bem / bom. Português: bem (advérbio) / bom (adjetivo)."
+   },
+   "examples": [
+    {
+     "l1": "Она поет хорошо.",
+     "l2": "Ela canta bem."
+    },
+    {
+     "l1": "Он очень устал.",
+     "l2": "Ele está muito cansado."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ela canta bom.",
+    "correct": "Ela canta bem.",
+    "why": {
+     "ru": "После глагола используется наречие 'bem' (хорошо), а не прилагательное 'bom' (хороший).",
+     "pt": "Após o verbo usa-se o advérbio 'bem', não o adjetivo 'bom'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Он говорит плохо.'",
+     "pt": "Traduza: 'Он говорит плохо.'"
+    },
+    "solution": "Ele fala mal.",
+    "accepted": []
+   },
+   "tags": [
+    "adverbs",
+    "bem",
+    "mal"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_prp_001",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 10,
+   "title": {
+    "ru": "Предлоги места: em, no, na",
+    "pt": "Preposições de lugar: em, no, na"
+   },
+   "summary": {
+    "ru": "Предлог 'em' сливается с артиклями 'o/a' в формы 'no/na'.",
+    "pt": "A preposição 'em' contrai com os artigos 'o/a' formando 'no/na'."
+   },
+   "explanation": {
+    "ru": "Для обозначения местонахождения используется предлог 'em' (в, на). Если после него идет существительное с определенным артиклем, они сливаются: 'em + o = no', 'em + a = na'. 'Eu estou em casa' (дом без артикля), но 'Eu estou no carro' (в машине).",
+    "pt": "Para localização usa-se 'em'. Se seguir um substantivo com artigo definido, contraem-se: 'em + o = no', 'em + a = na'."
+   },
+   "contrast": {
+    "ru": "Русский: в машине (отдельные слова). Португальский: no carro (слияние em + o).",
+    "pt": "Russo: em + o separado. Português: no (contração)."
+   },
+   "examples": [
+    {
+     "l1": "Я дома.",
+     "l2": "Estou em casa."
+    },
+    {
+     "l1": "Я в машине.",
+     "l2": "Estou no carro."
+    },
+    {
+     "l1": "Я на кухне.",
+     "l2": "Estou na cozinha."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Eu estou em o carro.",
+    "correct": "Eu estou no carro.",
+    "why": {
+     "ru": "Предлог 'em' сливается с артиклями 'o/a' в формы 'no/na'.",
+     "pt": "A preposição 'em' contrai com os artigos 'o/a' formando 'no/na'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Выберите форму: 'Estou ___ praia' (пляж, a praia).",
+     "pt": "Escolha a forma: 'Estou ___ praia' (a praia)."
+    },
+    "solution": "na",
+    "accepted": []
+   },
+   "tags": [
+    "prepositions",
+    "em",
+    "contraction"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_prp_002",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 20,
+   "title": {
+    "ru": "Направление: a и para",
+    "pt": "Direção: a e para"
+   },
+   "summary": {
+    "ru": "'Para' используется для окончательного или длительного перемещения, 'a' для краткого визита.",
+    "pt": "'Para' usa-se para deslocação definitiva ou longa, 'a' para visitas curtas."
+   },
+   "explanation": {
+    "ru": "Оба предлога переводятся как 'в' или 'на' при направлении. 'Ir a' подразумевает краткую поездку и возвращение (пойти в магазин). 'Ir para' подразумевает длительное пребывание или переезд навсегда (уехать в Бразилию).",
+    "pt": "'Ir a' implica uma ida curta e regresso. 'Ir para' implica uma estadia longa ou mudança definitiva."
+   },
+   "contrast": {
+    "ru": "Русский: просто 'в'. Португальский: 'a' (временно) и 'para' (надолго).",
+    "pt": "Russo: apenas 'em'. Português: 'a' (temporário) e 'para' (definitivo)."
+   },
+   "examples": [
+    {
+     "l1": "Я иду в кино.",
+     "l2": "Vou ao cinema.",
+     "hint": {
+      "ru": "a + o = ao",
+      "pt": "a + o = ao"
+     }
+    },
+    {
+     "l1": "Я еду в Португалию (жить).",
+     "l2": "Vou para Portugal."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Vou a Brasil para sempre.",
+    "correct": "Vou para o Brasil.",
+    "why": {
+     "ru": "'Para' используется для окончательного или длительного перемещения, 'a' для краткого визита.",
+     "pt": "'Para' usa-se para deslocação definitiva ou longa, 'a' para visitas curtas."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Выберите предлог: 'Vou ___ escola estudar.' (в школу учиться)",
+     "pt": "Escolha a preposição: 'Vou ___ escola estudar.'"
+    },
+    "solution": "para",
+    "accepted": [
+     "para a"
+    ]
+   },
+   "tags": [
+    "prepositions",
+    "direction",
+    "a_para"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_prp_003",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 30,
+   "title": {
+    "ru": "Предлог de: происхождение, время, принадлежность",
+    "pt": "Preposição de: origem, tempo, posse"
+   },
+   "summary": {
+    "ru": "Предлог 'de' сливается с артиклями и местоимениями (de + o = do).",
+    "pt": "A preposição 'de' contrai com artigos e pronomes (de + o = do)."
+   },
+   "explanation": {
+    "ru": "Предлог 'de' очень многозначен: из, от, о, время суток. Как и 'em', он сливается с артиклями: 'de + o = do', 'de + a = da'. 'Eu sou de Moscovo' (Я из Москвы). 'O livro do João' (Книга Жуана).",
+    "pt": "'de' indica origem, tempo, posse. Contrai com artigos: 'de + o = do', 'de + a = da'."
+   },
+   "contrast": {
+    "ru": "Русский: из, от, о. Португальский: de (всегда сливается с артиклями).",
+    "pt": "Russo: из, от. Português: de (contrai com artigos)."
+   },
+   "examples": [
+    {
+     "l1": "Я из России.",
+     "l2": "Eu sou da Rússia.",
+     "hint": {
+      "ru": "de + a = da",
+      "pt": "de + a = da"
+     }
+    },
+    {
+     "l1": "Книга Жуана.",
+     "l2": "O livro do João.",
+     "hint": {
+      "ru": "de + o = do",
+      "pt": "de + o = do"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "O livro de o João.",
+    "correct": "O livro do João.",
+    "why": {
+     "ru": "Предлог 'de' сливается с артиклями и местоимениями (de + o = do).",
+     "pt": "A preposição 'de' contrai com artigos e pronomes (de + o = do)."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Я из дома.' (a casa)",
+     "pt": "Traduza: 'Я из дома.' (a casa)"
+    },
+    "solution": "Eu venho de casa.",
+    "accepted": [
+     "Sou de casa."
+    ]
+   },
+   "tags": [
+    "prepositions",
+    "de",
+    "contraction"
+   ]
+  },
+  {
+   "id": "gr_a1_pt_pinf_001",
+   "level": "A1",
+   "category": "personal_infinitive",
+   "order": 10,
+   "title": {
+    "ru": "Личный инфинитив (Infinitivo Pessoal)",
+    "pt": "Infinitivo Pessoal"
+   },
+   "summary": {
+    "ru": "Уникальная черта португальского: инфинитив может спрягаться, если у него есть свое подлежащее.",
+    "pt": "Característica única: o infinitivo conjuga-se quando tem sujeito próprio."
+   },
+   "explanation": {
+    "ru": "В русском инфинитив не меняется. В португальском, если после предлога (para, por, sem) действие выполняет конкретное лицо, инфинитив получает окончания. Например: 'É importante para eu falar.' (Важно, чтобы я говорил). На уровне А1 это встречается в простых конструкциях с 'para'.",
+    "pt": "Em russo o infinitivo não muda. Em português, se a ação após uma preposição (para, por, sem) tem um sujeito explícito, o infinitivo recebe terminações. Ex: 'É importante para eu falar'."
+   },
+   "contrast": {
+    "ru": "Русский: инфинитив всегда в начальной форме. Португальский: инфинитив спрягается, если субъекты разные.",
+    "pt": "Russo: infinitivo sempre na forma base. Português: infinitivo conjuga-se se os sujeitos forem diferentes."
+   },
+   "examples": [
+    {
+     "l1": "Это для меня сделать.",
+     "l2": "É para eu fazer."
+    },
+    {
+     "l1": "Важно, чтобы мы учились.",
+     "l2": "É importante para nós estudarmos."
+    }
+   ],
+   "pitfall": {
+    "wrong": "É para mim fazer.",
+    "correct": "É para eu fazer.",
+    "why": {
+     "ru": "После 'para' субъект действия выражается личным местоимением в именительном падеже (eu) и личным инфинитивом, а не 'mim'.",
+     "pt": "Após 'para', o sujeito da ação usa o pronome reto (eu) e o infinitivo pessoal, não 'mim'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Это для нас купить.'",
+     "pt": "Traduza: 'Это для нас comprar.'"
+    },
+    "solution": "É para nós comprarmos.",
+    "accepted": []
+   },
+   "exam_focus": {
+    "ru": "Личный инфинитив часто встречается в письменной части CIPLE в простых конструкциях.",
+    "pt": "O infinitivo pessoal surge frequentemente na parte escrita do CIPLE."
+   },
+   "tags": [
+    "infinitivo_pessoal",
+    "prepositions",
+    "subject"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2095 @@
+{
+ "schema_version": "2.0.0",
+ "content_version": "0.1.0",
+ "generated": "2026-12-19",
+ "framework": "CEFR",
+ "direction": {
+  "l1": "ru",
+  "l2": "fr"
+ },
+ "ui_languages": [
+  "ru"
+ ],
+ "l1_variant": "ru-RU",
+ "l2_variant": "fr-FR",
+ "content_status": "draft",
+ "review": {
+  "status": "draft",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "sources": [
+   "CECR A1 descripteurs",
+   "DELF A1",
+   "TCF A1"
+  ]
+ },
+ "field_docs": {
+  "id": "stabil, eindeutig, nie wiederverwenden. Empfehlung: L2-Präfix, z. B. gr_a1_fr_syn_001 (Fortschritts-Schlüssel)",
+  "level": "CEFR-Stufe, z. B. A1",
+  "category": "ID einer Kategorie aus categories",
+  "order": "Sortierung innerhalb der Kategorie, in 10er-Schritten",
+  "title": "UI-Titel, keyed by ui_languages",
+  "summary": "Ein Satz für die Listenansicht, keyed by ui_languages",
+  "explanation": "Ausführliche Erklärung, keyed by ui_languages",
+  "contrast": "Kernunterschied L1 - L2, keyed by ui_languages",
+  "examples": "Liste aus {l1, l2, hint?}; hint keyed by ui_languages",
+  "pitfall": "{wrong, correct, why}; wrong/correct in L2, why keyed by ui_languages",
+  "quick_check": "{task (ui_languages), solution (L2), accepted (L2, optional)}",
+  "prerequisites": "optional, IDs von Blöcken, die vorher gelesen sein sollten",
+  "exam_focus": "optional, Prüfungshinweis, keyed by ui_languages",
+  "tags": "freie Schlagworte für Filter/Suche"
+ },
+ "levels": [
+  "A1"
+ ],
+ "levels_info": [
+  {
+   "level": "A1",
+   "title": {
+    "ru": "Первые шаги",
+    "fr": "Débutant"
+   },
+   "can_do": {
+    "ru": "Понимать и строить простые предложения о себе и повседневной жизни.",
+    "fr": "Comprendre et construire des phrases simples sur soi-même et la vie quotidienne."
+   },
+   "exams": [
+    "DELF A1",
+    "TCF A1"
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "id": "sentence_structure",
+   "order": 1,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "ru": "Структура предложения и порядок слов",
+    "fr": "Structure de la phrase et ordre des mots"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "conjunctions",
+   "order": 11,
+   "scope": "shared",
+   "parent": "sentence_structure",
+   "title": {
+    "ru": "Союзы",
+    "fr": "Conjonctions"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "verbs_tenses",
+   "order": 2,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "ru": "Глаголы и времена",
+    "fr": "Verbes et temps"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "be_and_have",
+   "order": 3,
+   "scope": "fr",
+   "parent": "verbs_tenses",
+   "title": {
+    "ru": "être и avoir",
+    "fr": "être et avoir"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "modal_verbs",
+   "order": 4,
+   "scope": "shared",
+   "parent": "verbs_tenses",
+   "title": {
+    "ru": "Модальные глаголы",
+    "fr": "Verbes modaux"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "questions_negation",
+   "order": 5,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "ru": "Вопросы и отрицание",
+    "fr": "Questions et négation"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "nouns_articles",
+   "order": 6,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "ru": "Существительные и артикли",
+    "fr": "Noms et articles"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "articles_specific",
+   "order": 7,
+   "scope": "fr",
+   "parent": "nouns_articles",
+   "title": {
+    "ru": "Партитивные артикли (особенность французского)",
+    "fr": "Articles partitifs (spécificité du français)"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "determiners_quantifiers",
+   "order": 8,
+   "scope": "shared",
+   "parent": "nouns_articles",
+   "title": {
+    "ru": "Определители и квантификаторы",
+    "fr": "Déterminants et quantifieurs"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "pronouns",
+   "order": 9,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "ru": "Местоимения",
+    "fr": "Pronoms"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "adjectives_adverbs",
+   "order": 10,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "ru": "Прилагательные, наречия, степени сравнения",
+    "fr": "Adjectifs, adverbes, comparaison"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "prepositions",
+   "order": 12,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "ru": "Предлоги",
+    "fr": "Prépositions"
+   },
+   "levels": [
+    "A1"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "id": "gr_a1_fr_syn_001",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 10,
+   "title": {
+    "ru": "Строгий порядок слов: Подлежащее - Сказуемое - Дополнение",
+    "fr": "Ordre strict des mots : sujet - verbe - objet"
+   },
+   "summary": {
+    "ru": "В русском порядок слов свободный, во французском он почти всегда фиксирован.",
+    "fr": "En russe, l'ordre des mots est libre ; en français, il est presque toujours fixe."
+   },
+   "explanation": {
+    "ru": "Французский язык требует строгого порядка слов: сначала подлежащее, затем глагол, затем дополнение (SVO). В русском языке смысл передается окончаниями, поэтому слова можно переставлять местами для выделения интонации ('Я читаю книгу', 'Книгу читаю я'). Во французском такое перемещение нарушает грамматику. 'Je lis un livre' — единственный правильный вариант для обычного утверждения.",
+    "fr": "Le français exige un ordre strict des mots : d'abord le sujet, puis le verbe, puis l'objet (SVO). En russe, le sens est transmis par les terminaisons, ce qui permet de déplacer les mots pour l'intonation. En français, un tel déplacement est agrammatical. 'Je lis un livre' est la seule forme correcte pour une affirmation standard."
+   },
+   "contrast": {
+    "ru": "Русский: порядок слов свободный, смысл в падежах. Французский: жесткий порядок SVO, смысл зависит от позиции.",
+    "fr": "Russe : ordre libre, sens porté par les cas. Français : ordre SVO rigide, sens porté par la position."
+   },
+   "examples": [
+    {
+     "l1": "Я читаю книгу.",
+     "l2": "Je lis un livre.",
+     "hint": {
+      "ru": "стандартный порядок",
+      "fr": "ordre standard"
+     }
+    },
+    {
+     "l1": "Книгу читаю я.",
+     "l2": "Je lis un livre.",
+     "hint": {
+      "ru": "инверсия невозможна",
+      "fr": "inversion impossible"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Un livre je lis.",
+    "correct": "Je lis un livre.",
+    "why": {
+     "ru": "Перенос дополнения на первое место без специальной конструкции (c'est... que) во французском не используется.",
+     "fr": "Déplacer l'objet en première position sans construction spéciale n'est pas utilisé en français."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Я пью кофе.'",
+     "fr": "Traduisez : 'Я пью кофе.'"
+    },
+    "solution": "Je bois du café.",
+    "accepted": []
+   },
+   "tags": [
+    "word_order",
+    "svo",
+    "syntax"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_syn_002",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 20,
+   "title": {
+    "ru": "il y a вместо 'есть' или 'имеется'",
+    "fr": "il y a au lieu de 'есть' ou 'il existe'"
+   },
+   "summary": {
+    "ru": "Для указания на наличие предмета французы используют 'il y a', а не глагол 'avoir' или 'être'.",
+    "fr": "Pour indiquer la présence de quelque chose, on utilise 'il y a', et non le verbe 'avoir' ou 'être'."
+   },
+   "explanation": {
+    "ru": "Когда вы хотите сказать, что где-то что-то находится или существует ('В парке есть скамейка'), во французском используется безличная конструкция 'il y a'. Русское 'есть' часто опускается или заменяется словом 'находится', но во французском 'il y a' обязательно. Глагол не меняется по лицам и числам: 'Il y a un parc', 'Il y a des arbres'.",
+    "fr": "Quand vous voulez dire que quelque chose se trouve quelque part, on utilise la construction impersonnelle 'il y a'. Le verbe ne change pas selon le sujet : 'Il y a un parc', 'Il y a des arbres'."
+   },
+   "contrast": {
+    "ru": "Русский: 'есть' или нулевая связка. Французский: всегда 'il y a' для наличия.",
+    "fr": "Russe : 'есть' ou verbe omis. Français : toujours 'il y a' pour l'existence."
+   },
+   "examples": [
+    {
+     "l1": "В комнате есть стол.",
+     "l2": "Il y a une table dans la chambre."
+    },
+    {
+     "l1": "Здесь есть парк?",
+     "l2": "Est-ce qu'il y a un parc ici ?",
+     "hint": {
+      "ru": "вопрос с est-ce que",
+      "fr": "question avec est-ce que"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Il a un parc ici.",
+    "correct": "Il y a un parc ici.",
+    "why": {
+     "ru": "Глагол 'avoir' (il a) означает 'у него есть'. Для обозначения наличия в пространстве нужно 'il y a'.",
+     "fr": "Le verbe 'avoir' (il a) signifie possession. Pour l'existence dans l'espace, il faut 'il y a'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'На улице есть машина.'",
+     "fr": "Traduisez : 'На улице есть машина.'"
+    },
+    "solution": "Il y a une voiture dans la rue.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_fr_syn_001"
+   ],
+   "tags": [
+    "existential",
+    "il_y_a",
+    "syntax"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_syn_003",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 30,
+   "title": {
+    "ru": "Повелительное наклонение: без подлежащего",
+    "fr": "L'impératif : sans sujet"
+   },
+   "summary": {
+    "ru": "В приказах и просьбах подлежащее (tu, nous, vous) опускается, как и в русском.",
+    "fr": "Dans les ordres et les prières, le sujet (tu, nous, vous) est omis, comme en russe."
+   },
+   "explanation": {
+    "ru": "Французский императив образуется от форм настоящего времени, но местоимения-подлежащие убираются: 'Tu parles' -> 'Parle !'. В русском тоже нет подлежащего ('Говори!'). Важно: для глаголов первой группы (-er) в форме 'tu' на конце исчезает 's': 'Tu manges' -> 'Mange !' (но 'Manges-en' с местоимением).",
+    "fr": "L'impératif français se forme à partir du présent, mais on enlève le pronom sujet : 'Tu parles' -> 'Parle !'. Pour les verbes en -er à la forme 'tu', le 's' final disparaît : 'Tu manges' -> 'Mange !'."
+   },
+   "contrast": {
+    "ru": "Русский: специальная форма глагола. Французский: форма настоящего времени без подлежащего (и без 's' у -er).",
+    "fr": "Russe : forme spéciale du verbe. Français : forme du présent sans sujet (et sans 's' pour -er)."
+   },
+   "examples": [
+    {
+     "l1": "Смотри!",
+     "l2": "Regarde !",
+     "hint": {
+      "ru": "нет 's' на конце",
+      "fr": "pas de 's' à la fin"
+     }
+    },
+    {
+     "l1": "Давайте пойдем!",
+     "l2": "Allons-y !",
+     "hint": {
+      "ru": "форма nous",
+      "fr": "forme nous"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Tu regardes !",
+    "correct": "Regarde !",
+    "why": {
+     "ru": "В утвердительном императиве подлежащее 'tu' никогда не ставится. Это не вопрос и не констатация.",
+     "fr": "À l'impératif affirmatif, le sujet 'tu' n'est jamais exprimé."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Слушай!'",
+     "fr": "Traduisez : 'Слушай!'"
+    },
+    "solution": "Écoute !",
+    "accepted": []
+   },
+   "tags": [
+    "imperative",
+    "word_order",
+    "commands"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_syn_004",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 40,
+   "title": {
+    "ru": "Место наречий: между подлежащим и глаголом",
+    "fr": "Place des adverbes : entre le sujet et le verbe"
+   },
+   "summary": {
+    "ru": "Короткие наречия (souvent, toujours) ставятся после спрягаемого глагола, а не в конце.",
+    "fr": "Les adverbes courts (souvent, toujours) se placent après le verbe conjugué, pas à la fin."
+   },
+   "explanation": {
+    "ru": "В русском наречия часто стоят перед глаголом или в конце ('Я часто читаю'). Во французском короткие наречия частотности и степени (toujours, souvent, bien, mal) ставятся строго ПОСЛЕ спрягаемого глагола: 'Je lis souvent'. Если глагол составной (прошедшее время), наречие ставится между вспомогательным и основным глаголом.",
+    "fr": "En français, les adverbes courts de fréquence et de manière se placent strictement APRÈS le verbe conjugué : 'Je lis souvent'. Aux temps composés, l'adverbe se place entre l'auxiliaire et le participe passé."
+   },
+   "contrast": {
+    "ru": "Русский: перед глаголом или свободно. Французский: строго после простого глагола или между вспомогательным и причастием.",
+    "fr": "Russe : avant le verbe ou libre. Français : après le verbe simple ou entre l'auxiliaire et le participe."
+   },
+   "examples": [
+    {
+     "l1": "Я всегда пью чай.",
+     "l2": "Je bois toujours du thé.",
+     "hint": {
+      "ru": "после глагола",
+      "fr": "après le verbe"
+     }
+    },
+    {
+     "l1": "Он часто работает.",
+     "l2": "Il travaille souvent."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je toujours bois du thé.",
+    "correct": "Je bois toujours du thé.",
+    "why": {
+     "ru": "Наречие не может разлучать подлежащее и глагол, как это бывает в английском или русском.",
+     "fr": "L'adverbe ne peut pas séparer le sujet et le verbe."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Она много читает.'",
+     "fr": "Traduisez : 'Она много читает.'"
+    },
+    "solution": "Elle lit beaucoup.",
+    "accepted": []
+   },
+   "tags": [
+    "adverbs",
+    "word_order",
+    "syntax"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_con_001",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 10,
+   "title": {
+    "ru": "et, mais, ou, parce que: союзы без инверсии",
+    "fr": "et, mais, ou, parce que : conjonctions sans inversion"
+   },
+   "summary": {
+    "ru": "Основные союзы не меняют прямой порядок слов (SVO) во второй части предложения.",
+    "fr": "Les conjonctions de base ne changent pas l'ordre SVO dans la deuxième partie de la phrase."
+   },
+   "explanation": {
+    "ru": "Союзы 'et' (и), 'mais' (но), 'ou' (или) и 'parce que' (потому что) соединяют части предложения. В отличие от некоторых русских конструкций или немецкого 'weil', во французском после 'parce que' сохраняется прямой порядок слов: подлежащее + глагол. 'Je reste à la maison parce qu'il pleut.' Никакой инверсии не требуется.",
+    "fr": "Les conjonctions 'et', 'mais', 'ou' et 'parce que' relient des phrases. Après 'parce que', l'ordre des mots reste sujet + verbe. Aucune inversion n'est nécessaire."
+   },
+   "contrast": {
+    "ru": "Русский: порядок слов свободный. Французский: после союзов всегда прямой порядок SVO.",
+    "fr": "Russe : ordre libre. Français : toujours l'ordre SVO après les conjonctions."
+   },
+   "examples": [
+    {
+     "l1": "Я устал, но я счастлив.",
+     "l2": "Je suis fatigué mais je suis heureux."
+    },
+    {
+     "l1": "Я учу французский, потому что я живу в Париже.",
+     "l2": "J'apprends le français parce que j'habite à Paris."
+    }
+   ],
+   "pitfall": {
+    "wrong": "...parce que habite j'à Paris.",
+    "correct": "...parce que j'habite à Paris.",
+    "why": {
+     "ru": "Союз 'parce que' не вызывает инверсии или перемещения глагола в конец.",
+     "fr": "La conjonction 'parce que' ne provoque pas d'inversion."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Я пью воду, потому что я хочу пить.'",
+     "fr": "Traduisez : 'Я пью воду, потому что я хочу пить.'"
+    },
+    "solution": "Je bois de l'eau parce que j'ai soif.",
+    "accepted": []
+   },
+   "tags": [
+    "conjunctions",
+    "parce_que",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_con_002",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 20,
+   "title": {
+    "ru": "alors, donc, puis: последовательность и вывод",
+    "fr": "alors, donc, puis : séquence et conséquence"
+   },
+   "summary": {
+    "ru": "Слова-связки для повествования: затем, поэтому, итак.",
+    "fr": "Mots de liaison pour le récit : ensuite, donc, alors."
+   },
+   "explanation": {
+    "ru": "Для рассказа историй или описания последовательности действий используются 'puis' (затем), 'ensuite' (потом), 'alors' (тогда/итак) и 'donc' (следовательно). Они часто стоят в начале предложения или между частями. 'D'abord je me lève, puis je prends mon petit déjeuner.' Порядок слов после них остается прямым.",
+    "fr": "Pour raconter ou décrire une séquence, on utilise 'puis', 'ensuite', 'alors' et 'donc'. Ils se placent souvent en début de phrase. L'ordre des mots après eux reste direct."
+   },
+   "contrast": {
+    "ru": "Русский: потом, затем, итак. Французский: puis, alors, donc с прямым порядком слов.",
+    "fr": "Russe : потом, затем, итак. Français : puis, alors, donc avec l'ordre direct."
+   },
+   "examples": [
+    {
+     "l1": "Сначала я работаю, потом я отдыхаю.",
+     "l2": "D'abord je travaille, puis je me repose."
+    },
+    {
+     "l1": "Я болен, поэтому я остаюсь дома.",
+     "l2": "Je suis malade, donc je reste à la maison."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Puis je vais au cinéma.",
+    "correct": "Puis, je vais au cinéma.",
+    "why": {
+     "ru": "После наречий-связок в начале предложения часто ставится запятая, инверсия не нужна (в отличие от немецкого).",
+     "fr": "Après les adverbes de liaison en début de phrase, on met souvent une virgule, pas d'inversion."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Я ем, затем я сплю.'",
+     "fr": "Traduisez : 'Я ем, затем я сплю.'"
+    },
+    "solution": "Je mange, puis je dors.",
+    "accepted": []
+   },
+   "tags": [
+    "conjunctions",
+    "sequence",
+    "linking_words"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_vrb_001",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 10,
+   "title": {
+    "ru": "Présent: глаголы 1-й группы (-er)",
+    "fr": "Présent : verbes du 1er groupe (-er)"
+   },
+   "summary": {
+    "ru": "Большинство французских глаголов оканчиваются на -er и спрягаются по одному образцу.",
+    "fr": "La majorité des verbes français finissent en -er et se conjuguent sur le même modèle."
+   },
+   "explanation": {
+    "ru": "Во французском языке три группы глаголов. Первая группа (около 90% всех глаголов) оканчивается на -er (например, parler, manger). Чтобы проспрягать такой глагол, нужно отбросить окончание -er и добавить: -e, -es, -e, -ons, -ez, -ent. В русском языке окончаний больше и они зависят от спряжения. Во французском 1-й группы правила очень строгие, исключений почти нет (кроме aller).",
+    "fr": "Le français compte trois groupes de verbes. Le premier groupe (90% des verbes) se termine en -er. Pour les conjuguer, on enlève -er et on ajoute : -e, -es, -e, -ons, -ez, -ent. Les règles sont très strictes, sans exceptions (sauf aller)."
+   },
+   "contrast": {
+    "ru": "Русский: два спряжения, много чередований. Французский: одно правило для всех глаголов на -er.",
+    "fr": "Russe : deux conjugaisons, nombreuses alternances. Français : une seule règle pour tous les verbes en -er."
+   },
+   "examples": [
+    {
+     "l1": "Я говорю по-французски.",
+     "l2": "Je parle français.",
+     "hint": {
+      "ru": "je + -e",
+      "fr": "je + -e"
+     }
+    },
+    {
+     "l1": "Мы любим музыку.",
+     "l2": "Nous aimons la musique.",
+     "hint": {
+      "ru": "nous + -ons",
+      "fr": "nous + -ons"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je parles français.",
+    "correct": "Je parle français.",
+    "why": {
+     "ru": "С местоимением 'je' глаголы 1-й группы оканчиваются на немую '-e', а не на '-es'.",
+     "fr": "Avec 'je', les verbes du 1er groupe se terminent par un '-e' muet, pas '-es'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Проспрягайте: 'Мы работаем' (travailler).",
+     "fr": "Conjuguez : 'Мы работаем' (travailler)."
+    },
+    "solution": "Nous travaillons.",
+    "accepted": []
+   },
+   "tags": [
+    "present",
+    "verbs",
+    "er_verbs"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_vrb_002",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 20,
+   "title": {
+    "ru": "Passé composé: прошедшее время с avoir и être",
+    "fr": "Passé composé : le passé avec avoir et être"
+   },
+   "summary": {
+    "ru": "Основное прошедшее время строится из вспомогательного глагола и причастия прошедшего времени.",
+    "fr": "Le temps du passé principal se forme avec un auxiliaire et le participe passé."
+   },
+   "explanation": {
+    "ru": "Для описания завершенных действий в прошлом используется Passé composé. Оно состоит из вспомогательного глагола 'avoir' или 'être' в настоящем времени и причастия прошедшего времени (participe passé). Большинство глаголов требуют 'avoir' (J'ai mangé). Глаголы движения и возвратные глаголы требуют 'être' (Je suis allé). В русском прошлом времени был только один глагол-связка (или нулевая), здесь же нужно помнить два вспомогательных.",
+    "fr": "Pour décrire des actions terminées, on utilise le passé composé. Il se forme avec l'auxiliaire 'avoir' ou 'être' au présent et le participe passé. La plupart des verbes utilisent 'avoir'. Les verbes de mouvement et pronominaux utilisent 'être'."
+   },
+   "contrast": {
+    "ru": "Русский: один суффикс -л-. Французский: вспомогательный глагол + неизменяемое (или согласуемое) причастие.",
+    "fr": "Russe : un seul suffixe -л-. Français : auxiliaire + participe passé."
+   },
+   "examples": [
+    {
+     "l1": "Я смотрел телевизор.",
+     "l2": "J'ai regardé la télé.",
+     "hint": {
+      "ru": "avoir + é",
+      "fr": "avoir + é"
+     }
+    },
+    {
+     "l1": "Она ушла.",
+     "l2": "Elle est partie.",
+     "hint": {
+      "ru": "être + согласование",
+      "fr": "être + accord"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "J'ai allé au cinéma.",
+    "correct": "Je suis allé au cinéma.",
+    "why": {
+     "ru": "Глагол 'aller' (идти/ехать) требует вспомогательного 'être', а не 'avoir'.",
+     "fr": "Le verbe 'aller' exige l'auxiliaire 'être', pas 'avoir'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Мы поели.' (manger)",
+     "fr": "Traduisez : 'Мы поели.' (manger)"
+    },
+    "solution": "Nous avons mangé.",
+    "accepted": []
+   },
+   "tags": [
+    "passe_compose",
+    "past",
+    "auxiliaries"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_vrb_003",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 30,
+   "title": {
+    "ru": "Возвратные глаголы (se laver)",
+    "fr": "Verbes pronominaux (se laver)"
+   },
+   "summary": {
+    "ru": "Действия, направленные на себя, требуют возвратного местоимения перед глаголом.",
+    "fr": "Les actions dirigées vers soi-même exigent un pronom réfléchi devant le verbe."
+   },
+   "explanation": {
+    "ru": "Многие повседневные действия во французском являются возвратными: 'se lever' (вставать), 'se laver' (мыться), 's'habiller' (одеваться). Возвратное местоимение (me, te, se, nous, vous, se) ставится перед глаголом. В русском языке используется постфикс '-ся/-сь', который присоединяется к концу слова. Во французском это отдельное слово-спутник.",
+    "fr": "De nombreuses actions quotidiennes sont pronominales : 'se lever', 'se laver'. Le pronom réfléchi se place devant le verbe. En russe, on utilise le suffixe '-ся/-сь' à la fin du mot."
+   },
+   "contrast": {
+    "ru": "Русский: суффикс -ся в конце. Французский: местоимение me/te/se перед глаголом.",
+    "fr": "Russe : suffixe -ся à la fin. Français : pronom me/te/se devant le verbe."
+   },
+   "examples": [
+    {
+     "l1": "Я умываюсь.",
+     "l2": "Je me lave.",
+     "hint": {
+      "ru": "me перед глаголом",
+      "fr": "me devant le verbe"
+     }
+    },
+    {
+     "l1": "Мы просыпаемся рано.",
+     "l2": "Nous nous réveillons tôt."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je lave me.",
+    "correct": "Je me lave.",
+    "why": {
+     "ru": "Возвратное местоимение всегда стоит строго перед спрягаемым глаголом.",
+     "fr": "Le pronom réfléchi se place toujours strictement devant le verbe conjugué."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Ты одеваешься.' (s'habiller)",
+     "fr": "Traduisez : 'Ты одеваешься.' (s'habiller)"
+    },
+    "solution": "Tu t'habilles.",
+    "accepted": []
+   },
+   "tags": [
+    "pronominal",
+    "reflexive",
+    "daily_routine"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_vrb_004",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 40,
+   "title": {
+    "ru": "Futur proche: ближайшее будущее (aller + инфинитив)",
+    "fr": "Futur proche : le futur proche (aller + infinitif)"
+   },
+   "summary": {
+    "ru": "Чтобы сказать о планах на будущее, используйте глагол 'aller' и инфинитив.",
+    "fr": "Pour parler de projets futurs, on utilise le verbe 'aller' et l'infinitif."
+   },
+   "explanation": {
+    "ru": "Вместо сложного будущего времени (Futur simple) в разговорной речи и на уровне А1 чаще используется Futur proche. Оно строится очень просто: спрягаемый глагол 'aller' (идти/собираться) + инфинитив основного глагола. 'Je vais manger' (Я буду есть / Я собираюсь поесть). Это аналог английского 'going to'. В русском мы просто используем будущее время или слова 'скоро', 'собираюсь'.",
+    "fr": "Au lieu du futur simple, on utilise souvent le futur proche. Il se forme avec le verbe 'aller' conjugué + l'infinitif du verbe principal. C'est l'équivalent de 'going to' en anglais."
+   },
+   "contrast": {
+    "ru": "Русский: будущее время или 'собираюсь'. Французский: aller + инфинитив.",
+    "fr": "Russe : futur ou 'je vais'. Français : aller + infinitif."
+   },
+   "examples": [
+    {
+     "l1": "Я буду смотреть фильм.",
+     "l2": "Je vais regarder un film."
+    },
+    {
+     "l1": "Мы собираемся купить машину.",
+     "l2": "Nous allons acheter une voiture.",
+     "hint": {
+      "ru": "aller + acheter",
+      "fr": "aller + acheter"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je vais je regarde un film.",
+    "correct": "Je vais regarder un film.",
+    "why": {
+     "ru": "После спрягаемого 'aller' второй глагол должен быть в неопределенной форме (инфинитиве).",
+     "fr": "Après 'aller' conjugué, le deuxième verbe doit être à l'infinitif."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Она будет работать.' (travailler)",
+     "fr": "Traduisez : 'Она будет travailler.' (travailler)"
+    },
+    "solution": "Elle va travailler.",
+    "accepted": []
+   },
+   "tags": [
+    "futur_proche",
+    "future",
+    "aller"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_bhv_001",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 10,
+   "title": {
+    "ru": "être: глагол-связка обязателен",
+    "fr": "être : le verbe copule est obligatoire"
+   },
+   "summary": {
+    "ru": "В отличие от русского, во французском предложении всегда должен быть глагол.",
+    "fr": "Contrairement au russe, une phrase française doit toujours contenir un verbe."
+   },
+   "explanation": {
+    "ru": "В русском языке в настоящем времени глагол-связка 'есть' опускается: 'Я студент', 'Она красивая', 'Мы дома'. Во французском языке предложение без глагола невозможно. Вы обязаны использовать глагол 'être' (быть): 'Je suis étudiant', 'Elle est belle', 'Nous sommes à la maison'. Формы 'être' нужно выучить наизусть: je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont.",
+    "fr": "En russe, le verbe copule est omis au présent. En français, une phrase sans verbe est impossible. Il faut toujours utiliser le verbe 'être' : je suis, tu es, il est, nous sommes, vous êtes, ils sont."
+   },
+   "contrast": {
+    "ru": "Русский: нулевая связка. Французский: обязательный глагол être.",
+    "fr": "Russe : copule zéro. Français : verbe être obligatoire."
+   },
+   "examples": [
+    {
+     "l1": "Я врач.",
+     "l2": "Je suis médecin.",
+     "hint": {
+      "ru": "je suis",
+      "fr": "je suis"
+     }
+    },
+    {
+     "l1": "Они в парке.",
+     "l2": "Ils sont au parc."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je médecin.",
+    "correct": "Je suis médecin.",
+    "why": {
+     "ru": "Пропуск глагола-связки — типичная ошибка русскоговорящих. Глагол 'être' необходим.",
+     "fr": "Omettre le verbe copule est une erreur typique. Le verbe 'être' est nécessaire."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Ты умный.'",
+     "fr": "Traduisez : 'Ты умный.'"
+    },
+    "solution": "Tu es intelligent.",
+    "accepted": []
+   },
+   "tags": [
+    "etre",
+    "copula",
+    "states"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_bhv_002",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 20,
+   "title": {
+    "ru": "Состояния с avoir: J'ai faim (Я голоден)",
+    "fr": "États avec avoir : J'ai faim"
+   },
+   "summary": {
+    "ru": "Возраст, голод, жажда и чувства выражаются через глагол 'avoir' (иметь), а не 'être'.",
+    "fr": "L'âge, la faim, la soif et les sentiments s'expriment avec le verbe 'avoir', pas 'être'."
+   },
+   "explanation": {
+    "ru": "Русский использует прилагательные или существительные: 'Я голоден', 'Мне 20 лет', 'Мне страшно'. Французский воспринимает это как обладание: 'Я ИМЕЮ голод' (J'ai faim), 'Я ИМЕЮ 20 лет' (J'ai 20 ans), 'Я ИМЕЮ страх' (J'ai peur). Запомните эти устойчивые выражения с 'avoir', иначе вы ошибетесь, пытаясь использовать 'être'.",
+    "fr": "Le français exprime ces états comme une possession : 'J'ai faim' (avoir faim), 'J'ai 20 ans' (avoir 20 ans), 'J'ai peur' (avoir peur). Il faut mémoriser ces expressions avec 'avoir'."
+   },
+   "contrast": {
+    "ru": "Русский: прилагательное или наречие. Французский: avoir + существительное.",
+    "fr": "Russe : adjectif ou adverbe. Français : avoir + nom."
+   },
+   "examples": [
+    {
+     "l1": "Мне холодно.",
+     "l2": "J'ai froid.",
+     "hint": {
+      "ru": "avoir froid",
+      "fr": "avoir froid"
+     }
+    },
+    {
+     "l1": "Ей 25 лет.",
+     "l2": "Elle a 25 ans."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je suis faim.",
+    "correct": "J'ai faim.",
+    "why": {
+     "ru": "Глагол 'être' (быть) здесь не подходит, французы говорят 'иметь голод'.",
+     "fr": "Le verbe 'être' ne convient pas ici, on dit 'avoir faim'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Я хочу спать.' (avoir sommeil)",
+     "fr": "Traduisez : 'Я хочу спать.' (avoir sommeil)"
+    },
+    "solution": "J'ai sommeil.",
+    "accepted": []
+   },
+   "tags": [
+    "avoir",
+    "expressions",
+    "states"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_bhv_003",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 30,
+   "title": {
+    "ru": "c'est и ce sont: представление и описание",
+    "fr": "c'est et ce sont : présentation et description"
+   },
+   "summary": {
+    "ru": "Для указания на людей и предметы используется 'c'est' (это), а не 'il est'.",
+    "fr": "Pour présenter des personnes et des objets, on utilise 'c'est', pas 'il est'."
+   },
+   "explanation": {
+    "ru": "Когда вы указываете на кого-то или представляете человека, используйте 'c'est' (единственное число) или 'ce sont' (множественное число). 'C'est mon ami.' 'Ce sont mes parents.' Конструкция 'il est' / 'elle est' используется только перед профессией без артикля или прилагательным ('Il est médecin', 'Elle est belle'). В русском мы просто говорим 'Это мой друг', используя слово 'это'.",
+    "fr": "Pour présenter quelqu'un ou quelque chose, on utilise 'c'est' (singulier) ou 'ce sont' (pluriel). 'Il est' / 'Elle est' s'utilise devant une profession sans article ou un adjectif."
+   },
+   "contrast": {
+    "ru": "Русский: 'это' для всего. Французский: 'c'est' с артиклем/местоимением, 'il est' с прилагательным/профессией.",
+    "fr": "Russe : 'это' pour tout. Français : 'c'est' avec article, 'il est' avec adjectif."
+   },
+   "examples": [
+    {
+     "l1": "Это моя жена.",
+     "l2": "C'est ma femme.",
+     "hint": {
+      "ru": "c'est + притяжательное",
+      "fr": "c'est + possessif"
+     }
+    },
+    {
+     "l1": "Это студенты.",
+     "l2": "Ce sont des étudiants."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Il est mon ami.",
+    "correct": "C'est mon ami.",
+    "why": {
+     "ru": "Перед притяжательным местоимением (mon, ton) или артиклем всегда ставится 'c'est'.",
+     "fr": "Devant un possessif ou un article, on utilise toujours 'c'est'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Это мой дом.'",
+     "fr": "Traduisez : 'Это мой дом.'"
+    },
+    "solution": "C'est ma maison.",
+    "accepted": []
+   },
+   "tags": [
+    "c_est",
+    "presentation",
+    "demonstrative"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_mdl_001",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 10,
+   "title": {
+    "ru": "pouvoir, vouloir, devoir: модальные глаголы",
+    "fr": "pouvoir, vouloir, devoir : verbes modaux"
+   },
+   "summary": {
+    "ru": "Эти глаголы спрягаются неправильно и требуют инфинитива без предлога.",
+    "fr": "Ces verbes sont irréguliers et exigent un infinitif sans préposition."
+   },
+   "explanation": {
+    "ru": "Модальные глаголы выражают возможность, желание или обязанность. 'Pouvoir' (мочь), 'vouloir' (хотеть) и 'devoir' (быть должным) имеют неправильные формы спряжения в настоящем времени (например, je peux, je veux, je dois). После них всегда ставится инфинитив основного глагола без всяких предлогов: 'Je veux manger', 'Je dois partir'. В русском языке работают аналогично ('хочу спать').",
+    "fr": "Les verbes modaux expriment la possibilité, le désir ou l'obligation. Ils sont irréguliers au présent. Après eux, on met toujours l'infinitif sans préposition : 'Je veux manger'."
+   },
+   "contrast": {
+    "ru": "Русский: прямое примыкание инфинитива. Французский: то же самое, но формы глаголов нужно учить наизусть.",
+    "fr": "Russe : infinitif direct. Français : idem, mais les formes sont irrégulières."
+   },
+   "examples": [
+    {
+     "l1": "Я могу помочь.",
+     "l2": "Je peux aider.",
+     "hint": {
+      "ru": "pouvoir + inf",
+      "fr": "pouvoir + inf"
+     }
+    },
+    {
+     "l1": "Мы хотим путешествовать.",
+     "l2": "Nous voulons voyager."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je veux de manger.",
+    "correct": "Je veux manger.",
+    "why": {
+     "ru": "После модальных глаголов предлог 'de' или 'à' не ставится, инфинитив идет напрямую.",
+     "fr": "Après les modaux, on ne met pas de préposition 'de' ou 'à'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Вы должны работать.' (devoir)",
+     "fr": "Traduisez : 'Вы должны работать.' (devoir)"
+    },
+    "solution": "Vous devez travailler.",
+    "accepted": []
+   },
+   "tags": [
+    "modals",
+    "pouvoir",
+    "vouloir",
+    "devoir"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_mdl_002",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 20,
+   "title": {
+    "ru": "il faut: безличная необходимость",
+    "fr": "il faut : la nécessité impersonnelle"
+   },
+   "summary": {
+    "ru": "Для выражения 'нужно' или 'надо' используется безличная конструкция 'il faut'.",
+    "fr": "Pour exprimer 'il faut' ou 'on doit', on utilise la construction impersonnelle 'il faut'."
+   },
+   "explanation": {
+    "ru": "В русском мы говорим 'Мне нужно', 'Надо работать'. Во французском для этого есть отличная фраза 'il faut' (буквально 'это надо'). Она не меняется по лицам. 'Il faut travailler' (Надо работать). Если нужно указать, КОМУ надо, добавляется местоимение в косвенном падеже: 'Il me faut du temps' (Мне нужно время) или конструкция с инфинитивом и 'que' (на более поздних уровнях). На А1 достаточно запомнить 'il faut' + инфинитив.",
+    "fr": "En français, pour dire 'it is necessary', on utilise 'il faut'. Cette expression est impersonnelle et invariable. 'Il faut travailler'. On peut ajouter un pronom COI : 'Il me faut du temps'."
+   },
+   "contrast": {
+    "ru": "Русский: 'нужно', 'надо' + дат. падеж. Французский: il faut + инфинитив или il me faut + сущ.",
+    "fr": "Russe : 'нужно' + datif. Français : il faut + infinitif ou il me faut + nom."
+   },
+   "examples": [
+    {
+     "l1": "Надо спать.",
+     "l2": "Il faut dormir.",
+     "hint": {
+      "ru": "безличное il",
+      "fr": "il impersonnel"
+     }
+    },
+    {
+     "l1": "Мне нужно время.",
+     "l2": "Il me faut du temps."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je faut travailler.",
+    "correct": "Il faut travailler.",
+    "why": {
+     "ru": "Конструкция безличная, подлежащим всегда выступает фиксированное местоимение 'il'.",
+     "fr": "La construction est impersonnelle, le sujet est toujours le pronom fixe 'il'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Надо учить французский.'",
+     "fr": "Traduisez : 'Надо учить французский.'"
+    },
+    "solution": "Il faut apprendre le français.",
+    "accepted": []
+   },
+   "tags": [
+    "il_faut",
+    "necessity",
+    "impersonal"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_qst_001",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 10,
+   "title": {
+    "ru": "Общие вопросы: интонация и est-ce que",
+    "fr": "Questions oui/non : intonation et est-ce que"
+   },
+   "summary": {
+    "ru": "Чтобы задать вопрос, не обязательно менять порядок слов — используйте est-ce que.",
+    "fr": "Pour poser une question, pas besoin de changer l'ordre des mots : utilisez est-ce que."
+   },
+   "explanation": {
+    "ru": "В русском языке вопрос формируется интонацией или частицей 'ли'. Во французском есть три способа. Самый частый в устной речи — просто повысить интонацию в конце: 'Tu parles français ?'. Самый надежный для новичка — добавить 'est-ce que' (это ли) в начало: 'Est-ce que tu parles français ?'. Порядок слов остается прямым. Инверсия (Parles-tu ?) используется в основном на письме.",
+    "fr": "En français, il y a trois façons de poser une question. À l'oral, on monte l'intonation : 'Tu parles français ?'. Pour les débutants, le plus sûr est d'ajouter 'est-ce que' au début : 'Est-ce que tu parles français ?'. L'ordre des mots reste direct."
+   },
+   "contrast": {
+    "ru": "Русский: интонация. Французский: интонация или est-ce que без изменения порядка слов.",
+    "fr": "Russe : intonation. Français : intonation ou est-ce que sans changer l'ordre."
+   },
+   "examples": [
+    {
+     "l1": "Ты говоришь по-английски?",
+     "l2": "Est-ce que tu parles anglais ?",
+     "hint": {
+      "ru": "est-ce que + прямой порядок",
+      "fr": "est-ce que + ordre direct"
+     }
+    },
+    {
+     "l1": "Он любит кофе?",
+     "l2": "Il aime le café ?"
+    }
+   ],
+   "pitfall": {
+    "wrong": "Est-ce que tu parles anglais.",
+    "correct": "Est-ce que tu parles anglais ?",
+    "why": {
+     "ru": "Не забывайте ставить вопросительный знак в конце, даже если использовали est-ce que.",
+     "fr": "N'oubliez pas le point d'interrogation à la fin, même avec est-ce que."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Сделайте вопросом: 'Elle habite à Paris.'",
+     "fr": "Transformez en question : 'Elle habite à Paris.'"
+    },
+    "solution": "Est-ce qu'elle habite à Paris ?",
+    "accepted": [
+     "Elle habite à Paris ?"
+    ]
+   },
+   "tags": [
+    "questions",
+    "est_ce_que",
+    "intonation"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_qst_002",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 20,
+   "title": {
+    "ru": "Специальные вопросы: où, quand, comment",
+    "fr": "Questions avec mot interrogatif : où, quand, comment"
+   },
+   "summary": {
+    "ru": "Вопросительные слова ставятся в начале или в конце, порядок слов зависит от стиля.",
+    "fr": "Les mots interrogatifs se placent au début ou à la fin, l'ordre dépend du style."
+   },
+   "explanation": {
+    "ru": "Специальные вопросы начинаются с вопросительного слова: 'où' (где/куда), 'quand' (когда), 'comment' (как), 'pourquoi' (почему). В разговорной речи вопросительное слово можно оставить в конце: 'Tu vas où ?'. В нейтральной речи оно ставится в начало с 'est-ce que': 'Où est-ce que tu vas ?'. 'Pourquoi' требует ответа с 'parce que'.",
+    "fr": "Les questions ouvertes commencent par un mot interrogatif : 'où', 'quand', 'comment', 'pourquoi'. À l'oral familier, le mot peut rester à la fin : 'Tu vas où ?'. Avec 'est-ce que' : 'Où est-ce que tu vas ?'."
+   },
+   "contrast": {
+    "ru": "Русский: всегда в начале. Французский: в начале (с est-ce que) или в конце (разговорный).",
+    "fr": "Russe : toujours au début. Français : au début ou à la fin (familier)."
+   },
+   "examples": [
+    {
+     "l1": "Где ты живешь?",
+     "l2": "Où est-ce que tu habites ?",
+     "hint": {
+      "ru": "où + est-ce que",
+      "fr": "où + est-ce que"
+     }
+    },
+    {
+     "l1": "Ты делаешь что?",
+     "l2": "Tu fais quoi ?"
+    }
+   ],
+   "pitfall": {
+    "wrong": "Où tu vas ?",
+    "correct": "Où est-ce que tu vas ? / Tu vas où ?",
+    "why": {
+     "ru": "Просто поставить вопросительное слово в начале без инверсии или est-ce que — стилистическая ошибка.",
+     "fr": "Mettre le mot interrogatif au début sans inversion ni est-ce que est une erreur de style."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Когда ты работаешь?'",
+     "fr": "Traduisez : 'Когда ты работаешь?'"
+    },
+    "solution": "Quand est-ce que tu travailles ?",
+    "accepted": [
+     "Tu travailles quand ?"
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_fr_qst_001"
+   ],
+   "tags": [
+    "wh_questions",
+    "ou",
+    "quand",
+    "comment"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_qst_003",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 30,
+   "title": {
+    "ru": "Отрицание: ne ... pas вокруг глагола",
+    "fr": "Négation : ne ... pas autour du verbe"
+   },
+   "summary": {
+    "ru": "Чтобы сделать предложение отрицательным, используйте 'sandwich' из ne и pas.",
+    "fr": "Pour rendre une phrase négative, utilisez le 'sandwich' ne et pas."
+   },
+   "explanation": {
+    "ru": "В русском отрицание выражается частицей 'не' перед глаголом. Во французском отрицание двусоставное: 'ne' (часто сокращается до n' перед гласной) ставится перед глаголом, а 'pas' — после него. 'Je ne parle pas.' В составных временах 'ne ... pas' окружает вспомогательный глагол: 'Je n'ai pas mangé.'",
+    "fr": "En français, la négation se forme avec deux éléments : 'ne' (ou n') devant le verbe, et 'pas' après. 'Je ne parle pas.' Aux temps composés, 'ne ... pas' encadre l'auxiliaire : 'Je n'ai pas mangé'."
+   },
+   "contrast": {
+    "ru": "Русский: 'не' + глагол. Французский: ne + глагол + pas.",
+    "fr": "Russe : 'не' + verbe. Français : ne + verbe + pas."
+   },
+   "examples": [
+    {
+     "l1": "Я не понимаю.",
+     "l2": "Je ne comprends pas.",
+     "hint": {
+      "ru": "ne + verbe + pas",
+      "fr": "ne + verbe + pas"
+     }
+    },
+    {
+     "l1": "У меня нет машины.",
+     "l2": "Je n'ai pas de voiture.",
+     "hint": {
+      "ru": "n' перед гласной",
+      "fr": "n' devant voyelle"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je pas parle.",
+    "correct": "Je ne parle pas.",
+    "why": {
+     "ru": "Забывать первую часть 'ne' — грубая ошибка, хотя в устной речи французы иногда её опускают.",
+     "fr": "Oublier le 'ne' est une erreur grammaticale, même si on l'omet à l'oral familier."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Сделайте отрицательным: 'Il regarde la télé.'",
+     "fr": "Mettez à la forme négative : 'Il regarde la télé.'"
+    },
+    "solution": "Il ne regarde pas la télé.",
+    "accepted": []
+   },
+   "tags": [
+    "negation",
+    "ne_pas",
+    "grammar"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_nou_001",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 10,
+   "title": {
+    "ru": "Определенные и неопределенные артикли",
+    "fr": "Articles définis et indéfinis"
+   },
+   "summary": {
+    "ru": "Во французском перед существительным почти всегда нужен артикль.",
+    "fr": "En français, un article est presque toujours nécessaire devant un nom."
+   },
+   "explanation": {
+    "ru": "В русском языке артиклей нет ('Я вижу собаку'). Во французском существительное не может стоять одно. Если предмет конкретный и известный, используется определенный артикль: le (м.р.), la (ж.р.), les (мн.ч.). Если предмет упоминается впервые или является одним из многих — неопределенный: un, une, des. 'J'ai un chien. Le chien est grand.'",
+    "fr": "Le français exige un article devant le nom. Défini (le, la, les) pour le spécifique. Indéfini (un, une, des) pour le non-spécifique ou nouveau. 'J'ai un chien. Le chien est grand'."
+   },
+   "contrast": {
+    "ru": "Русский: артиклей нет. Французский: обязательный выбор между le/la/les и un/une/des.",
+    "fr": "Russe : pas d'articles. Français : choix obligatoire entre définis et indéfinis."
+   },
+   "examples": [
+    {
+     "l1": "Я читаю книгу.",
+     "l2": "Je lis un livre.",
+     "hint": {
+      "ru": "какую-то, одну",
+      "fr": "non-spécifique"
+     }
+    },
+    {
+     "l1": "Солнце светит.",
+     "l2": "Le soleil brille.",
+     "hint": {
+      "ru": "уникальный объект",
+      "fr": "objet unique"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "J'aime chien.",
+    "correct": "J'aime les chiens.",
+    "why": {
+     "ru": "После глаголов предпочтения (aimer, détester) всегда используется определенный артикль во мн. числе.",
+     "fr": "Après les verbes de préférence, on utilise toujours l'article défini au pluriel."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'У меня есть брат.'",
+     "fr": "Traduisez : 'У меня есть брат.'"
+    },
+    "solution": "J'ai un frère.",
+    "accepted": []
+   },
+   "tags": [
+    "articles",
+    "definite",
+    "indefinite"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_nou_002",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 20,
+   "title": {
+    "ru": "Род существительных: мужской и женский",
+    "fr": "Genre des noms : masculin et féminin"
+   },
+   "summary": {
+    "ru": "У каждого существительного есть род, который нужно учить вместе со словом.",
+    "fr": "Chaque nom a un genre qu'il faut apprendre avec le mot."
+   },
+   "explanation": {
+    "ru": "В русском языке род часто угадывается по окончанию. Во французском нет среднего рода, только мужской и женский. Окончание не всегда помогает: 'la table' (женский), 'le livre' (мужской). Род существительного диктует форму артикля, прилагательных и местоимений. Учите слова сразу с артиклем: не просто 'voiture', а 'une voiture'.",
+    "fr": "Le français n'a pas de genre neutre, seulement masculin et féminin. La terminaison n'aide pas toujours. Le genre dicte la forme de l'article et des adjectifs. Apprenez les mots avec leur article : 'une voiture'."
+   },
+   "contrast": {
+    "ru": "Русский: 3 рода, часто ясны по окончанию. Французский: 2 рода, нужно запоминать с артиклем.",
+    "fr": "Russe : 3 genres. Français : 2 genres, à mémoriser avec l'article."
+   },
+   "examples": [
+    {
+     "l1": "стол (м.р.)",
+     "l2": "la table (ж.р.)",
+     "hint": {
+      "ru": "род не совпадает",
+      "fr": "genre différent"
+     }
+    },
+    {
+     "l1": "проблема (ж.р.)",
+     "l2": "le problème (м.р.)"
+    }
+   ],
+   "pitfall": {
+    "wrong": "le table",
+    "correct": "la table",
+    "why": {
+     "ru": "Слово 'table' женского рода, несмотря на то, что в русском 'стол' мужского.",
+     "fr": "Le mot 'table' est féminin, même si 'стол' est masculin en russe."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Какой артикль нужен для 'maison'?",
+     "fr": "Quel article pour 'maison' ?"
+    },
+    "solution": "la",
+    "accepted": [
+     "une"
+    ]
+   },
+   "tags": [
+    "gender",
+    "masculine",
+    "feminine"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_nou_003",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 30,
+   "title": {
+    "ru": "Множественное число существительных: -s",
+    "fr": "Pluriel des noms : -s"
+   },
+   "summary": {
+    "ru": "Большинство существительных получают на конце немую букву 's'.",
+    "fr": "La plupart des noms prennent un 's' muet à la fin."
+   },
+   "explanation": {
+    "ru": "Чтобы образовать множественное число во французском, к существительному обычно добавляется 's': 'un livre' -> 'des livres'. Эта 's' не читается! На слух множественное число распознается только по артиклю (des, les) или согласованным прилагательным. Исключения: слова на -au, -eau, -eu получают 'x' (un cadeau -> des cadeaux), а на -al меняются на -aux (un journal -> des journaux).",
+    "fr": "Pour former le pluriel, on ajoute généralement un 's' qui ne se prononce pas. Le pluriel s'entend grâce à l'article (des, les). Exceptions : -au, -eau, -eu prennent 'x', et -al devient -aux."
+   },
+   "contrast": {
+    "ru": "Русский: окончания меняются и слышны (-ы, -и). Французский: добавляется немое -s, слышен только артикль.",
+    "fr": "Russe : terminaisons audibles. Français : -s muet, seul l'article change à l'oral."
+   },
+   "examples": [
+    {
+     "l1": "коты",
+     "l2": "les chats",
+     "hint": {
+      "ru": "немое s",
+      "fr": "s muet"
+     }
+    },
+    {
+     "l1": "журналы",
+     "l2": "les journaux",
+     "hint": {
+      "ru": "-al -> -aux",
+      "fr": "-al -> -aux"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "des chevals",
+    "correct": "des chevaux",
+    "why": {
+     "ru": "'cheval' - исключение, во множественном числе '-al' меняется на '-aux'.",
+     "fr": "'cheval' est une exception, au pluriel '-al' devient '-aux'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите во мн.ч.: 'le gâteau' (торт)",
+     "fr": "Mettez au pluriel : 'le gâteau'"
+    },
+    "solution": "les gâteaux",
+    "accepted": [
+     "des gâteaux"
+    ]
+   },
+   "tags": [
+    "plural",
+    "nouns",
+    "orthography"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_art_001",
+   "level": "A1",
+   "category": "articles_specific",
+   "order": 10,
+   "title": {
+    "ru": "Партитивные артикли: du, de la, des",
+    "fr": "Articles partitifs : du, de la, des"
+   },
+   "summary": {
+    "ru": "Для неисчисляемых понятий (еда, жидкости) используется специальный артикль 'немного'.",
+    "fr": "Pour les indénombrables (nourriture, liquides), on utilise l'article partitif."
+   },
+   "explanation": {
+    "ru": "В русском мы говорим 'Я ем хлеб', 'Я пью воду', не используя никаких слов. Во французском нельзя оставить неисчисляемое существительное без определителя. Нужен партитивный артикль, который означает 'некоторое количество': du (м.р.), de la (ж.р.), des (мн.ч.). 'Je mange du pain', 'Je bois de l'eau' (перед гласной).",
+    "fr": "En français, on ne peut pas laisser un nom indénombrable sans déterminant. Il faut l'article partitif pour exprimer une quantité indéterminée : du, de la, des, de l'. 'Je mange du pain', 'Je bois de l'eau'."
+   },
+   "contrast": {
+    "ru": "Русский: нулевой артикль. Французский: обязательный du / de la / de l'.",
+    "fr": "Russe : pas d'article. Français : du / de la / de l' obligatoire."
+   },
+   "examples": [
+    {
+     "l1": "Я покупаю мясо.",
+     "l2": "J'achète de la viande.",
+     "hint": {
+      "ru": "de la (ж.р.)",
+      "fr": "de la (fém.)"
+     }
+    },
+    {
+     "l1": "Он ест сыр.",
+     "l2": "Il mange du fromage."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je mange fromage.",
+    "correct": "Je mange du fromage.",
+    "why": {
+     "ru": "Исчисляемое или нет, существительное во французском требует артикля. Для сыра нужен 'du'.",
+     "fr": "Tout nom exige un déterminant. Pour le fromage, il faut 'du'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Я пью молоко.'",
+     "fr": "Traduisez : 'Я пью молоко.'"
+    },
+    "solution": "Je bois du lait.",
+    "accepted": []
+   },
+   "tags": [
+    "partitive",
+    "uncountable",
+    "articles"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_det_001",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 10,
+   "title": {
+    "ru": "beaucoup de, un peu de: количество",
+    "fr": "beaucoup de, un peu de : quantités"
+   },
+   "summary": {
+    "ru": "После наречий количества всегда ставится предлог 'de', а не артикль.",
+    "fr": "Après les adverbes de quantité, on met toujours la préposition 'de', pas d'article."
+   },
+   "explanation": {
+    "ru": "Когда вы используете слова, обозначающие количество ('beaucoup' - много, 'un peu' - немного, 'trop' - слишком), артикль исчезает и заменяется на предлог 'de' (или d'). 'Beaucoup de livres' (много книг), 'un peu d'eau' (немного воды). Это жесткое правило: никаких 'du', 'de la' после наречий количества.",
+    "fr": "Quand on utilise des adverbes de quantité (beaucoup, un peu, trop), l'article disparaît et est remplacé par la préposition 'de' (ou d'). 'Beaucoup de livres', 'un peu d'eau'. C'est une règle stricte."
+   },
+   "contrast": {
+    "ru": "Русский: родительный падеж. Французский: наречие + de + существительное.",
+    "fr": "Russe : génitif. Français : adverbe + de + nom."
+   },
+   "examples": [
+    {
+     "l1": "Много друзей.",
+     "l2": "Beaucoup d'amis.",
+     "hint": {
+      "ru": "d' перед гласной",
+      "fr": "d' devant voyelle"
+     }
+    },
+    {
+     "l1": "Немного сахара.",
+     "l2": "Un peu de sucre."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Beaucoup des amis.",
+    "correct": "Beaucoup d'amis.",
+    "why": {
+     "ru": "После 'beaucoup' артикль 'les' не сливается в 'des', остается просто 'de' (d').",
+     "fr": "Après 'beaucoup', l'article 'les' ne se contracte pas en 'des', on garde 'de'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Много воды.'",
+     "fr": "Traduisez : 'Много воды.'"
+    },
+    "solution": "Beaucoup d'eau.",
+    "accepted": []
+   },
+   "tags": [
+    "quantifiers",
+    "beaucoup",
+    "de"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_pro_001",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 10,
+   "title": {
+    "ru": "Личные местоимения: tu и vous",
+    "fr": "Pronoms sujets : tu et vous"
+   },
+   "summary": {
+    "ru": "Как и в русском, французский различает 'ты' и вежливое 'Вы'.",
+    "fr": "Comme en russe, le français distingue le 'tu' familier et le 'vous' de politesse."
+   },
+   "explanation": {
+    "ru": "Местоимение 'tu' используется с друзьями, семьей и детьми. 'Vous' — это вежливая форма к одному человеку (как русское 'Вы') и одновременно множественное число ко всем ('вы'). Ошибиться с выбором легко: французы строже относятся к переходу на 'tu', чем русские. Начинайте с 'vous', пока собеседник сам не предложит 'tu' (tutoyer).",
+    "fr": "'Tu' s'utilise avec les amis et la famille. 'Vous' est la forme de politesse pour une personne et le pluriel pour plusieurs. Les Français sont plus stricts sur le tutoiement que les Russes."
+   },
+   "contrast": {
+    "ru": "Русский: ты / Вы. Французский: tu / vous (с теми же социальными правилами).",
+    "fr": "Russe : ты / Вы. Français : tu / vous (mêmes règles sociales)."
+   },
+   "examples": [
+    {
+     "l1": "Как тебя зовут?",
+     "l2": "Comment tu t'appelles ?"
+    },
+    {
+     "l1": "Как Вас зовут?",
+     "l2": "Comment vous appelez-vous ?",
+     "hint": {
+      "ru": "вежливая форма",
+      "fr": "forme de politesse"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Tu avez un stylo ?",
+    "correct": "Vous avez un stylo ?",
+    "why": {
+     "ru": "С незнакомым взрослым человеком использование 'tu' может показаться грубым.",
+     "fr": "Utiliser 'tu' avec un adulte inconnu peut paraître impoli."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Выберите местоимение к продавцу в магазине: '___ avez du pain?'",
+     "fr": "Choisissez le pronom pour un vendeur : '___ avez du pain?'"
+    },
+    "solution": "Vous",
+    "accepted": []
+   },
+   "tags": [
+    "pronouns",
+    "tu_vous",
+    "politeness"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_pro_002",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 20,
+   "title": {
+    "ru": "Притяжательные прилагательные: mon, ma, mes",
+    "fr": "Adjectifs possessifs : mon, ma, mes"
+   },
+   "summary": {
+    "ru": "Форма зависит от рода и числа ПРИНАДЛЕЖАЩЕЙ вещи, а не владельца.",
+    "fr": "La forme dépend du genre et du nombre de l'objet possédé, pas du possesseur."
+   },
+   "explanation": {
+    "ru": "В русском мы говорим 'мой стол', 'моя книга' (форма зависит и от вещи, и от хозяина). Во французском притяжательное прилагательное согласуется ТОЛЬКО с вещью. 'Mon' (м.р.), 'ma' (ж.р.), 'mes' (мн.ч.). И мужчина, и женщина скажут 'ma voiture' (моя машина), потому что машина женского рода. Исключение: перед гласной всегда ставится 'mon' (mon amie).",
+    "fr": "L'adjectif possessif s'accorde avec l'objet possédé, pas avec le possesseur. 'Mon' (masc.), 'ma' (fém.), 'mes' (plur.). Devant une voyelle, on utilise toujours 'mon' pour la liaison."
+   },
+   "contrast": {
+    "ru": "Русский: зависит от хозяина и вещи. Французский: зависит только от вещи (и начинается с гласной).",
+    "fr": "Russe : dépend du possesseur et de l'objet. Français : dépend de l'objet (et voyelle)."
+   },
+   "examples": [
+    {
+     "l1": "Мой брат и моя сестра.",
+     "l2": "Mon frère et ma sœur."
+    },
+    {
+     "l1": "Моя школа (ж.р., но гласная).",
+     "l2": "Mon école.",
+     "hint": {
+      "ru": "mon перед гласной",
+      "fr": "mon devant voyelle"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ma école.",
+    "correct": "Mon école.",
+    "why": {
+     "ru": "Ради благозвучия перед женским родом, начинающимся с гласной, используется мужская форма 'mon'.",
+     "fr": "Pour l'euphonie devant un nom féminin commençant par une voyelle, on utilise 'mon'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Мои друзья.'",
+     "fr": "Traduisez : 'Мои друзья.'"
+    },
+    "solution": "Mes amis.",
+    "accepted": []
+   },
+   "tags": [
+    "possessives",
+    "mon_ma_mes",
+    "agreement"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_pro_003",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 30,
+   "title": {
+    "ru": "Ударные местоимения: moi, toi, lui, elle",
+    "fr": "Pronoms toniques : moi, toi, lui, elle"
+   },
+   "summary": {
+    "ru": "Используются после предлогов и для кратких ответов без глагола.",
+    "fr": "Utilisés après les prépositions et pour les réponses courtes sans verbe."
+   },
+   "explanation": {
+    "ru": "Во французском есть особые ударные местоимения: moi (я), toi (ты), lui (он), elle (она), nous, vous, eux, elles. Они обязательны после предлогов: 'avec moi' (со мной), 'pour toi' (для тебя). А также в кратких ответах: 'Qui veut du café ? - Moi !' (Кто хочет кофе? - Я!). В русском мы используем обычные личные местоимения.",
+    "fr": "Les pronoms toniques (moi, toi, lui, elle, nous, vous, eux, elles) sont obligatoires après les prépositions : 'avec moi'. Et dans les réponses courtes : 'Qui veut du café ? - Moi !'."
+   },
+   "contrast": {
+    "ru": "Русский: обычные местоимения (я, ты). Французский: специальные формы (moi, toi).",
+    "fr": "Russe : pronoms normaux. Français : formes spéciales toniques."
+   },
+   "examples": [
+    {
+     "l1": "Я живу с ним.",
+     "l2": "J'habite avec lui.",
+     "hint": {
+      "ru": "avec + tonique",
+      "fr": "avec + tonique"
+     }
+    },
+    {
+     "l1": "Кто это сделал? - Она.",
+     "l2": "Qui a fait ça ? - Elle."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je vais au cinéma avec je.",
+    "correct": "Je vais au cinéma avec moi.",
+    "why": {
+     "ru": "После предлога 'avec' подлежащее 'je' использовать нельзя, нужно 'moi'.",
+     "fr": "Après la préposition 'avec', on ne peut pas utiliser le sujet 'je', il faut 'moi'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Этот подарок для тебя.'",
+     "fr": "Traduisez : 'Этот подарок pour toi.'"
+    },
+    "solution": "Ce cadeau est pour toi.",
+    "accepted": []
+   },
+   "tags": [
+    "pronouns",
+    "tonic",
+    "prepositions"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_adj_001",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 10,
+   "title": {
+    "ru": "Согласование прилагательных: род и число",
+    "fr": "Accord des adjectifs : genre et nombre"
+   },
+   "summary": {
+    "ru": "Прилагательное всегда подстраивается под существительное, обычно прибавляя 'e' и 's'.",
+    "fr": "L'adjectif s'accorde toujours avec le nom, en ajoutant généralement 'e' et 's'."
+   },
+   "explanation": {
+    "ru": "Во французском языке прилагательное должно совпадать с существительным в роде и числе. Базовое правило: к мужскому роду прибавляем 'e' для женского ('grand' -> 'grande'), и 's' для множественного числа ('grands', 'grandes'). В русском согласование очень сложное (по падежам), во французском оно проще (нет падежей), но требует внимания к немым буквам на конце.",
+    "fr": "L'adjectif s'accorde en genre et en nombre avec le nom. Règle de base : on ajoute 'e' au féminin et 's' au pluriel. L'accord est plus simple qu'en russe (pas de cas), mais demande de l'attention aux lettres muettes."
+   },
+   "contrast": {
+    "ru": "Русский: окончание по падежу и роду. Французский: только по роду и числу (обычно e и s).",
+    "fr": "Russe : accord en cas et genre. Français : accord en genre et nombre (e et s)."
+   },
+   "examples": [
+    {
+     "l1": "красивый дом / красивая женщина",
+     "l2": "un beau maison / une belle femme",
+     "hint": {
+      "ru": "исключения существуют",
+      "fr": "il existe des exceptions"
+     }
+    },
+    {
+     "l1": "зеленое яблоко / зеленые яблоки",
+     "l2": "une pomme verte / des pommes vertes",
+     "hint": {
+      "ru": "+e и +s",
+      "fr": "+e et +s"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "une voiture vert.",
+    "correct": "une voiture verte.",
+    "why": {
+     "ru": "'voiture' женского рода, поэтому прилагательное должно получить 'e'.",
+     "fr": "'voiture' est féminin, l'adjectif doit prendre un 'e'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Согласуйте: 'un chat (noir)' во множественном числе.",
+     "fr": "Accordez : 'un chat (noir)' au pluriel."
+    },
+    "solution": "des chats noirs",
+    "accepted": [
+     "les chats noirs"
+    ]
+   },
+   "tags": [
+    "adjectives",
+    "agreement",
+    "feminine",
+    "plural"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_adj_002",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 20,
+   "title": {
+    "ru": "Степени сравнения: plus ... que",
+    "fr": "Comparaison : plus ... que"
+   },
+   "summary": {
+    "ru": "Для сравнения используйте 'plus' (более) и союз 'que' (чем).",
+    "fr": "Pour comparer, utilisez 'plus' et la conjonction 'que'."
+   },
+   "explanation": {
+    "ru": "Чтобы сказать 'больше чем', 'лучше чем', французы используют конструкцию 'plus ... que' или 'moins ... que' (меньше чем). 'Il est plus grand que moi.' В русском языке используется союз 'чем', а суффикс '-ее' или слово 'более'. Во французском 'plus' не меняется. Для превосходной степени добавляется артикль: 'le plus grand' (самый большой).",
+    "fr": "Pour dire 'plus grand que', on utilise 'plus ... que' ou 'moins ... que'. Le mot 'plus' est invariable. Pour le superlatif, on ajoute l'article : 'le plus grand'."
+   },
+   "contrast": {
+    "ru": "Русский: -ее / более + чем. Французский: plus / moins + adj + que.",
+    "fr": "Russe : -ее / plus + que. Français : plus / moins + adj + que."
+   },
+   "examples": [
+    {
+     "l1": "Париж больше Берна.",
+     "l2": "Paris est plus grand que Berne."
+    },
+    {
+     "l1": "Эта книга самая интересная.",
+     "l2": "Ce livre est le plus intéressant.",
+     "hint": {
+      "ru": "le + plus",
+      "fr": "le + plus"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Paris est plus grand de Berne.",
+    "correct": "Paris est plus grand que Berne.",
+    "why": {
+     "ru": "Союз 'чем' переводится как 'que', а не предлог 'de'.",
+     "fr": "La conjonction 'que' se traduit par 'que', pas par la préposition 'de'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Я моложе тебя.'",
+     "fr": "Traduisez : 'Я моложе тебя.'"
+    },
+    "solution": "Je suis plus jeune que toi.",
+    "accepted": []
+   },
+   "tags": [
+    "comparison",
+    "plus_que",
+    "superlative"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_adj_003",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 30,
+   "title": {
+    "ru": "Наречия на -ment",
+    "fr": "Adverbes en -ment"
+   },
+   "summary": {
+    "ru": "Многие наречия образуются от женского рода прилагательного с суффиксом -ment.",
+    "fr": "Beaucoup d'adverbes se forment à partir du féminin de l'adjectif avec le suffixe -ment."
+   },
+   "explanation": {
+    "ru": "Чтобы сделать из прилагательного наречие, нужно взять его форму женского рода и прибавить '-ment'. 'Heureux' -> 'heureuse' -> 'heureusement' (счастливо). 'Rapide' -> 'rapide' -> 'rapidement' (быстро). В русском наречия часто оканчиваются на '-о' или '-ски'. Во французском '-ment' аналогично английскому '-ly'.",
+    "fr": "Pour former un adverbe, on prend le féminin de l'adjectif et on ajoute '-ment'. 'Heureuse' -> 'heureusement'. C'est l'équivalent du '-ly' anglais ou du '-о' russe."
+   },
+   "contrast": {
+    "ru": "Русский: суффиксы -о, -ски. Французский: суффикс -ment от женской формы.",
+    "fr": "Russe : suffixes -o, -ski. Français : suffixe -ment du féminin."
+   },
+   "examples": [
+    {
+     "l1": "Она поет красиво.",
+     "l2": "Elle chante magnifiquement."
+    },
+    {
+     "l1": "Он говорит медленно.",
+     "l2": "Il parle lentement.",
+     "hint": {
+      "ru": "lent + e + ment",
+      "fr": "lent + e + ment"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Il parle heureuxment.",
+    "correct": "Il parle heureusement.",
+    "why": {
+     "ru": "Нужно сначала образовать женский род ('heureuse'), а потом добавить 'ment'.",
+     "fr": "Il faut d'abord former le féminin ('heureuse'), puis ajouter 'ment'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Образуйте наречие от 'franc' (искренний).",
+     "fr": "Formez l'adverbe de 'franc'."
+    },
+    "solution": "franchement",
+    "accepted": []
+   },
+   "tags": [
+    "adverbs",
+    "ment",
+    "formation"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_prp_001",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 10,
+   "title": {
+    "ru": "Предлоги места: à, en, chez",
+    "fr": "Prépositions de lieu : à, en, chez"
+   },
+   "summary": {
+    "ru": "Разные предлоги используются для городов, стран и домов.",
+    "fr": "Différentes prépositions sont utilisées pour les villes, les pays et les maisons."
+   },
+   "explanation": {
+    "ru": "В русском мы говорим 'в Москве', 'во Франции', 'у врача'. Французский использует разные предлоги: 'à' для городов ('à Moscou'), 'en' для стран женского рода ('en France') и континентов, и уникальный предлог 'chez' для обозначения 'у кого-то' или 'в заведении' ('chez le médecin', 'chez moi').",
+    "fr": "Le français utilise 'à' pour les villes ('à Moscou'), 'en' pour les pays féminins ('en France') et 'chez' pour indiquer 'au domicile/chez quelqu'un' ('chez le médecin', 'chez moi')."
+   },
+   "contrast": {
+    "ru": "Русский: в/на + предложный падеж. Французский: à, en, selon la destination et le genre.",
+    "fr": "Russe : dans + prépositionnel. Français : à, en, selon la destination."
+   },
+   "examples": [
+    {
+     "l1": "Я живу в Берлине.",
+     "l2": "J'habite à Berlin."
+    },
+    {
+     "l1": "Я иду к врачу.",
+     "l2": "Je vais chez le médecin.",
+     "hint": {
+      "ru": "chez для специалистов",
+      "fr": "chez pour les professionnels"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je vais à médecin.",
+    "correct": "Je vais chez le médecin.",
+    "why": {
+     "ru": "'à' означает направление к точке. Для обозначения 'у кого-то' нужен 'chez'.",
+     "fr": "'à' indique une direction. Pour 'chez quelqu'un', il faut 'chez'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Я у себя дома.'",
+     "fr": "Traduisez : 'Я у себя дома.'"
+    },
+    "solution": "Je suis chez moi.",
+    "accepted": []
+   },
+   "tags": [
+    "prepositions",
+    "place",
+    "chez"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_prp_002",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 20,
+   "title": {
+    "ru": "Предлоги со странами: en, au, aux",
+    "fr": "Prépositions avec les pays : en, au, aux"
+   },
+   "summary": {
+    "ru": "Выбор предлога зависит от рода страны и ее начальной буквы.",
+    "fr": "Le choix de la préposition dépend du genre du pays et de sa lettre initiale."
+   },
+   "explanation": {
+    "ru": "С большинством стран женского рода (заканчиваются на -e) и континентов используется 'en': en Russie, en Allemagne. С странами мужского рода используется 'au': au Japon, au Canada. Во множественном числе всегда 'aux': aux États-Unis, aux Pays-Bas. Для городов всегда 'à'. Запоминание рода стран — важный шаг для А1.",
+    "fr": "Avec les pays féminins, on utilise 'en' : en Russie. Avec les pays masculins, 'au' : au Japon. Au pluriel, toujours 'aux' : aux États-Unis. Pour les villes, toujours 'à'."
+   },
+   "contrast": {
+    "ru": "Русский: всегда 'в' + предложный падеж. Французский: en / au / aux.",
+    "fr": "Russe : toujours 'в'. Français : en / au / aux."
+   },
+   "examples": [
+    {
+     "l1": "Я еду в Швейцарию.",
+     "l2": "Je vais en Suisse.",
+     "hint": {
+      "ru": "ж.р. (la Suisse)",
+      "fr": "fém. (la Suisse)"
+     }
+    },
+    {
+     "l1": "Мы живем в США.",
+     "l2": "Nous habitons aux États-Unis.",
+     "hint": {
+      "ru": "мн.ч.",
+      "fr": "pluriel"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je vais au Mexique.",
+    "correct": "Je vais au Mexique.",
+    "why": {
+     "ru": "Осторожно! 'Mexique' — мужского рода (le Mexique), несмотря на окончание 'e', поэтому 'au'.",
+     "fr": "Attention ! 'Mexique' est masculin (le Mexique), donc on dit 'au Mexique'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Я живу во Франции.'",
+     "fr": "Traduisez : 'Я живу во Франции.'"
+    },
+    "solution": "J'habite en France.",
+    "accepted": []
+   },
+   "tags": [
+    "prepositions",
+    "countries",
+    "au_en_aux"
+   ]
+  },
+  {
+   "id": "gr_a1_fr_prp_003",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 30,
+   "title": {
+    "ru": "Предлоги времени: à, en, le",
+    "fr": "Prépositions de temps : à, en, le"
+   },
+   "summary": {
+    "ru": "Часы требуют 'à', месяцы и годы — 'en', дни недели — определенный артикль.",
+    "fr": "Les heures demandent 'à', les mois et années 'en', les jours de la semaine l'article défini."
+   },
+   "explanation": {
+    "ru": "Чтобы указать точное время (часы), используйте 'à': 'à 8 heures'. Для месяцев, времен года и годов нужен 'en': 'en mai', 'en hiver', 'en 2026'. Для дней недели во французском не нужен предлог 'в', вместо этого используется определенный артикль 'le' (для регулярных действий) или вообще ничего (для конкретного дня): 'Je travaille le lundi' (Я работаю по понедельникам).",
+    "fr": "Pour l'heure, on utilise 'à' : 'à 8 heures'. Pour les mois et les années, 'en' : 'en mai', 'en 2026'. Pour les jours de la semaine, on utilise l'article défini 'le' pour la régularité : 'Je travaille le lundi'."
+   },
+   "contrast": {
+    "ru": "Русский: 'в' + винительный. Французский: à, en, le без предлога 'dans'.",
+    "fr": "Russe : 'в'. Français : à, en, le."
+   },
+   "examples": [
+    {
+     "l1": "Я встаю в 7 часов.",
+     "l2": "Je me lève à 7 heures."
+    },
+    {
+     "l1": "Я родился в 1990 году.",
+     "l2": "Je suis né en 1990.",
+     "hint": {
+      "ru": "en + год",
+      "fr": "en + année"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Je travaille sur lundi.",
+    "correct": "Je travaille le lundi.",
+    "why": {
+     "ru": "С днями недели предлоги не используются, ставится артикль 'le'.",
+     "fr": "Avec les jours de la semaine, on n'utilise pas de préposition, mais l'article 'le'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Мы встречаемся в среду.' (в эту среду)",
+     "fr": "Traduisez : 'Мы встречаемся в среду.' (ce mercredi)"
+    },
+    "solution": "Nous nous rencontrons mercredi.",
+    "accepted": [
+     "On se voit mercredi."
+    ]
+   },
+   "tags": [
+    "prepositions",
+    "time",
+    "a_en_le"
+   ]
+  }
+ ]
+}

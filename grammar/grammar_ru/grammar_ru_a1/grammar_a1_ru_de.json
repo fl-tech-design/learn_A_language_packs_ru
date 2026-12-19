@@ -1,0 +1,1949 @@
+{
+ "schema_version": "2.0.0",
+ "content_version": "0.1.0",
+ "generated": "2026-12-19",
+ "framework": "CEFR",
+ "direction": {
+  "l1": "ru",
+  "l2": "de"
+ },
+ "ui_languages": [
+  "ru"
+ ],
+ "l1_variant": "ru-RU",
+ "l2_variant": "de-DE",
+ "content_status": "draft",
+ "review": {
+  "status": "draft",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "sources": [
+   "CEFR A1 descriptors",
+   "Goethe-Zertifikat A1",
+   "telc Deutsch A1",
+   "ÖSD Zertifikat A1"
+  ]
+ },
+ "field_docs": {
+  "id": "stabil, eindeutig, nie wiederverwenden. Empfehlung: L2-Präfix, z. B. gr_a1_de_syn_001",
+  "level": "CEFR-Stufe, z. B. A1",
+  "category": "ID einer Kategorie aus categories",
+  "order": "Sortierung innerhalb der Kategorie, in 10er-Schritten",
+  "title": "UI-Titel, keyed by ui_languages",
+  "summary": "Ein Satz für die Listenansicht, keyed by ui_languages",
+  "explanation": "Ausführliche Erklärung, keyed by ui_languages",
+  "contrast": "Kernunterschied L1 - L2, keyed by ui_languages",
+  "examples": "Liste aus {l1, l2, hint?}; hint keyed by ui_languages",
+  "pitfall": "{wrong, correct, why}; wrong/correct in L2, why keyed by ui_languages",
+  "quick_check": "{task (ui_languages), solution (L2), accepted (L2, optional)}",
+  "prerequisites": "optional, IDs von Blöcken, die vorher gelesen sein sollten",
+  "exam_focus": "optional, Prüfungshinweis, keyed by ui_languages",
+  "tags": "freie Schlagworte für Filter/Suche"
+ },
+ "levels": [
+  "A1"
+ ],
+ "levels_info": [
+  {
+   "level": "A1",
+   "title": {
+    "ru": "Первые шаги",
+    "de": "Erste Schritte"
+   },
+   "can_do": {
+    "ru": "Понимать и составлять простые предложения о себе и повседневной жизни.",
+    "de": "Einfache Sätze über sich und den Alltag bilden und verstehen."
+   },
+   "exams": [
+    "Goethe-Zertifikat A1",
+    "telc Deutsch A1",
+    "ÖSD Zertifikat A1"
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "id": "sentence_structure",
+   "order": 1,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "ru": "Структура предложения и порядок слов",
+    "de": "Satzbau und Wortstellung"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "conjunctions",
+   "order": 2,
+   "scope": "shared",
+   "parent": "sentence_structure",
+   "title": {
+    "ru": "Союзы",
+    "de": "Konjunktionen"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "verbs_tenses",
+   "order": 3,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "ru": "Глаголы и времена",
+    "de": "Verben und Zeiten"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "be_and_have",
+   "order": 4,
+   "scope": "de",
+   "parent": "verbs_tenses",
+   "title": {
+    "ru": "Глаголы sein и haben",
+    "de": "sein und haben"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "modal_verbs",
+   "order": 5,
+   "scope": "de",
+   "parent": "verbs_tenses",
+   "title": {
+    "ru": "Модальные глаголы",
+    "de": "Modalverben"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "questions_negation",
+   "order": 6,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "ru": "Вопросы и отрицание",
+    "de": "Fragen und Verneinung"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "nouns_articles",
+   "order": 7,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "ru": "Существительные и артикли",
+    "de": "Nomen und Artikel"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "determiners_quantifiers",
+   "order": 8,
+   "scope": "shared",
+   "parent": "nouns_articles",
+   "title": {
+    "ru": "Определители и количественные слова",
+    "de": "Begleiter und Mengenwörter"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "pronouns",
+   "order": 9,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "ru": "Местоимения",
+    "de": "Pronomen"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "adjectives_adverbs",
+   "order": 10,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "ru": "Прилагательные, наречия, степени сравнения",
+    "de": "Adjektive, Adverbien, Steigerung"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "prepositions",
+   "order": 11,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "ru": "Предлоги",
+    "de": "Präpositionen"
+   },
+   "levels": [
+    "A1"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "id": "gr_a1_de_syn_001",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 10,
+   "title": {
+    "ru": "Порядок слов: глагол всегда на втором месте",
+    "de": "Wortstellung: Verb immer an zweiter Stelle"
+   },
+   "summary": {
+    "ru": "В немецком утверждении глагол строго на второй позиции, подлежащее может смещаться.",
+    "de": "Im deutschen Aussagesatz steht das finite Verb streng an zweiter Position, das Subjekt kann wandern."
+   },
+   "explanation": {
+    "ru": "В русском языке порядок слов свободный и зависит от того, какую информацию вы хотите подчеркнуть. В немецком языке глагол в личной форме всегда занимает строго вторую позицию в главном предложении. На первом месте может стоять подлежащее, время или место. Если на первое место ставится не подлежащее, то подлежащее и глагол меняются местами.",
+    "de": "Im Russischen ist die Wortstellung frei und richtet sich nach der Betonung. Im Deutschen steht das finite Verb in einem Hauptsatz immer streng an zweiter Position. An erster Stelle kann das Subjekt, eine Zeit- oder Ortsangabe stehen. Steht etwas anderes als das Subjekt an erster Stelle, tauschen Subjekt und Verb den Platz."
+   },
+   "contrast": {
+    "ru": "Русский: свободный порядок слов. Немецкий: глагол всегда на втором месте, подлежащее смещается назад при инверсии.",
+    "de": "Russisch: freie Wortstellung. Deutsch: Verb immer an zweiter Stelle, Subjekt rutscht bei Inversion dahinter."
+   },
+   "examples": [
+    {
+     "l1": "Я читаю книгу.",
+     "l2": "Ich lese ein Buch."
+    },
+    {
+     "l1": "Сегодня я читаю книгу.",
+     "l2": "Heute lese ich ein Buch.",
+     "hint": {
+      "ru": "инверсия: глагол перед подлежащим",
+      "de": "Inversion: Verb vor dem Subjekt"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Heute ich lese ein Buch.",
+    "correct": "Heute lese ich ein Buch.",
+    "why": {
+     "ru": "Глагол всегда должен быть на втором месте. Если предложение начинается не с подлежащего, подлежащее уходит на третье место.",
+     "de": "Das Verb muss immer an zweiter Stelle stehen. Beginnt der Satz nicht mit dem Subjekt, rutscht das Subjekt an die dritte Stelle."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Завтра мы играем в футбол.'",
+     "de": "Übersetze: 'Завтра мы играем в футбол.'"
+    },
+    "solution": "Morgen spielen wir Fußball.",
+    "accepted": [
+     "Wir spielen morgen Fußball."
+    ]
+   },
+   "tags": [
+    "word_order",
+    "v2",
+    "inversion"
+   ]
+  },
+  {
+   "id": "gr_a1_de_syn_002",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 20,
+   "title": {
+    "ru": "Конструкции наличия: es gibt",
+    "de": "Existenzsätze: es gibt"
+   },
+   "summary": {
+    "ru": "Немецкий использует es gibt с аккузативом, а не просто глагол 'есть'.",
+    "de": "Deutsch nutzt es gibt mit Akkusativ, nicht einfach das Verb sein."
+   },
+   "explanation": {
+    "ru": "В русском языке для выражения наличия используется конструкция с глаголом 'есть' или просто указывается место. В немецком языке для этого используется фраза 'es gibt', после которой существительное всегда стоит в аккузативе. Глагол gibt при этом не меняется, а артикль или местоимение адаптируется под род и число предмета.",
+    "de": "Im Russischen nutzt man für die Existenz oft das Verb 'есть' oder nennt einfach den Ort. Im Deutschen verwendet man die feste Wendung 'es gibt', gefolgt von einem Nomen im Akkusativ. Das Verb gibt bleibt unverändert, während der Artikel oder das Pronomen sich nach Genus und Zahl des Gegenstands richtet."
+   },
+   "contrast": {
+    "ru": "Русский: В парке есть деревья. Немецкий: Im Park gibt es Bäume (Akkusativ).",
+    "de": "Russisch: В парке есть деревья. Deutsch: Im Park gibt es Bäume (Akkusativ)."
+   },
+   "examples": [
+    {
+     "l1": "Здесь есть парк.",
+     "l2": "Hier gibt es einen Park.",
+     "hint": {
+      "ru": "мужской род, аккузатив",
+      "de": "maskulin, Akkusativ"
+     }
+    },
+    {
+     "l1": "В городе есть музеи.",
+     "l2": "In der Stadt gibt es Museen."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Hier es gibt einen Park.",
+    "correct": "Hier gibt es einen Park.",
+    "why": {
+     "ru": "es gibt занимает место глагола на второй позиции. Если предложение начинается с here, es уходит на третье место.",
+     "de": "es gibt verhält sich wie ein Verb an zweiter Stelle. Beginnt der Satz mit hier, rutscht das es an die dritte Stelle."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Здесь есть кафе.'",
+     "de": "Übersetze: 'Здесь есть кафе.'"
+    },
+    "solution": "Hier gibt es ein Café.",
+    "accepted": [
+     "Es gibt hier ein Café."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_de_syn_001"
+   ],
+   "tags": [
+    "es_gibt",
+    "akkusativ",
+    "existenz"
+   ]
+  },
+  {
+   "id": "gr_a1_de_syn_003",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 30,
+   "title": {
+    "ru": "Повелительное наклонение: формы и порядок слов",
+    "de": "Imperativ: Formen und Wortstellung"
+   },
+   "summary": {
+    "ru": "В немецком императиве глагол стоит на первом месте, подлежащее (du/ihr) опускается.",
+    "de": "Im deutschen Imperativ steht das Verb an erster Stelle, das Subjekt (du/ihr) wird weggelassen."
+   },
+   "explanation": {
+    "ru": "В русском языке повелительное наклонение образуется с помощью суффиксов (-и, -ь). В немецком языке для обращения на 'ты' (du) глагол стоит в первой позиции без окончания -st, а местоимение du опускается. Для обращения на 'вы' (ihr) используется форма глагола без местоимения. В вежливой форме (Sie) местоимение сохраняется и стоит после глагола.",
+    "de": "Im Russischen bildet man den Imperativ mit Suffixen. Im Deutschen steht das Verb bei der du-Form an erster Stelle ohne die Endung -st, das Pronomen du fällt weg. Bei der ihr-Form nutzt man die Konjugation ohne Pronomen. In der Höflichkeitsform (Sie) bleibt das Pronomen erhalten und steht nach dem Verb."
+   },
+   "contrast": {
+    "ru": "Русский: Читай! / Читайте! Немецкий: Lies! / Lest! / Lesen Sie!",
+    "de": "Russisch: Читай! / Читайте! Deutsch: Lies! / Lest! / Lesen Sie!"
+   },
+   "examples": [
+    {
+     "l1": "Читай книгу!",
+     "l2": "Lies das Buch!",
+     "hint": {
+      "ru": "du-Form без местоимения",
+      "de": "du-Form ohne Pronomen"
+     }
+    },
+    {
+     "l1": "Помогите мне, пожалуйста!",
+     "l2": "Helfen Sie mir, bitte!",
+     "hint": {
+      "ru": "вежливая форма с Sie",
+      "de": "Höflichkeitsform mit Sie"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Du lies das Buch!",
+    "correct": "Lies das Buch!",
+    "why": {
+     "ru": "В императиве на 'ты' местоимение du всегда опускается.",
+     "de": "Im Imperativ der du-Form wird das Pronomen du immer weggelassen."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Открой окно!' (на 'ты')",
+     "de": "Übersetze: 'Открой окно!' (du-Form)"
+    },
+    "solution": "Öffne das Fenster!",
+    "accepted": [
+     "Mach das Fenster auf!"
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_de_syn_001"
+   ],
+   "tags": [
+    "imperative",
+    "word_order",
+    "politeness"
+   ]
+  },
+  {
+   "id": "gr_a1_de_con_001",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 10,
+   "title": {
+    "ru": "Сочинительные союзы: und, aber, oder",
+    "de": "Koordinierende Konjunktionen: und, aber, oder"
+   },
+   "summary": {
+    "ru": "Эти союзы не влияют на порядок слов и занимают нулевую позицию.",
+    "de": "Diese Konjunktionen beeinflussen die Wortstellung nicht und besetzen die Position 0."
+   },
+   "explanation": {
+    "ru": "Союзы 'und' (и), 'aber' (но) и 'oder' (или) соединяют два равноправных главных предложения. В отличие от русского языка, где интонация или запятые играют большую роль, в немецком эти союзы стоят перед предложением, но не считаются частью его структуры. Глагол остается на своем законном втором месте, как если бы союза не было.",
+    "de": "Die Konjunktionen 'und', 'aber' und 'oder' verbinden zwei gleichwertige Hauptsätze. Sie stehen vor dem Satz, zählen aber nicht zur Satzstruktur. Das finite Verb bleibt an seiner gewohnten zweiten Stelle, als ob die Konjunktion gar nicht da wäre."
+   },
+   "contrast": {
+    "ru": "Русский: Союзы просто связывают части. Немецкий: und/aber/orer стоят на позиции 0, глагол остается на позиции 2.",
+    "de": "Russisch: Konjunktionen verbinden nur. Deutsch: und/aber/oder stehen auf Position 0, das Verb bleibt auf Position 2."
+   },
+   "examples": [
+    {
+     "l1": "Я читаю, а он спит.",
+     "l2": "Ich lese, aber er schläft."
+    },
+    {
+     "l1": "Мы пьем чай или мы пьем кофе?",
+     "l2": "Trinken wir Tee oder trinken wir Kaffee?"
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich bin müde, aber ich gehe ins Bett.",
+    "correct": "Ich bin müde, aber ich gehe ins Bett.",
+    "why": {
+     "ru": "После 'aber' порядок слов не меняется: сначала подлежащее, потом глагол.",
+     "de": "Nach 'aber' bleibt die normale Wortstellung: erst Subjekt, dann Verb."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Соедините: 'Ich lerne Deutsch.' + 'Ich lerne Englisch.' (und)",
+     "de": "Verbinde: 'Ich lerne Deutsch.' + 'Ich lerne Englisch.' (und)"
+    },
+    "solution": "Ich lerne Deutsch und ich lerne Englisch.",
+    "accepted": [
+     "Ich lerne Deutsch und Englisch."
+    ]
+   },
+   "tags": [
+    "conjunctions",
+    "position_0",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_de_con_002",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 20,
+   "title": {
+    "ru": "Подчинительные союзы: weil, dass (глагол в конце)",
+    "de": "Subjunktionen: weil, dass (Verb am Ende)"
+   },
+   "summary": {
+    "ru": "После 'weil' и 'dass' спрягаемый глагол уходит в самый конец предложения.",
+    "de": "Nach 'weil' und 'dass' wandert das finite Verb an das absolute Satzende."
+   },
+   "explanation": {
+    "ru": "В русском языке придаточные предложения имеют обычный порядок слов. В немецком языке союзы 'weil' (потому что) и 'dass' (что) отправляют спрягаемый глагол на последнюю позицию в предложении. Это называется 'глагольная рамка' или 'конечное положение глагола'. Если в придаточном есть модальный глагол или Perfekt, вспомогательный глагол стоит в самом конце.",
+    "de": "Im Russischen haben Nebensätze die normale Wortstellung. Im Deutschen schicken die Subjunktionen 'weil' und 'dass' das finite Verb an die allerletzte Position im Satz. Bei Modalverben oder im Perfekt steht das konjugierte Hilfsverb ganz am Ende."
+   },
+   "contrast": {
+    "ru": "Русский: Я знаю, что он читает книгу. Немецкий: Ich weiß, dass er ein Buch liest. (глагол в конце)",
+    "de": "Russisch: Я знаю, что он читает книгу. Deutsch: Ich weiß, dass er ein Buch liest. (Verb am Ende)"
+   },
+   "examples": [
+    {
+     "l1": "Я иду домой, потому что я устал.",
+     "l2": "Ich gehe nach Hause, weil ich müde bin.",
+     "hint": {
+      "ru": "bin в самом конце",
+      "de": "bin ganz am Ende"
+     }
+    },
+    {
+     "l1": "Он говорит, что он учит немецкий.",
+     "l2": "Er sagt, dass er Deutsch lernt."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich lerne Deutsch, weil ich brauche es.",
+    "correct": "Ich lerne Deutsch, weil ich es brauche.",
+    "why": {
+     "ru": "После 'weil' глагол всегда стоит на последнем месте, а не на втором.",
+     "de": "Nach 'weil' steht das finite Verb immer an letzter Stelle, nicht an zweiter."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Я не иду, потому что идет дождь.'",
+     "de": "Übersetze: 'Я не иду, потому что идет дождь.'"
+    },
+    "solution": "Ich gehe nicht, weil es regnet.",
+    "accepted": [
+     "Ich komme nicht, weil es regnet."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_de_con_001"
+   ],
+   "tags": [
+    "subjunctions",
+    "verb_final",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_de_vrb_001",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 10,
+   "title": {
+    "ru": "Презенс: одна форма для всех аспектов",
+    "de": "Präsens: eine Form für alle Aspekte"
+   },
+   "summary": {
+    "ru": "В немецком только одно настоящее время, аспекты (совершенный/несовершенный) не различаются.",
+    "de": "Deutsch hat nur eine Präsensform, Aspektunterschiede (vollendet/unvollendet) gibt es nicht."
+   },
+   "explanation": {
+    "ru": "В русском языке глаголы имеют виды: несовершенный (что делать?) и совершенный (что сделать?). В немецком языке нет категории вида. Презенс используется как для регулярных действий, так и для действий, происходящих прямо сейчас, а также для будущего. Контекст или наречия времени (jetzt, oft, morgen) уточняют значение.",
+    "de": "Im Russischen haben Verben einen Aspekt (imperfektiv/perfektiv). Im Deutschen gibt es diese Kategorie nicht. Das Präsens deckt Gewohnheiten, aktuelle Handlungen und die Zukunft ab. Kontext oder Zeitadverbien (jetzt, oft, morgen) klären die genaue Bedeutung."
+   },
+   "contrast": {
+    "ru": "Русский: Я читаю (сейчас) / Я прочитаю (завтра). Немецкий: Ich lese (jetzt) / Ich lese (morgen).",
+    "de": "Russisch: Я читаю / Я прочитаю. Deutsch: Ich lese (jetzt) / Ich lese (morgen)."
+   },
+   "examples": [
+    {
+     "l1": "Я читаю книгу (сейчас).",
+     "l2": "Ich lese ein Buch."
+    },
+    {
+     "l1": "Завтра я читаю (буду читать) эту книгу.",
+     "l2": "Morgen lese ich dieses Buch.",
+     "hint": {
+      "ru": "та же форма для будущего",
+      "de": "gleiche Form für die Zukunft"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich bin lesen ein Buch.",
+    "correct": "Ich lese ein Buch.",
+    "why": {
+     "ru": "В немецком нет конструкции 'быть + инфинитив' для настоящего времени, как в английском Progressive.",
+     "de": "Deutsch hat keine 'sein + Infinitiv'-Konstruktion für das Präsens wie das Englische."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Он каждый день играет в футбол.'",
+     "de": "Übersetze: 'Он каждый день spielt в футбол.'"
+    },
+    "solution": "Er spielt jeden Tag Fußball.",
+    "accepted": [
+     "Er spielt jeden Tag Fussball."
+    ]
+   },
+   "tags": [
+    "present_tense",
+    "aspect",
+    "conjugation"
+   ]
+  },
+  {
+   "id": "gr_a1_de_vrb_002",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 20,
+   "title": {
+    "ru": "Перфект: разговорное прошедшее время",
+    "de": "Perfekt: die gesprochene Vergangenheit"
+   },
+   "summary": {
+    "ru": "Для прошедшего времени в речи используется haben/sein + Partizip II в конце.",
+    "de": "Für die Vergangenheit in der gesprochenen Sprache nutzt man haben/sein + Partizip II am Ende."
+   },
+   "explanation": {
+    "ru": "В русском языке прошедшее время образуется с помощью суффикса -л. В немецком разговорном языке используется Перфект. Он состоит из вспомогательного глагола 'haben' или 'sein' на втором месте и смыслового глагола в форме Partizip II в самом конце предложения. 'Sein' используется с глаголами движения и изменения состояния.",
+    "de": "Im Russischen bildet man die Vergangenheit mit dem Suffix -l. Im gesprochenen Deutsch nutzt man das Perfekt. Es besteht aus dem Hilfsverb 'haben' oder 'sein' an zweiter Stelle und dem Partizip II am Satzende. 'Sein' nutzt man bei Verben der Bewegung und Zustandsänderung."
+   },
+   "contrast": {
+    "ru": "Русский: Я купил машину. Немецкий: Ich habe ein Auto gekauft.",
+    "de": "Russisch: Я купил машину. Deutsch: Ich habe ein Auto gekauft."
+   },
+   "examples": [
+    {
+     "l1": "Я купил книгу.",
+     "l2": "Ich habe ein Buch gekauft.",
+     "hint": {
+      "ru": "haben + Partizip II",
+      "de": "haben + Partizip II"
+     }
+    },
+    {
+     "l1": "Он поехал в Берлин.",
+     "l2": "Er ist nach Berlin gefahren.",
+     "hint": {
+      "ru": "sein при движении",
+      "de": "sein bei Bewegung"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich habe ein Auto kauft.",
+    "correct": "Ich habe ein Auto gekauft.",
+    "why": {
+     "ru": "Partizip II обычно имеет приставку ge- и окончание -t или -en.",
+     "de": "Das Partizip II hat meist die Vorsilbe ge- und die Endung -t oder -en."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Мы играли в футбол.'",
+     "de": "Übersetze: 'Мы играли в футбол.'"
+    },
+    "solution": "Wir haben Fußball gespielt.",
+    "accepted": [
+     "Wir haben Fussball gespielt."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_de_vrb_001"
+   ],
+   "tags": [
+    "perfect",
+    "past_tense",
+    "partizip_ii"
+   ]
+  },
+  {
+   "id": "gr_a1_de_vrb_003",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 30,
+   "title": {
+    "ru": "Глаголы с отделяемыми приставками",
+    "de": "Trennbare Verben"
+   },
+   "summary": {
+    "ru": "Приставки (ab, an, auf, mit) отделяются и уходят в самый конец предложения.",
+    "de": "Präfixe (ab, an, auf, mit) trennen sich ab und wandern an das Satzende."
+   },
+   "explanation": {
+    "ru": "В русском языке приставки всегда остаются с глаголом (приходить, уходить). В немецком языке многие приставки (ab-, an-, auf-, ein-, aus-, mit-) являются отделяемыми. В настоящем времени приставка отделяется от глагола и ставится в самый конец главного предложения. Смысл глагола при этом часто меняется.",
+    "de": "Im Russischen bleiben Präfixe immer am Verb. Im Deutschen sind viele Präfixe (ab-, an-, auf-, ein-, aus-, mit-) trennbar. Im Präsens trennt sich das Präfix vom Verb und steht am absoluten Ende des Hauptsatzes. Die Bedeutung des Verbs ändert sich dadurch oft."
+   },
+   "contrast": {
+    "ru": "Русский: Я включаю телевизор. Немецкий: Ich mache den Fernseher an.",
+    "de": "Russisch: Я включаю Fernseher. Deutsch: Ich mache den Fernseher an."
+   },
+   "examples": [
+    {
+     "l1": "Я убираю квартиру.",
+     "l2": "Ich räume die Wohnung auf.",
+     "hint": {
+      "ru": "aufräumen -> auf в конце",
+      "de": "aufräumen -> auf am Ende"
+     }
+    },
+    {
+     "l1": "Поезд прибывает в 8 часов.",
+     "l2": "Der Zug kommt um 8 Uhr an.",
+     "hint": {
+      "ru": "ankommen",
+      "de": "ankommen"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich aufraume die Wohnung.",
+    "correct": "Ich räume die Wohnung auf.",
+    "why": {
+     "ru": "Отделяемая приставка всегда стоит на последнем месте в главном предложении.",
+     "de": "Das trennbare Präfix steht im Hauptsatz immer an letzter Stelle."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Он звонит (по телефону).'",
+     "de": "Übersetze: 'Он звонит (по телефону).'"
+    },
+    "solution": "Er ruft an.",
+    "accepted": [
+     "Er telefoniert."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_de_syn_001"
+   ],
+   "tags": [
+    "separable_verbs",
+    "prefixes",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_de_bhv_001",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 10,
+   "title": {
+    "ru": "Глагол sein: состояния и погода",
+    "de": "Das Verb sein: Zustände und Wetter"
+   },
+   "summary": {
+    "ru": "В отличие от русского, в немецком глагол 'быть' (sein) обязателен в настоящем времени.",
+    "de": "Anders als im Russischen ist das Verb 'sein' im Präsens obligatorisch."
+   },
+   "explanation": {
+    "ru": "В русском языке в настоящем времени глагол-связка часто опускается (Я студент, Мне холодно). В немецком языке каждый Satz требует финитного глагола. Для описания состояний, возраста, профессии и погоды используется глагол 'sein' (am, bist, ist, sind, seid). Состояния типа 'мне холодно' переводятся через 'mir ist kalt' или 'ich friere'.",
+    "de": "Im Russischen wird das Kopulaverb im Präsens oft weggelassen. Im Deutschen braucht jeder Satz ein finites Verb. Für Beschreibungen, Alter, Beruf und Wetter nutzt man 'sein'. Zustände wie 'мне холодно' übersetzt man mit 'mir ist kalt' oder 'ich friere'."
+   },
+   "contrast": {
+    "ru": "Русский: Я врач. / Мне холодно. Немецкий: Ich bin Arzt. / Mir ist kalt.",
+    "de": "Russisch: Я врач. / Мне холодно. Deutsch: Ich bin Arzt. / Mir ist kalt."
+   },
+   "examples": [
+    {
+     "l1": "Я студент.",
+     "l2": "Ich bin Student."
+    },
+    {
+     "l1": "Сегодня холодно.",
+     "l2": "Heute ist es kalt.",
+     "hint": {
+      "ru": "погода требует 'es' и 'ist'",
+      "de": "Wetter braucht 'es' und 'ist'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich müde.",
+    "correct": "Ich bin müde.",
+    "why": {
+     "ru": "В немецком нельзя опускать глагол 'sein', даже если в русском его нет.",
+     "de": "Im Deutschen darf man das Verb 'sein' nicht weglassen, auch wenn es im Russischen fehlt."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Она учительница.'",
+     "de": "Übersetze: 'Она учительница.'"
+    },
+    "solution": "Sie ist Lehrerin.",
+    "accepted": [
+     "Sie ist Lehrer."
+    ]
+   },
+   "tags": [
+    "sein",
+    "copula",
+    "states"
+   ]
+  },
+  {
+   "id": "gr_a1_de_bhv_002",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 20,
+   "title": {
+    "ru": "Глагол haben: владение вместо 'у меня есть'",
+    "de": "Das Verb haben: Besitz statt 'у меня есть'"
+   },
+   "summary": {
+    "ru": "Немецкое 'Ich habe' соответствует русскому 'У меня есть'.",
+    "de": "Das deutsche 'Ich habe' entspricht dem russischen 'У меня есть'."
+   },
+   "explanation": {
+    "ru": "В русском языке для выражения принадлежности используется конструкция 'У меня (кого?) есть (что?)'. В немецком языке эта конструкция не существует. Вместо нее используется подлежащее в именительном падеже и глагол 'haben' (иметь). Глагол 'haben' требует после себя аккузатива.",
+    "de": "Im Russischen nutzt man für Besitz die Konstruktion 'У меня есть'. Im Deutschen gibt es diese Konstruktion nicht. Stattdessen nutzt man das Subjekt im Nominativ und das Verb 'haben'. Das Verb 'haben' verlangt den Akkusativ."
+   },
+   "contrast": {
+    "ru": "Русский: У меня есть машина. Немецкий: Ich habe ein Auto.",
+    "de": "Russisch: У меня есть машина. Deutsch: Ich habe ein Auto."
+   },
+   "examples": [
+    {
+     "l1": "У меня есть брат.",
+     "l2": "Ich habe einen Bruder.",
+     "hint": {
+      "ru": "Akkusativ",
+      "de": "Akkusativ"
+     }
+    },
+    {
+     "l1": "У тебя есть время?",
+     "l2": "Hast du Zeit?"
+    }
+   ],
+   "pitfall": {
+    "wrong": "Bei mir gibt es ein Auto.",
+    "correct": "Ich habe ein Auto.",
+    "why": {
+     "ru": "Прямой перевод 'У меня есть' через 'bei mir' или 'es gibt' является грубой ошибкой.",
+     "de": "Die wörtliche Übersetzung von 'У меня есть' mit 'bei mir' oder 'es gibt' ist ein schwerer Fehler."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'У нас есть собака.'",
+     "de": "Übersetze: 'У нас есть собака.'"
+    },
+    "solution": "Wir haben einen Hund.",
+    "accepted": [
+     "Wir haben eine Hündin."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_de_bhv_001"
+   ],
+   "tags": [
+    "haben",
+    "possession",
+    "akkusativ"
+   ]
+  },
+  {
+   "id": "gr_a1_de_mdl_001",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 10,
+   "title": {
+    "ru": "Модальные глаголы: рамка и инфинитив без 'zu'",
+    "de": "Modalverben: Satzklammer und Infinitiv ohne 'zu'"
+   },
+   "summary": {
+    "ru": "Модальный глагол на 2-м месте, смысловой глагол в инфинитиве в конце.",
+    "de": "Das Modalverb steht an 2. Stelle, das Vollverb im Infinitiv am Ende."
+   },
+   "explanation": {
+    "ru": "В русском языке модальные глаголы (хотеть, мочь, должен) стоят рядом с инфинитивом. В немецком языке модальный глагол (können, müssen, wollen) спрягается и занимает второе место. Смысловой глагол стоит в неопределенной форме (инфинитиве) без частицы 'zu' в самом конце предложения. Это создает так называемую глагольную рамку.",
+    "de": "Im Russischen stehen Modalverben neben dem Infinitiv. Im Deutschen wird das Modalverb konjugiert und steht an zweiter Stelle. Das Vollverb steht im Infinitiv ohne 'zu' am absoluten Satzende. Das bildet die sogenannte Satzklammer."
+   },
+   "contrast": {
+    "ru": "Русский: Я хочу спать. Немецкий: Ich will schlafen. (глаголы разделены)",
+    "de": "Russisch: Я хочу спать. Deutsch: Ich will schlafen. (Verben getrennt)"
+   },
+   "examples": [
+    {
+     "l1": "Я могу плавать.",
+     "l2": "Ich kann schwimmen."
+    },
+    {
+     "l1": "Мы должны идти домой.",
+     "l2": "Wir müssen nach Hause gehen.",
+     "hint": {
+      "ru": "gehen в самом конце",
+      "de": "gehen ganz am Ende"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich kann zu schwimmen.",
+    "correct": "Ich kann schwimmen.",
+    "why": {
+     "ru": "После модальных глаголов частица 'zu' никогда не используется.",
+     "de": "Nach Modalverben wird die Partikel 'zu' niemals verwendet."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Она должна работать.'",
+     "de": "Übersetze: 'Она должна arbeiten.'"
+    },
+    "solution": "Sie muss arbeiten.",
+    "accepted": [
+     "Sie muss arbeiten."
+    ]
+   },
+   "tags": [
+    "modal_verbs",
+    "sentence_bracket",
+    "infinitive"
+   ]
+  },
+  {
+   "id": "gr_a1_de_mdl_002",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 20,
+   "title": {
+    "ru": "möchten: вежливые просьбы и желания",
+    "de": "möchten: höfliche Bitten und Wünsche"
+   },
+   "summary": {
+    "ru": "'möchte' звучит вежливее, чем 'will', и соответствует русскому 'хотел(а) бы'.",
+    "de": "'möchte' klingt höflicher als 'will' und entspricht dem russischen 'хотел(а) бы'."
+   },
+   "explanation": {
+    "ru": "Для выражения вежливого желания или заказа в кафе используется форма 'möchte' (Konjunktiv II от mögen). Она спрягается как модальный глагол и отправляет смысловой глагол в конец. В русском языке это соответствует 'я бы хотел' или 'мне, пожалуйста'. Это стандартная форма для общения в магазинах и ресторанах.",
+    "de": "Für höfliche Wünsche oder Bestellungen nutzt man 'möchte'. Es wird wie ein Modalverb konjugiert und schickt das Vollverb ans Ende. Im Russischen entspricht das 'я бы хотел'. Das ist die Standardform in Geschäften und Restaurants."
+   },
+   "contrast": {
+    "ru": "Русский: Я хочу кофе (грубо) / Я бы хотел кофе (вежливо). Немецкий: Ich will Kaffee / Ich möchte Kaffee.",
+    "de": "Russisch: Я хочу / Я бы хотел. Deutsch: Ich will / Ich möchte."
+   },
+   "examples": [
+    {
+     "l1": "Я бы хотел чай, пожалуйста.",
+     "l2": "Ich möchte einen Tee, bitte."
+    },
+    {
+     "l1": "Что бы вы хотели выпить?",
+     "l2": "Was möchten Sie trinken?",
+     "hint": {
+      "ru": "вежливое обращение на Sie",
+      "de": "höfliche Anrede mit Sie"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich möchte trinken einen Kaffee.",
+    "correct": "Ich möchte einen Kaffee trinken.",
+    "why": {
+     "ru": "Инфинитив смыслового глагола всегда стоит в самом конце предложения.",
+     "de": "Der Infinitiv des Vollverbs steht immer ganz am Satzende."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Я бы хотел оплатить счет.'",
+     "de": "Übersetze: 'Я бы хотел оплатить счет.'"
+    },
+    "solution": "Ich möchte bezahlen.",
+    "accepted": [
+     "Ich möchte die Rechnung bezahlen.",
+     "Ich möchte zahlen."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_de_mdl_001"
+   ],
+   "tags": [
+    "moetchten",
+    "politeness",
+    "requests"
+   ]
+  },
+  {
+   "id": "gr_a1_de_qst_001",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 10,
+   "title": {
+    "ru": "Общие вопросы (Ja/Nein-Fragen)",
+    "de": "Ja/Nein-Fragen"
+   },
+   "summary": {
+    "ru": "Глагол ставится на первое место, интонация повышается.",
+    "de": "Das finite Verb steht an erster Stelle, die Intonation steigt."
+   },
+   "explanation": {
+    "ru": "В русском языке общий вопрос часто задается только с помощью интонации или частицы 'ли'. В немецком языке для вопроса без вопросительного слова спрягаемый глагол всегда выносится на первую позицию. Подлежащее смещается на второе место. Ответ обычно начинается с Ja, Nein или Doch (если вопрос с отрицанием).",
+    "de": "Im Russischen nutzt man für Ja/Nein-Fragen oft nur die Intonation. Im Deutschen wandert das finite Verb immer an die erste Position. Das Subjekt rutscht an die zweite Stelle. Die Antwort beginnt mit Ja, Nein oder Doch (bei verneinten Fragen)."
+   },
+   "contrast": {
+    "ru": "Русский: Ты читаешь? Немецкий: Liest du?",
+    "de": "Russisch: Ты читаешь? Deutsch: Liest du?"
+   },
+   "examples": [
+    {
+     "l1": "Ты говоришь по-немецки?",
+     "l2": "Sprichst du Deutsch?"
+    },
+    {
+     "l1": "Вы (вежливо) понимаете меня?",
+     "l2": "Verstehen Sie mich?",
+     "hint": {
+      "ru": "глагол перед Sie",
+      "de": "Verb vor Sie"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Du sprichst Deutsch?",
+    "correct": "Sprichst du Deutsch?",
+    "why": {
+     "ru": "В письменном немецком инверсия обязательна, одной интонации недостаточно.",
+     "de": "Im geschriebenen Deutschen ist die Inversion Pflicht, Intonation allein reicht nicht."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Сделайте вопросом: 'Er kommt aus Russland.'",
+     "de": "Mache eine Frage: 'Er kommt aus Russland.'"
+    },
+    "solution": "Kommt er aus Russland?",
+    "accepted": [
+     "Kommt er aus Russland?"
+    ]
+   },
+   "tags": [
+    "questions",
+    "inversion",
+    "yes_no"
+   ]
+  },
+  {
+   "id": "gr_a1_de_qst_002",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 20,
+   "title": {
+    "ru": "Специальные вопросы (W-Fragen)",
+    "de": "W-Fragen"
+   },
+   "summary": {
+    "ru": "Вопросительное слово на первом месте, глагол на втором.",
+    "de": "Das Fragewort steht an erster Stelle, das Verb an zweiter."
+   },
+   "explanation": {
+    "ru": "Вопросы с вопросительными словами (wer, was, wo, wann, wie, warum) строятся по строгим правилам. Вопросительное слово всегда стоит на первой позиции. Сразу за ним, на второй позиции, следует спрягаемый глагол. Затем идет подлежащее и остальные члены предложения. Это отличается от русского, где порядок слов может варьироваться.",
+    "de": "Fragen mit W-Wörtern (wer, was, wo, wann, wie, warum) folgen strengen Regeln. Das W-Wort steht immer an Position 1. Direkt danach, an Position 2, folgt das finite Verb. Dann kommen Subjekt und der Rest. Das ist anders als im Russischen, wo die Wortstellung variieren kann."
+   },
+   "contrast": {
+    "ru": "Русский: Где ты живешь? Немецкий: Wo wohnst du?",
+    "de": "Russisch: Где ты живешь? Deutsch: Wo wohnst du?"
+   },
+   "examples": [
+    {
+     "l1": "Как тебя зовут?",
+     "l2": "Wie heißt du?"
+    },
+    {
+     "l1": "Где находится вокзал?",
+     "l2": "Wo ist der Bahnhof?",
+     "hint": {
+      "ru": "wo + ist",
+      "de": "wo + ist"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Wo du wohnst?",
+    "correct": "Wo wohnst du?",
+    "why": {
+     "ru": "После W-слова глагол обязательно должен стоять на втором месте, а не в конце.",
+     "de": "Nach dem W-Wort muss das Verb an zweiter Stelle stehen, nicht am Ende."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Что ты делаешь?'",
+     "de": "Übersetze: 'Что ты делаешь?'"
+    },
+    "solution": "Was machst du?",
+    "accepted": [
+     "Was tust du?"
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_de_qst_001"
+   ],
+   "tags": [
+    "wh_questions",
+    "word_order",
+    "questions"
+   ]
+  },
+  {
+   "id": "gr_a1_de_qst_003",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 30,
+   "title": {
+    "ru": "Отрицание: nicht против kein",
+    "de": "Negation: nicht vs. kein"
+   },
+   "summary": {
+    "ru": "'kein' отрицает существительные с неопределенным артиклем, 'nicht' — всё остальное.",
+    "de": "'kein' verneint Nomen mit unbestimmtem Artikel, 'nicht' den Rest."
+   },
+   "explanation": {
+    "ru": "В русском языке используется частица 'не' для всего. В немецком языке есть два отрицания. 'Kein' используется только для отрицания существительных, которые в утвердительном предложении стояли бы с артиклем 'ein/eine' или без артикля. Для отрицания глаголов, прилагательных, наречий и существительных с определенным артиклем используется 'nicht'.",
+    "de": "Im Russischen nutzt man 'не' für alles. Im Deutschen gibt es zwei Negationen. 'Kein' nutzt man nur für Nomen, die im Aussagesatz 'ein/eine' oder keinen Artikel hätten. Für Verben, Adjektive, Adverbien und Nomen mit bestimmtem Artikel nutzt man 'nicht'."
+   },
+   "contrast": {
+    "ru": "Русский: У меня нет машины. / Я не сплю. Немецкий: Ich habe kein Auto. / Ich schlafe nicht.",
+    "de": "Russisch: У меня нет машины. / Я не schlafe. Deutsch: Ich habe kein Auto. / Ich schlafe nicht."
+   },
+   "examples": [
+    {
+     "l1": "У меня нет времени.",
+     "l2": "Ich habe keine Zeit.",
+     "hint": {
+      "ru": "kein для существительных",
+      "de": "kein für Nomen"
+     }
+    },
+    {
+     "l1": "Я не понимаю.",
+     "l2": "Ich verstehe nicht.",
+     "hint": {
+      "ru": "nicht для глаголов",
+      "de": "nicht für Verben"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich habe nicht ein Auto.",
+    "correct": "Ich habe kein Auto.",
+    "why": {
+     "ru": "Отрицание 'ein' всегда требует формы 'kein', а не 'nicht ein'.",
+     "de": "Die Negation von 'ein' verlangt immer 'kein', niemals 'nicht ein'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Отрицание: 'Das ist ein Buch.'",
+     "de": "Negiere: 'Das ist ein Buch.'"
+    },
+    "solution": "Das ist kein Buch.",
+    "accepted": [
+     "Das ist kein Buch."
+    ]
+   },
+   "tags": [
+    "negation",
+    "kein",
+    "nicht"
+   ]
+  },
+  {
+   "id": "gr_a1_de_nou_001",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 10,
+   "title": {
+    "ru": "Определенные артикли: der, die, das",
+    "de": "Bestimmte Artikel: der, die, das"
+   },
+   "summary": {
+    "ru": "В немецком каждое существительное имеет род, который нужно учить вместе со словом.",
+    "de": "Im Deutschen hat jedes Nomen ein Genus, das man mit dem Wort lernen muss."
+   },
+   "explanation": {
+    "ru": "В русском языке нет артиклей, а род часто определяется по окончанию. В немецком языке артикли (der для мужского, die для женского, das для среднего) обязательны перед известными предметами. Грамматический род часто не совпадает с биологическим или русским родом (например, 'das Mädchen' - средний род). Артикль нужно учить как часть слова.",
+    "de": "Im Russischen gibt es keine Artikel. Im Deutschen sind die Artikel (der, die, das) vor bekannten Dingen Pflicht. Das grammatische Genus stimmt oft nicht mit dem Russischen überein (z.B. 'das Mädchen'). Man muss den Artikel als Teil des Wortes lernen."
+   },
+   "contrast": {
+    "ru": "Русский: (нет артикля) Девочка. Немецкий: Das Mädchen (средний род).",
+    "de": "Russisch: (kein Artikel) Девочка. Deutsch: Das Mädchen (neutral)."
+   },
+   "examples": [
+    {
+     "l1": "Солнце светит.",
+     "l2": "Die Sonne scheint.",
+     "hint": {
+      "ru": "die Sonne (женский)",
+      "de": "die Sonne (feminin)"
+     }
+    },
+    {
+     "l1": "Стол большой.",
+     "l2": "Der Tisch ist groß.",
+     "hint": {
+      "ru": "der Tisch (мужской)",
+      "de": "der Tisch (maskulin)"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Das Auto ist schnell. Der Auto ist rot.",
+    "correct": "Das Auto ist schnell. Das Auto ist rot.",
+    "why": {
+     "ru": "Род слова 'Auto' — средний (das), а не мужской, как в русском 'автомобиль'.",
+     "de": "Das Genus von 'Auto' ist neutral (das), nicht maskulin wie im Russischen."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Выберите артикль: '___ Haus' (дом)",
+     "de": "Wähle den Artikel: '___ Haus'"
+    },
+    "solution": "das",
+    "accepted": [
+     "Das"
+    ]
+   },
+   "tags": [
+    "articles",
+    "gender",
+    "der_die_das"
+   ]
+  },
+  {
+   "id": "gr_a1_de_nou_002",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 20,
+   "title": {
+    "ru": "Неопределенные артикли: ein, eine",
+    "de": "Unbestimmte Artikel: ein, eine"
+   },
+   "summary": {
+    "ru": "Используются для новых, неопределенных предметов, как русское 'какой-то' или 'один'.",
+    "de": "Man nutzt sie für neue, unbestimmte Dinge, wie das russische 'какой-то' oder 'один'."
+   },
+   "explanation": {
+    "ru": "Когда вы упоминаете предмет впервые или имеете в виду один из многих, используется неопределенный артикль. Для мужского и среднего рода это 'ein', для женского — 'eine'. Во множественном числе неопределенного артикля нет, существительное стоит без него. В русском языке это часто передается интонацией или словом 'один'.",
+    "de": "Wenn man ein Ding zum ersten Mal nennt oder eines von vielen meint, nutzt man den unbestimmten Artikel. Für Maskulin und Neutral heißt er 'ein', für Feminin 'eine'. Im Plural gibt es keinen unbestimmten Artikel. Im Russischen wird das oft durch Intonation oder 'один' ausgedrückt."
+   },
+   "contrast": {
+    "ru": "Русский: Я вижу собаку. Немецкий: Ich sehe einen Hund. (Akkusativ)",
+    "de": "Russisch: Я вижу собаку. Deutsch: Ich sehe einen Hund. (Akkusativ)"
+   },
+   "examples": [
+    {
+     "l1": "Это книга.",
+     "l2": "Das ist ein Buch."
+    },
+    {
+     "l1": "У меня есть сестра.",
+     "l2": "Ich habe eine Schwester.",
+     "hint": {
+      "ru": "женский род, Akkusativ",
+      "de": "feminin, Akkusativ"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich habe ein Schwester.",
+    "correct": "Ich habe eine Schwester.",
+    "why": {
+     "ru": "'Schwester' — женского рода, поэтому в Akkusativ нужен артикль 'eine'.",
+     "de": "'Schwester' ist feminin, deshalb braucht man im Akkusativ 'eine'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Я читаю газету.'",
+     "de": "Übersetze: 'Я читаю газету.'"
+    },
+    "solution": "Ich lese eine Zeitung.",
+    "accepted": [
+     "Ich lese eine Zeitung."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_de_nou_001"
+   ],
+   "tags": [
+    "indefinite_articles",
+    "ein_eine",
+    "akkusativ"
+   ]
+  },
+  {
+   "id": "gr_a1_de_nou_003",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 30,
+   "title": {
+    "ru": "Множественное число существительных",
+    "de": "Plural der Nomen"
+   },
+   "summary": {
+    "ru": "В отличие от русского, во множественном числе артикль всегда 'die'.",
+    "de": "Anders als im Russischen ist der Artikel im Plural immer 'die'."
+   },
+   "explanation": {
+    "ru": "В русском языке множественное число образуется с помощью окончаний (-ы, -и, -а, -я). В немецком языке есть несколько способов (добавление -e, -er, -n, -s или умлаут), и их нужно учить для каждого слова. Однако главное правило: для всех родов во множественном числе определенный артикль всегда 'die'. Неопределенного артикля во множественном числе нет.",
+    "de": "Im Russischen bildet man den Plural mit Endungen. Im Deutschen gibt es mehrere Pluralformen, die man lernen muss. Die wichtigste Regel: Für alle Genera ist der bestimmte Artikel im Plural immer 'die'. Einen unbestimmten Artikel im Plural gibt es nicht."
+   },
+   "contrast": {
+    "ru": "Русский: Стол -> Столы. Немецкий: der Tisch -> die Tische.",
+    "de": "Russisch: Стол -> Столы. Deutsch: der Tisch -> die Tische."
+   },
+   "examples": [
+    {
+     "l1": "Один стол - много столов.",
+     "l2": "Ein Tisch - viele Tische."
+    },
+    {
+     "l1": "Одно яблоко - два яблока.",
+     "l2": "Ein Apfel - zwei Äpfel.",
+     "hint": {
+      "ru": "умлаут + окончание",
+      "de": "Umlaut + Endung"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Die Autos ist schnell.",
+    "correct": "Die Autos sind schnell.",
+    "why": {
+     "ru": "Во множественном числе глагол тоже должен стоять во множественном числе (sind).",
+     "de": "Im Plural muss auch das Verb im Plural stehen (sind)."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Назовите множественное число: 'das Kind'",
+     "de": "Nenne den Plural: 'das Kind'"
+    },
+    "solution": "die Kinder",
+    "accepted": [
+     "Kinder"
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_de_nou_001"
+   ],
+   "tags": [
+    "plurals",
+    "die",
+    "noun_endings"
+   ]
+  },
+  {
+   "id": "gr_a1_de_det_001",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 10,
+   "title": {
+    "ru": "viel (много) и viele (многие)",
+    "de": "viel und viele"
+   },
+   "summary": {
+    "ru": "'viel' для неисчисляемых, 'viele' для исчисляемых во множественном числе.",
+    "de": "'viel' für Unzählbares, 'viele' für Zählbares im Plural."
+   },
+   "explanation": {
+    "ru": "В русском языке слово 'много' используется для всего. В немецком языке есть строгое различие. 'Viel' используется с неисчисляемыми существительными (время, деньги, вода) и не склоняется в большинстве случаев. 'Viele' используется с исчисляемыми существительными во множественном числе и склоняется как прилагательное.",
+    "de": "Im Russischen nutzt man 'много' für alles. Im Deutschen gibt es einen Unterschied. 'Viel' nutzt man mit unzählbaren Nomen (Zeit, Geld, Wasser) und es wird meist nicht dekliniert. 'Viele' nutzt man mit zählbaren Nomen im Plural und es wird dekliniert."
+   },
+   "contrast": {
+    "ru": "Русский: Много времени / Много книг. Немецкий: Viel Zeit / Viele Bücher.",
+    "de": "Russisch: Много времени / Много книг. Deutsch: Viel Zeit / Viele Bücher."
+   },
+   "examples": [
+    {
+     "l1": "У меня много времени.",
+     "l2": "Ich habe viel Zeit."
+    },
+    {
+     "l1": "Здесь много людей.",
+     "l2": "Hier sind viele Menschen.",
+     "hint": {
+      "ru": "исчисляемое: viele",
+      "de": "zählbar: viele"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich habe viele Geld.",
+    "correct": "Ich habe viel Geld.",
+    "why": {
+     "ru": "'Geld' (деньги) в немецком — неисчисляемое существительное, поэтому нужно 'viel'.",
+     "de": "'Geld' ist im Deutschen unzählbar, deshalb muss man 'viel' nutzen."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Вставьте viel или viele: 'Ich trinke ___ Wasser.'",
+     "de": "Setze viel oder viele ein: 'Ich trinke ___ Wasser.'"
+    },
+    "solution": "viel",
+    "accepted": [
+     "viel"
+    ]
+   },
+   "tags": [
+    "quantifiers",
+    "viel_viele",
+    "countability"
+   ]
+  },
+  {
+   "id": "gr_a1_de_det_002",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 20,
+   "title": {
+    "ru": "etwas (немного) и manch (некоторые)",
+    "de": "etwas und manch"
+   },
+   "summary": {
+    "ru": "'etwas' для малых количеств, 'manche' для выбора из группы.",
+    "de": "'etwas' für kleine Mengen, 'manche' für eine Auswahl."
+   },
+   "explanation": {
+    "ru": "Для выражения небольшого количества неисчисляемых предметов используется 'etwas' (немного, что-то). Оно не склоняется. Для обозначения 'некоторые' или 'кое-кто' из группы людей или предметов используется 'manche'. Оно склоняется как указательное местоимение (dieser).",
+    "de": "Für eine kleine Menge unzählbarer Dinge nutzt man 'etwas'. Es wird nicht dekliniert. Für 'некоторые' oder 'кое-кто' aus einer Gruppe nutzt man 'manche'. Es wird wie ein Demonstrativpronomen dekliniert."
+   },
+   "contrast": {
+    "ru": "Русский: Дай мне немного воды. / Некоторые люди... Немецкий: Gib mir etwas Wasser. / Manche Menschen...",
+    "de": "Russisch: Дай мне немного воды. / Некоторые люди... Deutsch: Gib mir etwas Wasser. / Manche Menschen..."
+   },
+   "examples": [
+    {
+     "l1": "Я хочу немного сахара.",
+     "l2": "Ich möchte etwas Zucker."
+    },
+    {
+     "l1": "Некоторые книги интересные.",
+     "l2": "Manche Bücher sind interessant.",
+     "hint": {
+      "ru": "manche + Plural",
+      "de": "manche + Plural"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich brauche ein etwas Brot.",
+    "correct": "Ich brauche etwas Brot.",
+    "why": {
+     "ru": "'etwas' уже означает неопределенное количество, артикль 'ein' перед ним не нужен.",
+     "de": "'etwas' bedeutet bereits eine unbestimmte Menge, ein Artikel davor ist falsch."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Некоторые студенты спят.'",
+     "de": "Übersetze: 'Некоторые студенты спят.'"
+    },
+    "solution": "Manche Studenten schlafen.",
+    "accepted": [
+     "Manche Schüler schlafen."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_de_det_001"
+   ],
+   "tags": [
+    "quantifiers",
+    "etwas",
+    "manche"
+   ]
+  },
+  {
+   "id": "gr_a1_de_pro_001",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 10,
+   "title": {
+    "ru": "Личные местоимения в Akkusativ",
+    "de": "Personalpronomen im Akkusativ"
+   },
+   "summary": {
+    "ru": "После глаголов и предлогов местоимения меняют форму (mich, dich, ihn).",
+    "de": "Nach Verben und Präpositionen ändern Pronomen ihre Form (mich, dich, ihn)."
+   },
+   "explanation": {
+    "ru": "В русском языке падежи местоимений (меня, тебе, ему) хорошо знакомы. В немецком языке для прямого дополнения (Akkusativ) используются формы: ich -> mich, du -> dich, er -> ihn, wir -> uns. Эти формы обязательны, если местоимение является объектом действия или стоит после предлогов, требующих Akkusativ (für, ohne, durch).",
+    "de": "Im Russischen sind die Kasusformen vertraut. Im Deutschen nutzt man für das direkte Objekt (Akkusativ) die Formen: ich -> mich, du -> dich, er -> ihn, wir -> uns. Diese Formen sind Pflicht, wenn das Pronomen Objekt ist oder nach Akkusativ-Präpositionen steht."
+   },
+   "contrast": {
+    "ru": "Русский: Он видит меня. Немецкий: Er sieht mich.",
+    "de": "Russisch: Он видит меня. Deutsch: Er sieht mich."
+   },
+   "examples": [
+    {
+     "l1": "Ты любишь меня?",
+     "l2": "Liebst du mich?"
+    },
+    {
+     "l1": "Я жду его.",
+     "l2": "Ich warte auf ihn.",
+     "hint": {
+      "ru": "er -> ihn (Akkusativ)",
+      "de": "er -> ihn (Akkusativ)"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Er sieht ich.",
+    "correct": "Er sieht mich.",
+    "why": {
+     "ru": "Объект действия всегда стоит в Akkusativ, поэтому 'ich' становится 'mich'.",
+     "de": "Das Objekt steht im Akkusativ, deshalb wird 'ich' zu 'mich'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Она понимает нас.'",
+     "de": "Übersetze: 'Она понимает нас.'"
+    },
+    "solution": "Sie versteht uns.",
+    "accepted": [
+     "Sie versteht uns."
+    ]
+   },
+   "tags": [
+    "pronouns",
+    "akkusativ",
+    "objects"
+   ]
+  },
+  {
+   "id": "gr_a1_de_pro_002",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 20,
+   "title": {
+    "ru": "Притяжательные местоимения (мой, твой)",
+    "de": "Possessivartikel (mein, dein)"
+   },
+   "summary": {
+    "ru": "Форма зависит от владельца и рода/падежа предмета.",
+    "de": "Die Form hängt vom Besitzer und vom Genus/Kasus des Dings ab."
+   },
+   "explanation": {
+    "ru": "Притяжательные местоимения в немецком (mein, dein, sein, ihr, unser, euer) показывают принадлежность. Их окончания зависят от рода, числа и падежа существительного, к которому они относятся. Это похоже на русские окончания (моего, моей), но систему нужно учить заново, особенно для Akkusativ и Dativ.",
+    "de": "Possessivartikel (mein, dein, sein, ihr, unser, euer) zeigen Besitz. Ihre Endungen richten sich nach Genus, Numerus und Kasus des Nomens. Das ist ähnlich wie im Russischen, aber das System für Akkusativ und Dativ muss man neu lernen."
+   },
+   "contrast": {
+    "ru": "Русский: Мой стол / Мою книгу. Немецкий: Mein Tisch / Mein Buch (Akkusativ).",
+    "de": "Russisch: Мой стол / Мою книгу. Deutsch: Mein Tisch / Mein Buch (Akkusativ)."
+   },
+   "examples": [
+    {
+     "l1": "Это моя машина.",
+     "l2": "Das ist mein Auto.",
+     "hint": {
+      "ru": "das Auto -> mein",
+      "de": "das Auto -> mein"
+     }
+    },
+    {
+     "l1": "Я вижу твою собаку.",
+     "l2": "Ich sehe deinen Hund.",
+     "hint": {
+      "ru": "der Hund (Akk) -> deinen",
+      "de": "der Hund (Akk) -> deinen"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich sehe mein Hund.",
+    "correct": "Ich sehe meinen Hund.",
+    "why": {
+     "ru": "'Hund' мужского рода и стоит в Akkusativ, поэтому 'mein' получает окончание -en.",
+     "de": "'Hund' ist maskulin und steht im Akkusativ, deshalb bekommt 'mein' die Endung -en."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Это наш дом.'",
+     "de": "Übersetze: 'Это наш дом.'"
+    },
+    "solution": "Das ist unser Haus.",
+    "accepted": [
+     "Das ist unser Haus."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_de_nou_001"
+   ],
+   "tags": [
+    "possessives",
+    "endings",
+    "akkusativ"
+   ]
+  },
+  {
+   "id": "gr_a1_de_pro_003",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 30,
+   "title": {
+    "ru": "Вежливое 'Sie' против 'du'",
+    "de": "Höfliches 'Sie' vs. 'du'"
+   },
+   "summary": {
+    "ru": "Немецкое 'Sie' (Вы) всегда пишется с большой буквы и требует глагола во мн. числе.",
+    "de": "Das deutsche 'Sie' wird immer großgeschrieben und verlangt das Verb im Plural."
+   },
+   "explanation": {
+    "ru": "В русском языке 'Вы' используется как для одного, так и для нескольких лиц. В немецком языке вежливая форма 'Sie' совпадает с местоимением 'они' (sie) по форме глагола, но всегда пишется с заглавной буквы. Это важно для переписки и официального общения. Глагол стоит во множественном числе (Sie kommen).",
+    "de": "Im Russischen nutzt man 'Вы' für eine oder mehrere Personen. Im Deutschen entspricht das höfliche 'Sie' der Verbform von 'sie' (Plural), wird aber immer großgeschrieben. Das ist wichtig für Briefe und formelle Situationen. Das Verb steht im Plural (Sie kommen)."
+   },
+   "contrast": {
+    "ru": "Русский: Вы говорите (ед. и мн.). Немецкий: Sie sprechen (только вежливое ед./мн.).",
+    "de": "Russisch: Вы sprechen. Deutsch: Sie sprechen (nur höflich)."
+   },
+   "examples": [
+    {
+     "l1": "Как Вас зовут?",
+     "l2": "Wie heißen Sie?",
+     "hint": {
+      "ru": "Sie с большой буквы",
+      "de": "Sie großgeschrieben"
+     }
+    },
+    {
+     "l1": "Вы (друзья) идете в кино?",
+     "l2": "Geht ihr ins Kino?",
+     "hint": {
+      "ru": "ihr для группы друзей",
+      "de": "ihr für eine Gruppe Freunde"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Wie heißen sie?",
+    "correct": "Wie heißen Sie?",
+    "why": {
+     "ru": "Если вы обращаетесь к человеку вежливо, 'Sie' должно быть с большой буквы, иначе это 'они'.",
+     "de": "Bei höflicher Anrede muss 'Sie' großgeschrieben werden, sonst bedeutet es 'они'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите (вежливо): 'Вы понимаете меня?'",
+     "de": "Übersetze (höflich): 'Вы понимаете меня?'"
+    },
+    "solution": "Verstehen Sie mich?",
+    "accepted": [
+     "Verstehen Sie mich?"
+    ]
+   },
+   "tags": [
+    "politeness",
+    "sie_du",
+    "pronouns"
+   ]
+  },
+  {
+   "id": "gr_a1_de_adj_001",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 10,
+   "title": {
+    "ru": "Склонение прилагательных после артиклей",
+    "de": "Adjektivdeklination nach Artikeln"
+   },
+   "summary": {
+    "ru": "Прилагательные получают окончания в зависимости от артикля и падежа.",
+    "de": "Adjektive bekommen Endungen je nach Artikel und Kasus."
+   },
+   "explanation": {
+    "ru": "В русском языке прилагательные согласуются с существительным. В немецком языке окончания прилагательных зависят от того, какой артикль стоит перед ними. После определенного артикля (der/die/das) прилагательное в Nominativ получает окончание -e или -en. В Akkusativ мужской род требует -en. Это одна из самых сложных тем на уровне A1.",
+    "de": "Im Russischen passen sich Adjektive an. Im Deutschen hängen die Endungen vom Artikel ab. Nach bestimmtem Artikel bekommt das Adjektiv im Nominativ meist -e oder -en. Im Akkusativ Maskulin verlangt es -en. Das ist ein schweres Thema auf A1."
+   },
+   "contrast": {
+    "ru": "Русский: Красивый стол / Красивую книгу. Немецкий: Der schöne Tisch / Den schönen Tisch.",
+    "de": "Russisch: Красивый стол. Deutsch: Der schöne Tisch / Den schönen Tisch."
+   },
+   "examples": [
+    {
+     "l1": "Хороший день.",
+     "l2": "Der gute Tag.",
+     "hint": {
+      "ru": "Nominativ, maskulin",
+      "de": "Nominativ, maskulin"
+     }
+    },
+    {
+     "l1": "Я вижу хорошего мужчину.",
+     "l2": "Ich sehe den guten Mann.",
+     "hint": {
+      "ru": "Akkusativ, maskulin -> -en",
+      "de": "Akkusativ, maskulin -> -en"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich sehe der gut Mann.",
+    "correct": "Ich sehe den guten Mann.",
+    "why": {
+     "ru": "В Akkusativ мужского рода и артикль, и прилагательное меняют форму.",
+     "de": "Im Akkusativ Maskulin ändern sich sowohl der Artikel als auch die Adjektivendung."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Вставьте окончание: 'Das ist ein neu___ Auto.'",
+     "de": "Setze die Endung ein: 'Das ist ein neu___ Auto.'"
+    },
+    "solution": "neues",
+    "accepted": [
+     "Das ist ein neues Auto."
+    ]
+   },
+   "tags": [
+    "adjective_endings",
+    "deklination",
+    "akkusativ"
+   ]
+  },
+  {
+   "id": "gr_a1_de_adj_002",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 20,
+   "title": {
+    "ru": "Степени сравнения: -er и am ...sten",
+    "de": "Komparation: -er und am ...sten"
+   },
+   "summary": {
+    "ru": "Сравнительная степень с '-er', превосходная с 'am ...sten'.",
+    "de": "Komparativ mit '-er', Superlativ mit 'am ...sten'."
+   },
+   "explanation": {
+    "ru": "В русском языке используются слова 'более' или суффиксы (-ее, -е). В немецком языке для сравнительной степени к прилагательному добавляется суффикс '-er' и союз 'als' (чем). Для превосходной степени используется конструкция 'am ...sten' (в роли наречия) или 'der/die/das ...ste' (в роли прилагательного). Короткие прилагательные часто получают умлаут (alt -> älter).",
+    "de": "Im Russischen nutzt man 'более' oder Suffixe. Im Deutschen fügt man für den Komparativ '-er' und das Wort 'als' hinzu. Für den Superlativ nutzt man 'am ...sten' (als Adverb) oder 'der/die/das ...ste' (als Adjektiv). Kurze Adjektive bekommen oft einen Umlaut (alt -> älter)."
+   },
+   "contrast": {
+    "ru": "Русский: быстрее, самый быстрый. Немецкий: schneller, am schnellsten.",
+    "de": "Russisch: быстрее, самый schnelle. Deutsch: schneller, am schnellsten."
+   },
+   "examples": [
+    {
+     "l1": "Мой дом больше, чем твой.",
+     "l2": "Mein Haus ist größer als deins.",
+     "hint": {
+      "ru": "groß -> größer",
+      "de": "groß -> größer"
+     }
+    },
+    {
+     "l1": "Он бегает быстрее всех.",
+     "l2": "Er läuft am schnellsten.",
+     "hint": {
+      "ru": "am ...sten для наречий",
+      "de": "am ...sten für Adverbien"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Er ist mehr groß als ich.",
+    "correct": "Er ist größer als ich.",
+    "why": {
+     "ru": "В немецком не используется слово 'mehr' для степеней сравнения прилагательных.",
+     "de": "Im Deutschen nutzt man nicht 'mehr' für den Komparativ von Adjektiven."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Эта машина самая быстрая.'",
+     "de": "Übersetze: 'Эта машина самая быстрая.'"
+    },
+    "solution": "Dieses Auto ist das schnellste.",
+    "accepted": [
+     "Dieses Auto ist am schnellsten."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_de_adj_001"
+   ],
+   "tags": [
+    "comparison",
+    "komparativ",
+    "superlativ"
+   ]
+  },
+  {
+   "id": "gr_a1_de_prp_001",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 10,
+   "title": {
+    "ru": "Предлоги места с Dativ и Akkusativ (Wechselpräpositionen)",
+    "de": "Wechselpräpositionen: Dativ und Akkusativ"
+   },
+   "summary": {
+    "ru": "Dativ для вопроса 'где?', Akkusativ для вопроса 'куда?'",
+    "de": "Dativ für 'wo?', Akkusativ für 'wohin?'"
+   },
+   "explanation": {
+    "ru": "Девять предлогов (in, an, auf, über, unter, vor, hinter, neben, zwischen) требуют Dativ, если описывают статичное местоположение (отвечают на вопрос 'где?'). Если описывается направление или движение (вопрос 'куда?'), они требуют Akkusativ. В русском языке это различие часто передается разными предлогами (в/на + Prep. vs в/на + Akk.).",
+    "de": "Neun Präpositionen (in, an, auf, etc.) verlangen den Dativ, wenn sie einen statischen Ort beschreiben (Frage: 'wo?'). Bei einer Richtung oder Bewegung (Frage: 'wohin?') verlangen sie den Akkusativ. Im Russischen nutzt man oft unterschiedliche Präpositionen oder Kasus."
+   },
+   "contrast": {
+    "ru": "Русский: Я в парке (где?) / Я иду в парк (куда?). Немецкий: Im Park (Dat) / In den Park (Akk).",
+    "de": "Russisch: Я в парке / Я иду в парк. Deutsch: Im Park (Dat) / In den Park (Akk)."
+   },
+   "examples": [
+    {
+     "l1": "Книга лежит на столе.",
+     "l2": "Das Buch liegt auf dem Tisch.",
+     "hint": {
+      "ru": "wo? -> Dativ",
+      "de": "wo? -> Dativ"
+     }
+    },
+    {
+     "l1": "Я кладу книгу на стол.",
+     "l2": "Ich lege das Buch auf den Tisch.",
+     "hint": {
+      "ru": "wohin? -> Akkusativ",
+      "de": "wohin? -> Akkusativ"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich gehe in dem Park.",
+    "correct": "Ich gehe in den Park.",
+    "why": {
+     "ru": "Глагол 'gehen' обозначает движение (wohin?), поэтому нужен Akkusativ.",
+     "de": "Das Verb 'gehen' zeigt eine Bewegung (wohin?), deshalb braucht man den Akkusativ."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Кошка спит под кроватью.'",
+     "de": "Übersetze: 'Кошка спит под кроватью.'"
+    },
+    "solution": "Die Katze schläft unter dem Bett.",
+    "accepted": [
+     "Die Katze schläft unter dem Bett."
+    ]
+   },
+   "tags": [
+    "prepositions",
+    "wo_wohin",
+    "dativ_akkusativ"
+   ]
+  },
+  {
+   "id": "gr_a1_de_prp_002",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 20,
+   "title": {
+    "ru": "Предлоги времени: um, am, im",
+    "de": "Zeitpräpositionen: um, am, im"
+   },
+   "summary": {
+    "ru": "um для часов, am для дней, im для месяцев и сезонов.",
+    "de": "um für Uhrzeiten, am für Tage, im für Monate und Jahreszeiten."
+   },
+   "explanation": {
+    "ru": "В русском языке для времени используется один предлог 'в' (в 8 часов, в понедельник, в мае). В немецком языке предлоги строго разделены. 'Um' используется только с точным временем (um 8 Uhr). 'Am' (сокращение от an dem) используется с днями недели и частями дня (am Montag, am Morgen). 'Im' (in dem) используется с месяцами, временами года и годами (im Mai, im Winter).",
+    "de": "Im Russischen nutzt man oft nur 'в'. Im Deutschen sind die Präpositionen streng geteilt. 'Um' nutzt man nur für Uhrzeiten. 'Am' nutzt man für Wochentage und Tageszeiten. 'Im' nutzt man für Monate, Jahreszeiten und Jahre."
+   },
+   "contrast": {
+    "ru": "Русский: в 8 часов / в понедельник / в мае. Немецкий: um 8 Uhr / am Montag / im Mai.",
+    "de": "Russisch: в 8 часов / в понедельник / im Mai. Deutsch: um 8 Uhr / am Montag / im Mai."
+   },
+   "examples": [
+    {
+     "l1": "Фильм начинается в 8 часов.",
+     "l2": "Der Film beginnt um 8 Uhr."
+    },
+    {
+     "l1": "Мы работаем в понедельник.",
+     "l2": "Wir arbeiten am Montag.",
+     "hint": {
+      "ru": "am + Tag",
+      "de": "am + Tag"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich komme in Montag.",
+    "correct": "Ich komme am Montag.",
+    "why": {
+     "ru": "С днями недели всегда используется предлог 'am', а не 'in'.",
+     "de": "Mit Wochentagen nutzt man immer 'am', niemals 'in'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Вставьте предлог: 'Ich habe ___ Winter Geburtstag.'",
+     "de": "Setze die Präposition ein: 'Ich habe ___ Winter Geburtstag.'"
+    },
+    "solution": "im",
+    "accepted": [
+     "im"
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_de_prp_001"
+   ],
+   "tags": [
+    "time_prepositions",
+    "um_am_im",
+    "temporal"
+   ]
+  },
+  {
+   "id": "gr_a1_de_prp_003",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 30,
+   "title": {
+    "ru": "Предлоги, требующие Dativ (mit, nach, aus, zu)",
+    "de": "Präpositionen mit Dativ (mit, nach, aus, zu)"
+   },
+   "summary": {
+    "ru": "Эти предлоги всегда требуют дательного падежа, независимо от смысла.",
+    "de": "Diese Präpositionen verlangen immer den Dativ, egal was der Satz bedeutet."
+   },
+   "explanation": {
+    "ru": "В русском языке предлоги могут управлять разными падежами. В немецком языке есть группа предлогов, которые всегда и без исключений требуют Dativ. К самым важным на уровне A1 относятся: 'mit' (с), 'nach' (после, в направлении городов), 'aus' (из) и 'zu' (к, в учреждения). Артикли и местоимения после них всегда стоят в дательном падеже (dem, der, ihm).",
+    "de": "Im Russischen regieren Präpositionen verschiedene Kasus. Im Deutschen gibt es Präpositionen, die immer den Dativ verlangen. Die wichtigsten auf A1 sind: 'mit', 'nach', 'aus' und 'zu'. Artikel und Pronomen danach stehen immer im Dativ (dem, der, ihm)."
+   },
+   "contrast": {
+    "ru": "Русский: Я иду к врачу (Дат.). Немецкий: Ich gehe zum (zu dem) Arzt.",
+    "de": "Russisch: Я иду к врачу. Deutsch: Ich gehe zum Arzt."
+   },
+   "examples": [
+    {
+     "l1": "Я пью кофе с молоком.",
+     "l2": "Ich trinke Kaffee mit Milch.",
+     "hint": {
+      "ru": "mit + Dativ",
+      "de": "mit + Dativ"
+     }
+    },
+    {
+     "l1": "Она из России.",
+     "l2": "Sie kommt aus Russland.",
+     "hint": {
+      "ru": "aus + Dativ",
+      "de": "aus + Dativ"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich gehe zu den Arzt.",
+    "correct": "Ich gehe zum (zu dem) Arzt.",
+    "why": {
+     "ru": "'zu' всегда требует Dativ, поэтому 'der Arzt' (м.р.) становится 'dem Arzt' (zum).",
+     "de": "'zu' verlangt immer Dativ, deshalb wird 'der Arzt' zu 'dem Arzt' (zum)."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Я еду в Берлин.' (как направление)",
+     "de": "Übersetze: 'Я еду в Берлин.' (als Richtung)"
+    },
+    "solution": "Ich fahre nach Berlin.",
+    "accepted": [
+     "Ich fahre nach Berlin."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_de_prp_001"
+   ],
+   "tags": [
+    "prepositions",
+    "dativ",
+    "mit_nach_aus_zu"
+   ]
+  }
+ ]
+}

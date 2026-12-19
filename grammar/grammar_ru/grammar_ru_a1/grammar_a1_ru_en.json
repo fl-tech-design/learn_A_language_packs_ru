@@ -1,0 +1,2198 @@
+{
+ "schema_version": "2.0.0",
+ "content_version": "0.1.0",
+ "generated": "2026-12-19",
+ "framework": "CEFR",
+ "direction": {
+  "l1": "ru",
+  "l2": "en"
+ },
+ "ui_languages": [
+  "ru"
+ ],
+ "l1_variant": "ru-RU",
+ "l2_variant": "en-GB",
+ "content_status": "draft",
+ "review": {
+  "status": "draft",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "sources": [
+   "CEFR A1 descriptors",
+   "Cambridge English: Key (KET)",
+   "LanguageCert A1",
+   "Trinity GESE Grade 1-2"
+  ]
+ },
+ "field_docs": {
+  "id": "stable, unique, never reuse. Recommendation: L2-prefix, e.g. gr_a1_en_syn_001 | стабильный, уникальный, не использовать повторно. Рекомендация: префикс L2, например gr_a1_en_syn_001",
+  "level": "CEFR level, e.g. A1 | Уровень CEFR, например A1",
+  "category": "ID of a category from categories | ID категории из categories",
+  "order": "Sorting within the category, in steps of 10 | Сортировка внутри категории, с шагом 10",
+  "title": "UI title, keyed by ui_languages | Заголовок UI, ключи ui_languages",
+  "summary": "One sentence for list view, keyed by ui_languages | Одно предложение для списка, ключи ui_languages",
+  "explanation": "Detailed explanation, keyed by ui_languages | Подробное объяснение, ключи ui_languages",
+  "contrast": "Core difference L1 - L2, keyed by ui_languages | Основное отличие L1 - L2, ключи ui_languages",
+  "examples": "List of {l1, l2, hint?}; hint keyed by ui_languages | Список {l1, l2, hint?}; hint с ключами ui_languages",
+  "pitfall": "{wrong, correct, why}; wrong/correct in L2, why keyed by ui_languages | {wrong, correct, why}; wrong/correct на L2, why с ключами ui_languages",
+  "quick_check": "{task (ui_languages), solution (L2), accepted (L2, optional)} | {task (ui_languages), solution (L2), accepted (L2, опционально)}",
+  "prerequisites": "optional, IDs of blocks to read first | опционально, ID блоков для предварительного чтения",
+  "exam_focus": "optional, exam hint, keyed by ui_languages | опционально, подсказка для экзамена, ключи ui_languages",
+  "tags": "free tags for filter/search | свободные теги для фильтра/поиска"
+ },
+ "levels": [
+  "A1"
+ ],
+ "levels_info": [
+  {
+   "level": "A1",
+   "title": {
+    "ru": "Первые шаги",
+    "en": "Beginner"
+   },
+   "can_do": {
+    "ru": "Понимать и строить простые предложения о себе и повседневной жизни.",
+    "en": "Understand and build simple sentences about yourself and everyday life."
+   },
+   "exams": [
+    "Cambridge English: Key (KET)",
+    "LanguageCert A1",
+    "Trinity GESE Grade 1-2"
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "id": "sentence_structure",
+   "order": 1,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "ru": "Структура предложения и порядок слов",
+    "en": "Sentence structure and word order"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "verbs_tenses",
+   "order": 2,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "ru": "Глаголы и времена",
+    "en": "Verbs and tenses"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "be_and_have",
+   "order": 3,
+   "scope": "en",
+   "parent": "verbs_tenses",
+   "title": {
+    "ru": "be и have",
+    "en": "be and have"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "modal_verbs",
+   "order": 4,
+   "scope": "en",
+   "parent": "verbs_tenses",
+   "title": {
+    "ru": "Модальные глаголы",
+    "en": "Modal verbs"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "questions_negation",
+   "order": 5,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "ru": "Вопросы и отрицание",
+    "en": "Questions and negation"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "nouns_articles",
+   "order": 6,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "ru": "Существительные",
+    "en": "Nouns"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "articles_usage",
+   "order": 7,
+   "scope": "en",
+   "parent": null,
+   "title": {
+    "ru": "Артикли",
+    "en": "Articles"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "determiners_quantifiers",
+   "order": 8,
+   "scope": "shared",
+   "parent": "nouns_articles",
+   "title": {
+    "ru": "Определители и квантификаторы",
+    "en": "Determiners and quantifiers"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "pronouns",
+   "order": 9,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "ru": "Местоимения",
+    "en": "Pronouns"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "adjectives_adverbs",
+   "order": 10,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "ru": "Прилагательные, наречия, степени сравнения",
+    "en": "Adjectives, adverbs, comparison"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "prepositions",
+   "order": 11,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "ru": "Предлоги",
+    "en": "Prepositions"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "conjunctions",
+   "order": 12,
+   "scope": "shared",
+   "parent": "sentence_structure",
+   "title": {
+    "ru": "Союзы",
+    "en": "Conjunctions"
+   },
+   "levels": [
+    "A1"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "id": "gr_a1_en_syn_001",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 10,
+   "title": {
+    "ru": "Фиксированный порядок слов: подлежащее - сказуемое - дополнение",
+    "en": "Fixed word order: subject - verb - object"
+   },
+   "summary": {
+    "ru": "В английском порядок слов строгий, в русском — свободный.",
+    "en": "English orders by function, Russian by emphasis."
+   },
+   "explanation": {
+    "ru": "Английское повествовательное предложение следует схеме подлежащее - сказуемое - дополнение: 'I read a book.' Первое место почти всегда занимает подлежащее. В русском языке порядок слов свободный и зависит от логического ударения: 'Книгу читаю я', 'Я читаю книгу'. В английском языке порядок остается неизменным: 'Today I read a book.' Кроме того, английский не разделяет глагол и дополнение: 'I read a book every day', а не 'I read every day a book'.",
+    "en": "An English statement follows the pattern subject - verb - object: 'I read a book.' The first position is almost always the subject. In Russian, word order is flexible and depends on emphasis. English keeps the order: 'Today I read a book.' English also keeps verb and object together: 'I read a book every day', never 'I read every day a book'."
+   },
+   "contrast": {
+    "ru": "Русский: свободный порядок слов, глагол может перемещаться. Английский: жесткая структура SVO, вспомогательный и основной глагол остаются вместе.",
+    "en": "Russian: flexible word order. English: rigid subject - verb - object, auxiliary and main verb stay together."
+   },
+   "examples": [
+    {
+     "l1": "Я учу английский каждый день.",
+     "l2": "I learn English every day.",
+     "hint": {
+      "ru": "обстоятельство времени в конце",
+      "en": "time expression at the end"
+     }
+    },
+    {
+     "l1": "Каждый день я учу английский.",
+     "l2": "Every day I learn English.",
+     "hint": {
+      "ru": "без инверсии подлежащего и глагола",
+      "en": "no swap of subject and verb"
+     }
+    },
+    {
+     "l1": "Я прочитал эту книгу.",
+     "l2": "I have read this book.",
+     "hint": {
+      "ru": "have read остаются вместе",
+      "en": "have read stays together"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Today learn I English.",
+    "correct": "Today I learn English.",
+    "why": {
+     "ru": "После обстоятельства времени в начале предложения в английском идет подлежащее, а не глагол.",
+     "en": "After a fronted time expression, English puts the subject next, not the verb."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите как привычку: 'Каждый день я варю суп.'",
+     "en": "Translate as a habit: 'Каждый день я варю суп.'"
+    },
+    "solution": "Every day I cook soup.",
+    "accepted": [
+     "I cook soup every day."
+    ]
+   },
+   "exam_focus": {
+    "ru": "Порядок SVO часто проверяется в экзаменах A1 при построении предложений.",
+    "en": "Subject-verb-object order is regularly tested in A1 exams in sentence building."
+   },
+   "tags": [
+    "word_order",
+    "svo",
+    "syntax"
+   ]
+  },
+  {
+   "id": "gr_a1_en_syn_002",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 20,
+   "title": {
+    "ru": "there is / there are вместо 'есть' или без глагола",
+    "en": "there is / there are instead of 'есть'"
+   },
+   "summary": {
+    "ru": "Английский говорит 'there is', никогда 'it is'. Настоящее подлежащее идет после.",
+    "en": "English says 'there is', never 'it is'. The real subject comes after."
+   },
+   "explanation": {
+    "ru": "В русском используется 'есть' или просто отсутствие глагола: 'В парке есть скамейка' или 'В парке скамейка'. В английском для этого используется there is/there are, за которым следует сам предмет: 'There is a park.' Важно: глагол согласуется с тем, что идет после него: 'There is a car' (ед. ч.), 'There are two cars' (мн. ч.). В вопросе 'is' выносится на первое место: 'Is there a park near here?'",
+    "en": "Russian uses 'есть' or omits the verb: 'В парке скамейка.' English uses there is/there are, followed by the thing itself: 'There is a park.' The verb agrees with what comes after: 'There is a car' (singular), 'There are two cars' (plural). In a question, 'is' moves to the front: 'Is there a park near here?'"
+   },
+   "contrast": {
+    "ru": "Русский: 'есть' или нулевая связка. Английский: there is/there are + предмет, глагол зависит от количества.",
+    "en": "Russian: 'есть' or zero copula. English: there is/there are + thing, the verb follows the quantity."
+   },
+   "examples": [
+    {
+     "l1": "Рядом есть супермаркет.",
+     "l2": "There is a supermarket nearby.",
+     "hint": {
+      "ru": "единственное число: there is",
+      "en": "singular: there is"
+     }
+    },
+    {
+     "l1": "Здесь есть кафе?",
+     "l2": "Is there a cafe here?",
+     "hint": {
+      "ru": "вопрос: is в начале",
+      "en": "question: is at the front"
+     }
+    },
+    {
+     "l1": "В доме две ванные комнаты.",
+     "l2": "There are two bathrooms in the house.",
+     "hint": {
+      "ru": "множественное число: there are",
+      "en": "plural: there are"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "It is a supermarket nearby.",
+    "correct": "There is a supermarket nearby.",
+    "why": {
+     "ru": "'It is' указывает на конкретный предмет. Для констатации факта наличия чего-либо используется there is/there are.",
+     "en": "'It is' points to a specific thing. To state the existence of something, use there is/there are."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Здесь есть аптека?'",
+     "en": "Translate: 'Здесь есть аптека?'"
+    },
+    "solution": "Is there a pharmacy here?",
+    "accepted": [
+     "Is there a chemist's here?"
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_en_syn_001"
+   ],
+   "tags": [
+    "there_is",
+    "existential",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_en_syn_003",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 30,
+   "title": {
+    "ru": "Повелительное наклонение: глагол в начале, без подлежащего",
+    "en": "Imperative: verb first, no subject"
+   },
+   "summary": {
+    "ru": "Английский говорит 'Open the door!' — без подлежащего и без 'do'.",
+    "en": "English says 'Open the door!' – no subject and no 'do' in affirmative imperatives."
+   },
+   "explanation": {
+    "ru": "Повелительное наклонение обращено к одному или нескольким лицам. В русском языке глагол стоит в начале: 'Открой дверь!' или вежливо 'Откройте, пожалуйста!'. Английский берет начальную форму глагола и ставит ее в начало без подлежащего: 'Open the door!' Вежливость передается через 'please' ('Please open the door.'). Вспомогательный глагол 'do' появляется только в отрицании: 'Don't open the door.' — никогда в утверждении.",
+    "en": "The imperative addresses one person or several. Russian starts with the verb: 'Открой дверь!' or polite 'Откройте, пожалуйста!' English uses the base form of the verb and puts it at the front without a subject: 'Open the door!' Politeness comes from 'please' ('Please open the door.'). 'Do' appears only in the negative: 'Don't open the door.' – never in the affirmative imperative."
+   },
+   "contrast": {
+    "ru": "Русский: глагол в начале, частицы или 'пожалуйста'. Английский: базовая форма в начале, нет подлежащего, нет 'do' в утверждении; отрицание с 'don't'.",
+    "en": "Russian: verb first, particles or 'please'. English: base form first, no subject, no 'do' in the affirmative; negative with 'don't'."
+   },
+   "examples": [
+    {
+     "l1": "Открой дверь!",
+     "l2": "Open the door!",
+     "hint": {
+      "ru": "базовая форма, без подлежащего",
+      "en": "base form, no subject"
+     }
+    },
+    {
+     "l1": "Садитесь, пожалуйста.",
+     "l2": "Please sit down.",
+     "hint": {
+      "ru": "'please' заменяет вежливую форму",
+      "en": "'please' covers the polite form"
+     }
+    },
+    {
+     "l1": "Не открывай окно!",
+     "l2": "Don't open the window!",
+     "hint": {
+      "ru": "отрицание с don't",
+      "en": "negative with don't"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "You open the door!",
+    "correct": "Open the door!",
+    "why": {
+     "ru": "В утверждении повелительного наклонения 'you' не ставится. Подлежащее опускается, как и в русском.",
+     "en": "The affirmative imperative takes no 'you'. Both languages drop the subject."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Закрой дверь, пожалуйста.'",
+     "en": "Translate: 'Закрой дверь, пожалуйста.'"
+    },
+    "solution": "Close the door, please.",
+    "accepted": [
+     "Please close the door."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_en_syn_001"
+   ],
+   "tags": [
+    "imperative",
+    "word_order",
+    "politeness"
+   ]
+  },
+  {
+   "id": "gr_a1_en_con_001",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 10,
+   "title": {
+    "ru": "and, but, or, because: связь без изменения порядка слов",
+    "en": "and, but, or, because: linking without a verb shift"
+   },
+   "summary": {
+    "ru": "Русское 'потому что' не меняет порядок слов, и английское 'because' тоже.",
+    "en": "Russian 'потому что' keeps normal word order, and English 'because' does the same."
+   },
+   "explanation": {
+    "ru": "Самые частые союзы: 'and' (и), 'but' (но), 'or' (или) и 'because' (потому что). Они соединяют слова или простые предложения и не меняют порядок слов: 'I am tired but happy.' После 'because' сохраняется обычная схема подлежащее-сказуемое: 'I am tired because I work a lot.' В русском языке порядок слов после 'потому что' тоже прямой, поэтому здесь языки совпадают, в отличие от немецкого.",
+    "en": "The most common linking words are 'and', 'but', 'or' and 'because'. They link words or main clauses and leave the word order untouched: 'I am tired but happy.' With 'because' the normal subject-verb-object order stays: 'I am tired because I work a lot.' Russian also keeps direct word order after 'потому что', so the languages match here."
+   },
+   "contrast": {
+    "ru": "Русский: 'потому что' + обычный порядок слов. Английский: 'because' + обычный порядок слов.",
+    "en": "Russian: 'потому что' + normal clause. English: 'because' + normal subject - verb - object clause."
+   },
+   "examples": [
+    {
+     "l1": "Я люблю чай и кофе.",
+     "l2": "I like tea and coffee."
+    },
+    {
+     "l1": "Я устал, но счастлив.",
+     "l2": "I am tired but happy."
+    },
+    {
+     "l1": "Я учу английский, потому что он мне нужен.",
+     "l2": "I learn English because I need it.",
+     "hint": {
+      "ru": "порядок слов не меняется",
+      "en": "word order stays the same"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I learn English because need I it.",
+    "correct": "I learn English because I need it.",
+    "why": {
+     "ru": "Иногда изучающие путают английский с немецким и ставят глагол в конец. В английском после 'because' порядок слов прямой.",
+     "en": "Learners sometimes confuse English with German and put the verb at the end. In English, word order after 'because' is direct."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Я остаюсь дома, потому что идет дождь.'",
+     "en": "Translate: 'Я остаюсь дома, потому что идет дождь.'"
+    },
+    "solution": "I stay at home because it is raining.",
+    "accepted": [
+     "I stay at home because it rains.",
+     "I'm staying at home because it's raining."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_en_syn_001"
+   ],
+   "tags": [
+    "conjunctions",
+    "because",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_en_vrb_001",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 10,
+   "title": {
+    "ru": "Present simple: привычки и факты",
+    "en": "Present simple: habits and facts"
+   },
+   "summary": {
+    "ru": "Одно русское настоящее время, две английские формы — плюс -s для he/she/it.",
+    "en": "One Russian present tense, two English forms – plus the -s for he/she/it."
+   },
+   "explanation": {
+    "ru": "В русском языке только одно настоящее время: 'Я работаю' может означать и процесс, и факт. Английский разделяет эти задачи: для привычек, фактов и расписаний используется present simple ('I work every day'), а для того, что происходит прямо сейчас — present progressive ('I am working now'). Важно: в третьем лице единственного числа к глаголу добавляется -s: 'She works.' В вопросах и отрицаниях с do/does глагол возвращается в начальную форму.",
+    "en": "Russian has only one present tense: 'Я работаю' covers both habits and actions happening now. English splits these jobs: use the present simple for habits, facts and timetables ('I work every day'), and the present progressive for actions happening now ('I am working now'). Remember the third-person -s: he/she/it works. In questions and negatives with do/does the verb returns to its base form."
+   },
+   "contrast": {
+    "ru": "Русский: работаю / работаю сейчас — одна форма с окончаниями для всех лиц. Английский: work / am working — две формы; 3-е лицо с -s (he works).",
+    "en": "Russian: работаю / работаю сейчас – one form with endings for all persons. English: work / am working – two forms; third person ends in -s (he works)."
+   },
+   "examples": [
+    {
+     "l1": "Я пью кофе каждое утро.",
+     "l2": "I drink coffee every morning."
+    },
+    {
+     "l1": "Она пьет чай каждое утро.",
+     "l2": "She drinks tea every morning.",
+     "hint": {
+      "ru": "-s с she",
+      "en": "-s with she"
+     }
+    },
+    {
+     "l1": "Вода кипит при 100 градусах.",
+     "l2": "Water boils at 100 degrees."
+    }
+   ],
+   "pitfall": {
+    "wrong": "She drink tea.",
+    "correct": "She drinks tea.",
+    "why": {
+     "ru": "Отсутствие -s у he/she/it — самая частая ошибка новичков, которая штрафуется на экзаменах.",
+     "en": "The missing -s with he/she/it is the most common beginner error and is penalised in exams."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Вставьте правильную форму: 'My brother ___ (play) football on Sundays.'",
+     "en": "Fill in the correct form: 'My brother ___ (play) football on Sundays.'"
+    },
+    "solution": "plays",
+    "accepted": []
+   },
+   "exam_focus": {
+    "ru": "Окончание -s в 3-м лице ед. ч. — ключевой пункт экзаменов A1.",
+    "en": "The third-person -s is a core A1 exam item."
+   },
+   "tags": [
+    "present_simple",
+    "third_person_s",
+    "habits"
+   ]
+  },
+  {
+   "id": "gr_a1_en_vrb_002",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 20,
+   "title": {
+    "ru": "Present progressive: то, что происходит прямо сейчас",
+    "en": "Present progressive: what is happening right now"
+   },
+   "summary": {
+    "ru": "Для 'сейчас' нужен be + -ing: 'I am working', а не 'I work now'.",
+    "en": "Right-now sentences need be + -ing: 'I am working', not 'I work now'."
+   },
+   "explanation": {
+    "ru": "Когда в русском имеется в виду 'прямо сейчас' или 'в данный момент', в английском нельзя использовать только simple present: 'Я читаю (сейчас)' — это 'I am reading', а не 'I read now'. Форма строится как be (am/is/are) + глагол с -ing. Некоторые глаголы почти не используются с -ing: like, want, know, need — 'I want coffee', а не 'I am wanting coffee'.",
+    "en": "When Russian means 'right now', English cannot use the simple present alone: 'Я читаю (сейчас)' is 'I am reading', not 'I read now'. The form is be (am/is/are) + verb with -ing. Some verbs rarely take -ing: like, want, know, need – 'I want coffee', not 'I am wanting coffee'."
+   },
+   "contrast": {
+    "ru": "Русский: простое настоящее ('Я читаю') покрывает оба смысла. Английский: только be + -ing выражает 'прямо сейчас'.",
+    "en": "Russian: the plain present ('Я читаю') covers both meanings. English: only be + -ing expresses 'right now'."
+   },
+   "examples": [
+    {
+     "l1": "Я работаю (прямо сейчас).",
+     "l2": "I am working now.",
+     "hint": {
+      "ru": "am + -ing для 'сейчас'",
+      "en": "am + -ing for 'now'"
+     }
+    },
+    {
+     "l1": "Что ты делаешь (сейчас)?",
+     "l2": "What are you doing?",
+     "hint": {
+      "ru": "вопрос: are в начало",
+      "en": "question: are moves to the front"
+     }
+    },
+    {
+     "l1": "Я люблю кофе.",
+     "l2": "I like coffee.",
+     "hint": {
+      "ru": "like не идет с -ing",
+      "en": "like does not take -ing"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I read now.",
+    "correct": "I am reading now.",
+    "why": {
+     "ru": "Там, где подразумевается 'прямо сейчас', английский требует форму be + -ing; simple present используется для привычек.",
+     "en": "'Right now' requires the progressive be + -ing; the simple present is for habits."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Она сейчас спит.'",
+     "en": "Translate: 'Она сейчас спит.'"
+    },
+    "solution": "She is sleeping now.",
+    "accepted": [
+     "She is sleeping."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_en_vrb_001",
+    "gr_a1_en_bhv_001"
+   ],
+   "tags": [
+    "present_progressive",
+    "ing",
+    "now"
+   ]
+  },
+  {
+   "id": "gr_a1_en_vrb_003",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 30,
+   "title": {
+    "ru": "would like: вежливее, чем want",
+    "en": "would like: politer than want"
+   },
+   "summary": {
+    "ru": "'I'd like a coffee' соответствует 'Я бы хотел кофе' — мягче, чем 'I want'.",
+    "en": "'I'd like a coffee' matches 'Я бы хотел кофе' – softer than 'I want'."
+   },
+   "explanation": {
+    "ru": "Для желаний и вежливых просьб английский использует 'would like' — часто сокращается до 'I'd like'. Это соответствует русскому 'хотел бы' и звучит заметно вежливее, чем 'want'. После 'would like' идет либо существительное ('I'd like a coffee.'), либо инфинитив с 'to' ('I'd like to go home.'). В вопросах 'would' ставится перед подлежащим: 'Would you like some tea?'",
+    "en": "For wishes and polite requests, English uses 'would like' – often contracted to 'I'd like'. It matches Russian 'хотел бы' and sounds noticeably politer than 'want'. 'would like' is followed either by a noun ('I'd like a coffee.') or by a to-infinitive ('I'd like to go home.'). In questions, 'would' comes before the subject: 'Would you like some tea?'"
+   },
+   "contrast": {
+    "ru": "Русский: 'хотел бы' как вежливая форма. Английский: 'would like' вместо 'want'; существительное напрямую, глагол с 'to'.",
+    "en": "Russian: 'хотел бы' as a polite form. English: 'would like' instead of 'want'; noun directly, verb with 'to'."
+   },
+   "examples": [
+    {
+     "l1": "Я бы хотел кофе.",
+     "l2": "I'd like a coffee.",
+     "hint": {
+      "ru": "существительное сразу после would like",
+      "en": "noun straight after would like"
+     }
+    },
+    {
+     "l1": "Я бы хотел пойти домой.",
+     "l2": "I'd like to go home.",
+     "hint": {
+      "ru": "инфинитив с to",
+      "en": "to-infinitive"
+     }
+    },
+    {
+     "l1": "Вы бы хотели чаю?",
+     "l2": "Would you like some tea?",
+     "hint": {
+      "ru": "would перед подлежащим",
+      "en": "would before the subject"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I would like a coffee to drink.",
+    "correct": "I'd like a coffee.",
+    "why": {
+     "ru": "'would like' + существительное не требует дополнительного инфинитива. Русское 'выпить кофе' не переводится дословно.",
+     "en": "'would like' + noun needs no extra infinitive. Russian 'выпить кофе' is not carried over."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите вежливо: 'Я бы хотел воды.'",
+     "en": "Translate politely: 'Я бы хотел воды.'"
+    },
+    "solution": "I'd like a water.",
+    "accepted": [
+     "I would like a water.",
+     "I'd like some water."
+    ]
+   },
+   "tags": [
+    "would_like",
+    "politeness",
+    "requests"
+   ]
+  },
+  {
+   "id": "gr_a1_en_bhv_001",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 10,
+   "title": {
+    "ru": "am / is / are: глагол 'be' нельзя пропускать",
+    "en": "am / is / are: 'be' is never dropped"
+   },
+   "summary": {
+    "ru": "Русский допускает 'Я студент'; английский всегда требует глагол.",
+    "en": "Russian allows 'Я студент'; English always needs am/is/are."
+   },
+   "explanation": {
+    "ru": "Каждое английское предложение требует финитного глагола. В предложениях состояния и описания это глагол be: 'I am tired.', 'The soup is hot.', 'It is cold today.' В русском языке в настоящем времени глагол-связка часто опускается ('Я студент', 'Дом большой'); в английском это неграмматично. Форма зависит от подлежащего: I am, you/we/they are, he/she/it is.",
+    "en": "Every English sentence needs a finite verb. For states and descriptions that verb is be: 'I am tired.', 'The soup is hot.', 'It is cold today.' Russian conversation often drops the verb ('Я студент', 'Дом большой'); in English that is ungrammatical. The form follows the subject: I am, you/we/they are, he/she/it is."
+   },
+   "contrast": {
+    "ru": "Русский: именные сказуемые могут стоять без глагола ('Я студент'). Английский: be обязателен; предложения без глагола не существует.",
+    "en": "Russian: nominal predicates can stand without a verb ('Я студент'). English: be is obligatory; no sentence works without a verb."
+   },
+   "examples": [
+    {
+     "l1": "Я из Москвы.",
+     "l2": "I am from Moscow."
+    },
+    {
+     "l1": "Сегодня холодно.",
+     "l2": "It is cold today.",
+     "hint": {
+      "ru": "погода требует 'it' + is",
+      "en": "weather needs 'it' + is"
+     }
+    },
+    {
+     "l1": "Мы готовы.",
+     "l2": "We are ready.",
+     "hint": {
+      "ru": "we с are",
+      "en": "we takes are"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I tired today.",
+    "correct": "I am tired today.",
+    "why": {
+     "ru": "Без 'am/are/is' предложение неполное — в русском языке такое сокращение работает.",
+     "en": "Without 'am/are/is' the sentence is incomplete – exactly the shortcut Russian allows."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Вставьте правильную форму: 'She ___ my sister.'",
+     "en": "Fill in the correct form: 'She ___ my sister.'"
+    },
+    "solution": "is",
+    "accepted": []
+   },
+   "exam_focus": {
+    "ru": "be — обязательный элемент в любом экзамене A1.",
+    "en": "be is a compulsory building block in every A1 exam."
+   },
+   "tags": [
+    "be",
+    "am_is_are",
+    "states"
+   ]
+  },
+  {
+   "id": "gr_a1_en_bhv_002",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 20,
+   "title": {
+    "ru": "have против be: состояния и эмоции",
+    "en": "have vs. be: states and feelings"
+   },
+   "summary": {
+    "ru": "Состояния вроде голода или холода: в русском 'я голоден' (или 'у меня'), в английском be.",
+    "en": "States like hunger or cold use adjectives with be in English."
+   },
+   "explanation": {
+    "ru": "Многие русские конструкции используют 'у меня есть' или краткие прилагательные: 'Я голоден', 'Мне холодно', 'У меня есть время'. Английский строит их с помощью be + прилагательное: 'I am hungry', 'I am cold', 'I am busy'. Глагол have (иметь) в английском используется для реального владения: 'I have a car', 'I have a brother.' В третьем лице — has.",
+    "en": "Many Russian state sentences use 'у меня есть' or short adjectives: 'Я голоден', 'Мне холодно'. English builds these with be + adjective: 'I am hungry', 'I am cold', 'I am busy'. English have is for real ownership: 'I have a car', 'I have a brother.' Again, the third person is has."
+   },
+   "contrast": {
+    "ru": "Русский: я голоден / мне холодно / у меня есть. Английский: am hungry / am cold — be вместо have; have только для владения.",
+    "en": "Russian: я голоден / мне холодно / у меня есть. English: am hungry / am cold – be instead of have; have only for possessions."
+   },
+   "examples": [
+    {
+     "l1": "Я голоден.",
+     "l2": "I am hungry.",
+     "hint": {
+      "ru": "be + прилагательное",
+      "en": "be + adjective"
+     }
+    },
+    {
+     "l1": "У меня есть брат и сестра.",
+     "l2": "I have a brother and a sister.",
+     "hint": {
+      "ru": "владение/отношения: have",
+      "en": "possession/relationship: have"
+     }
+    },
+    {
+     "l1": "У нее есть время сегодня?",
+     "l2": "Does she have time today?",
+     "hint": {
+      "ru": "вопрос с do",
+      "en": "question with do"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I have hungry.",
+    "correct": "I am hungry.",
+    "why": {
+     "ru": "Русские состояния переводятся английским be + прилагательное: am hungry, am thirsty, am scared.",
+     "en": "Russian states map to be + adjective in English: am hungry, am thirsty, am scared."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Ты хочешь пить?' (дословно: Ты жаждешь?)",
+     "en": "Translate: 'Ты хочешь пить?'"
+    },
+    "solution": "Are you thirsty?",
+    "accepted": [
+     "Do you want something to drink?"
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_en_bhv_001"
+   ],
+   "tags": [
+    "have",
+    "states",
+    "be_vs_have"
+   ]
+  },
+  {
+   "id": "gr_a1_en_bhv_003",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 30,
+   "title": {
+    "ru": "have got: принадлежность в британском английском",
+    "en": "have got: everyday British possession"
+   },
+   "summary": {
+    "ru": "'I've got a car' в повседневном en-GB чаще, чем 'I have a car'.",
+    "en": "'I've got a car' is more common in everyday en-GB than 'I have a car'."
+   },
+   "explanation": {
+    "ru": "В британском английском 'have got' выражает принадлежность и отношения: 'I've got a car.', 'She's got two brothers.' Вопросы и отрицания образуются без 'do': 'Have you got a car?' – 'No, I haven't got a car.' В прошедшем времени и в американском английском преобладает простое 'have': 'I had a car.' Для состояний (голод) 'have got' не подходит: 'I am hungry', а не 'I've got hungry'.",
+    "en": "In British English, 'have got' expresses possession and relationships: 'I've got a car.', 'She's got two brothers.' Questions and negatives are formed without 'do': 'Have you got a car?' – 'No, I haven't got a car.' In the past and in American English, plain 'have' dominates: 'I had a car.' 'have got' does not work for states like hunger: 'I am hungry', not 'I've got hungry'."
+   },
+   "contrast": {
+    "ru": "Русский: 'У меня есть машина'. Английский (en-GB): 'I've got a car' в быту; вопрос без do: 'Have you got...?'",
+    "en": "Russian: 'У меня есть машина'. English (en-GB): 'I've got a car' in everyday use; question without do: 'Have you got...?'"
+   },
+   "examples": [
+    {
+     "l1": "У меня есть машина.",
+     "l2": "I've got a car.",
+     "hint": {
+      "ru": "повседневный en-GB",
+      "en": "everyday en-GB"
+     }
+    },
+    {
+     "l1": "У тебя есть братья или сестры?",
+     "l2": "Have you got any brothers or sisters?",
+     "hint": {
+      "ru": "вопрос без do",
+      "en": "question without do"
+     }
+    },
+    {
+     "l1": "У нее нет времени.",
+     "l2": "She hasn't got any time.",
+     "hint": {
+      "ru": "отрицание с hasn't got",
+      "en": "negative with hasn't got"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Do you have got a car?",
+    "correct": "Have you got a car?",
+    "why": {
+     "ru": "'have got' образует вопросы путем инверсии, а не с помощью 'do'.",
+     "en": "'have got' forms questions by inversion, not with 'do'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'У меня есть брат.'",
+     "en": "Translate: 'У меня есть брат.'"
+    },
+    "solution": "I've got a brother.",
+    "accepted": [
+     "I have got a brother.",
+     "I have a brother."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_en_bhv_002"
+   ],
+   "exam_focus": {
+    "ru": "Экзамены en-GB принимают 'have got' и 'have'; форма вопроса без 'do' ожидается.",
+    "en": "en-GB exams accept 'have got' and 'have' alike; the question form without 'do' is expected."
+   },
+   "tags": [
+    "have_got",
+    "possession",
+    "en_gb"
+   ]
+  },
+  {
+   "id": "gr_a1_en_mdl_001",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 10,
+   "title": {
+    "ru": "Модальные глаголы: без 'to' и без окончаний",
+    "en": "Modal verbs: no 'to', no endings"
+   },
+   "summary": {
+    "ru": "can + базовая форма без 'to', одинаково для всех лиц.",
+    "en": "can + base form, no 'to' and no change of ending for he/she/it."
+   },
+   "explanation": {
+    "ru": "В русском языке модальные глаголы (мочь, должен) сочетаются с инфинитивом: 'Я могу хорошо готовить'. В английском инфинитив ставится сразу после модального глагола: 'I can cook well today.' Между ними никогда не стоит 'to': 'I can swim', а не 'I can to swim'. Модальные глаголы не имеют окончаний: 'She can drive', а не 'She cans drive'.",
+    "en": "Russian joins modal verb + infinitive: 'Я могу хорошо готовить'. English puts the infinitive right after the modal: 'I can cook well today.' There is never a 'to' between the two: 'I can swim', not 'I can to swim'. Modals take no endings: 'She can drive', not 'She cans drive'."
+   },
+   "contrast": {
+    "ru": "Русский: модальный + инфинитив. Английский: модальный + базовая форма сразу после, без 'to' и личных окончаний.",
+    "en": "Russian: modal + infinitive. English: modal + base form right after, with no 'to' and no personal endings."
+   },
+   "examples": [
+    {
+     "l1": "Я умею плавать.",
+     "l2": "I can swim."
+    },
+    {
+     "l1": "Она умеет очень хорошо готовить.",
+     "l2": "She can cook very well.",
+     "hint": {
+      "ru": "нет -s у can",
+      "en": "can takes no -s"
+     }
+    },
+    {
+     "l1": "Тебе нужно завтра рано вставать?",
+     "l2": "Do you have to get up early tomorrow?",
+     "hint": {
+      "ru": "must в вопросах редок; have to — обычный выбор",
+      "en": "must is rare in questions; have to is the everyday choice"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I can to swim.",
+    "correct": "I can swim.",
+    "why": {
+     "ru": "После can/must/should стоит базовая форма без 'to'.",
+     "en": "can/must/should are followed by the bare base form, without 'to'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Он умеет очень быстро бегать.'",
+     "en": "Translate: 'Он умеет очень быстро бегать.'"
+    },
+    "solution": "He can run very fast.",
+    "accepted": []
+   },
+   "tags": [
+    "modal_verbs",
+    "can",
+    "bare_infinitive"
+   ]
+  },
+  {
+   "id": "gr_a1_en_mdl_002",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 20,
+   "title": {
+    "ru": "must not это не 'не обязан' — запрет против свободы",
+    "en": "must not is not 'don't have to' – prohibition vs. freedom"
+   },
+   "summary": {
+    "ru": "must not = запрещено, don't have to = не обязательно. Два разных смысла.",
+    "en": "must not forbids, don't have to frees – two very different meanings."
+   },
+   "explanation": {
+    "ru": "В русском 'не должен' может означать отсутствие необходимости: 'Ты не должен приходить' = 'Это не обязательно'. Английский разделяет эти понятия: must not / mustn't означает запрет ('You mustn't smoke here!' = запрещено!). Отсутствие необходимости передается как don't have to: 'You don't have to come' = можешь, но не обязан.",
+    "en": "In Russian, 'не должен' can negate necessity: 'Ты не должен приходить' = 'It is not necessary.' English separates two messages: must not / mustn't means forbidden ('You mustn't smoke here!'). The absence of necessity is don't have to: 'You don't have to come' = you may, but you need not."
+   },
+   "contrast": {
+    "ru": "Русский: 'не должен' = не обязательно или запрещено (по контексту). Английский: mustn't = запрещено, don't have to = не обязательно.",
+    "en": "Russian: 'не должен' covers both. English: mustn't = forbidden, don't have to = not necessary."
+   },
+   "examples": [
+    {
+     "l1": "Здесь нельзя парковаться.",
+     "l2": "You mustn't park here.",
+     "hint": {
+      "ru": "запрет: mustn't",
+      "en": "prohibition: mustn't"
+     }
+    },
+    {
+     "l1": "Ты не обязан платить, это бесплатно.",
+     "l2": "You don't have to pay, it's free.",
+     "hint": {
+      "ru": "нет необходимости: don't have to",
+      "en": "no necessity: don't have to"
+     }
+    },
+    {
+     "l1": "Я должен сегодня рано встать.",
+     "l2": "I have to get up early today.",
+     "hint": {
+      "ru": "в быту: have to",
+      "en": "everyday usage: have to"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "You mustn't come if you are busy.",
+    "correct": "You don't have to come if you are busy.",
+    "why": {
+     "ru": "mustn't звучит как строгий запрет. Для 'не обязательно' используется don't have to.",
+     "en": "mustn't sounds like a ban. For 'not necessary', use don't have to."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Здесь нельзя фотографировать.'",
+     "en": "Translate: 'Здесь нельзя фотографировать.'"
+    },
+    "solution": "You mustn't take photos here.",
+    "accepted": [
+     "You can't take photos here."
+    ]
+   },
+   "tags": [
+    "must_not",
+    "have_to",
+    "modals"
+   ]
+  },
+  {
+   "id": "gr_a1_en_qst_001",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 10,
+   "title": {
+    "ru": "Вопросы и отрицание с do / does",
+    "en": "Questions and negatives with do / does"
+   },
+   "summary": {
+    "ru": "Английскому нужен помощник: do/does — кроме be и модальных глаголов.",
+    "en": "English needs a helper: do/does – except with be and modal verbs."
+   },
+   "explanation": {
+    "ru": "В русском вопрос строится интонацией или частицей 'ли': 'Ты играешь в теннис?' Отрицание требует только 'не': 'Я не играю.' В английском с большинством глаголов используется вспомогательный do/does: 'Do you play?' и 'I don't play.' Основной глагол остается в базовой форме, а -s переходит на does: 'Does she play?' – 'She doesn't play.' Исключение: be и модальные глаголы обходятся без do.",
+    "en": "In Russian you form a question by intonation or 'ли': 'Ты играешь в теннис?' Negation only needs 'не': 'Я не играю.' With most verbs, English uses the auxiliary do/does: 'Do you play?' and 'I don't play.' The main verb stays in the base form and the -s moves to does: 'Does she play?' – 'She doesn't play.' Exception: be and modal verbs work without do."
+   },
+   "contrast": {
+    "ru": "Русский: интонация или 'не' достаточно. Английский: do/does несет вопрос или отрицание, основной глагол в базовой форме.",
+    "en": "Russian: intonation or 'не' is enough. English: do/does carries the question or negation, main verb in the base form."
+   },
+   "examples": [
+    {
+     "l1": "Ты играешь в теннис?",
+     "l2": "Do you play tennis?"
+    },
+    {
+     "l1": "Она не играет в теннис.",
+     "l2": "She doesn't play tennis.",
+     "hint": {
+      "ru": "does забирает -s",
+      "en": "does carries the -s"
+     }
+    },
+    {
+     "l1": "Ты устал?",
+     "l2": "Are you tired?",
+     "hint": {
+      "ru": "be не требует do",
+      "en": "be needs no do"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Does she plays tennis?",
+    "correct": "Does she play tennis?",
+    "why": {
+     "ru": "Только один маркер на предложение: does уже содержит -s, поэтому основной глагол остается в базовой форме.",
+     "en": "Only one marker per clause: does already carries the -s, so the main verb stays bare."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Сделайте отрицательным: 'He likes coffee.'",
+     "en": "Make it negative: 'He likes coffee.'"
+    },
+    "solution": "He doesn't like coffee.",
+    "accepted": [
+     "He does not like coffee."
+    ]
+   },
+   "exam_focus": {
+    "ru": "do/does — центральная тема A1 для вопросов и отрицаний.",
+    "en": "do/does is the central A1 topic for questions and negatives."
+   },
+   "tags": [
+    "do_support",
+    "questions",
+    "negation"
+   ]
+  },
+  {
+   "id": "gr_a1_en_qst_002",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 20,
+   "title": {
+    "ru": "Специальные вопросы: вопросительное слово + do/does + подлежащее",
+    "en": "Wh-questions: question word + do/does + subject"
+   },
+   "summary": {
+    "ru": "Кто где живет? После вопросительного слова идет та же структура, что и без него.",
+    "en": "Who lives where? After the question word, the same question structure applies as without it."
+   },
+   "explanation": {
+    "ru": "Русские вопросы с вопросительным словом ('Где ты живешь?') имеют прямой порядок или инверсию. В английском после вопросительного слова идет вспомогательный глагол, затем подлежащее, затем основной глагол: 'Where do you live?' – 'When does she start?' С глаголом be do снова не нужен: 'Where are you?' Внимание к who: если who само является подлежащим, порядок утверждения сохраняется: 'Who lives here?'",
+    "en": "Russian wh-questions ('Где ты живешь?') share the structure of yes/no questions or keep direct order. In English, an auxiliary comes right after the question word, then the subject, then the main verb: 'Where do you live?' – 'When does she start?' With be, no do is needed: 'Where are you?' Watch out for who: when who is itself the subject, the statement order stays: 'Who lives here?'"
+   },
+   "contrast": {
+    "ru": "Русский: вопросительное слово + глагол + подлежащее. Английский: вопросительное слово - do/does - подлежащее - базовая форма.",
+    "en": "Russian: question word - verb - subject. English: question word - do/does - subject - base form."
+   },
+   "examples": [
+    {
+     "l1": "Где ты живешь?",
+     "l2": "Where do you live?"
+    },
+    {
+     "l1": "Когда начинается фильм?",
+     "l2": "When does the film start?",
+     "hint": {
+      "ru": "does + базовая форма start",
+      "en": "does + base form start"
+     }
+    },
+    {
+     "l1": "Кто здесь живет?",
+     "l2": "Who lives here?",
+     "hint": {
+      "ru": "who — подлежащее: без do",
+      "en": "who is the subject: no do swap"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Where you live?",
+    "correct": "Where do you live?",
+    "why": {
+     "ru": "Без вспомогательного глагола предложение неграмматично. do/does должно стоять сразу после вопросительного слова.",
+     "en": "Without an auxiliary the sentence is ungrammatical. do/does belongs right after the question word."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Когда ты играешь в теннис?'",
+     "en": "Translate: 'Когда ты играешь в теннис?'"
+    },
+    "solution": "When do you play tennis?",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_en_qst_001"
+   ],
+   "tags": [
+    "wh_questions",
+    "do_support",
+    "questions"
+   ]
+  },
+  {
+   "id": "gr_a1_en_qst_003",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 30,
+   "title": {
+    "ru": "Краткие ответы: Yes, I do. / No, I don't.",
+    "en": "Short answers: Yes, I do. / No, I don't."
+   },
+   "summary": {
+    "ru": "Русский говорит просто 'Да' или 'Нет'; английский повторяет вспомогательный глагол.",
+    "en": "Russian says just 'Да' or 'Нет'; English echoes the auxiliary."
+   },
+   "explanation": {
+    "ru": "На вопрос Да/Нет русский часто отвечает просто 'Да' или 'Нет'. Английский повторяет вспомогательный глагол из вопроса: 'Do you like coffee?' – 'Yes, I do.' / 'No, I don't.' С 'be' и модальными глаголами повторяется сам глагол: 'Are you tired?' – 'Yes, I am.' / 'No, I'm not.' Краткий ответ — это норма в быту; голое 'Yes' часто звучит резко.",
+    "en": "To a yes/no question, Russian often replies with just 'Да' or 'Нет'. English echoes the auxiliary from the question: 'Do you like coffee?' – 'Yes, I do.' / 'No, I don't.' With 'be' and modal verbs, the verb itself is repeated: 'Are you tired?' – 'Yes, I am.' / 'No, I'm not.' The short answer is the everyday norm; a bare 'Yes' often sounds abrupt."
+   },
+   "contrast": {
+    "ru": "Русский: 'Да' / 'Нет' достаточно. Английский: повторяется вспомогательный глагол вопроса.",
+    "en": "Russian: 'Да' / 'Нет' is enough. English: the auxiliary of the question is echoed."
+   },
+   "examples": [
+    {
+     "l1": "Ты любишь кофе? – Да.",
+     "l2": "Do you like coffee? – Yes, I do.",
+     "hint": {
+      "ru": "do из вопроса повторяется",
+      "en": "do echoed from the question"
+     }
+    },
+    {
+     "l1": "Ты устал? – Нет.",
+     "l2": "Are you tired? – No, I'm not.",
+     "hint": {
+      "ru": "be с сокращением",
+      "en": "be with contraction"
+     }
+    },
+    {
+     "l1": "Ты умеешь плавать? – Да.",
+     "l2": "Can you swim? – Yes, I can.",
+     "hint": {
+      "ru": "модальный глагол повторяется",
+      "en": "modal echoed"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Yes, I like.",
+    "correct": "Yes, I do.",
+    "why": {
+     "ru": "Основной глагол 'like' не используется в кратком ответе. Повторяется вспомогательный 'do'.",
+     "en": "The main verb 'like' does not appear in the short answer. The auxiliary 'do' is echoed."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Дайте краткий ответ: 'Do you play tennis?' (утвердительный)",
+     "en": "Give a short answer: 'Do you play tennis?' (affirmative)"
+    },
+    "solution": "Yes, I do.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_en_qst_001"
+   ],
+   "tags": [
+    "short_answers",
+    "auxiliaries",
+    "questions"
+   ]
+  },
+  {
+   "id": "gr_a1_en_nou_001",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 10,
+   "title": {
+    "ru": "Нет рода и падежей — но важны артикли",
+    "en": "No gender, no cases – but articles still matter"
+   },
+   "summary": {
+    "ru": "Мужской/женский род и шесть падежей исчезают; a/an/the несут смысл.",
+    "en": "Gender and six cases disappear; a/an/the carries the meaning."
+   },
+   "explanation": {
+    "ru": "Русские существительные имеют грамматический род (стол, лампа, окно) и меняют окончания по шести падежам (стола, столу, столом). В английском нет грамматического рода и падежных окончаний: 'the table' остается неизменным в любой роли. Зато артикль несет смысл: a/an для нового, the для известного. Во множественном числе неопределенный артикль исчезает.",
+    "en": "Russian nouns carry grammatical gender and change endings across six cases. English has no grammatical gender and no case endings: 'the table' stays the same in every role. Instead the article carries meaning: a/an introduces something new, the points to something known. The indefinite article disappears in the plural."
+   },
+   "contrast": {
+    "ru": "Русский: род + 6 падежей, окончания меняются. Английский: только a/an/the, нет склонения, нет рода.",
+    "en": "Russian: gender + six cases, endings are declined. English: only a/an/the, no declension, no gender."
+   },
+   "examples": [
+    {
+     "l1": "Я вижу мужчину.",
+     "l2": "I see a man.",
+     "hint": {
+      "ru": "нет падежного окончания",
+      "en": "no case ending"
+     }
+    },
+    {
+     "l1": "Мужчина добрый.",
+     "l2": "The man is nice."
+    },
+    {
+     "l1": "Мне нужен час.",
+     "l2": "I need an hour.",
+     "hint": {
+      "ru": "an перед гласным звуком",
+      "en": "an before a vowel sound"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I am teacher.",
+    "correct": "I am a teacher.",
+    "why": {
+     "ru": "Профессии в английском требуют a/an — в отличие от русского 'Я учитель'.",
+     "en": "Jobs take a/an in English, unlike Russian 'Я учитель'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Вставьте a/an: 'She is ___ engineer.'",
+     "en": "Fill in a/an: 'She is ___ engineer.'"
+    },
+    "solution": "an",
+    "accepted": []
+   },
+   "tags": [
+    "nouns",
+    "gender",
+    "cases"
+   ]
+  },
+  {
+   "id": "gr_a1_en_nou_002",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 20,
+   "title": {
+    "ru": "Множественное число: обычно просто -s",
+    "en": "Plurals: mostly just -s"
+   },
+   "summary": {
+    "ru": "Сложные русские окончания множественного числа заменяются одним правилом -s.",
+    "en": "Russian's varied plural endings are replaced by one regular -s pattern."
+   },
+   "explanation": {
+    "ru": "Русские формы множественного числа непредсказуемы (стол - столы, стул - стулья, человек - люди). Английский более регулярен: почти все получает -s (car - cars, book - books). Немного исключений: после -s/-sh/-ch/-x добавляется -es (bus - buses), после согласной + y становится -ies (city - cities), и горстка неправильных: man - men, child - children, person - people.",
+    "en": "Russian plurals are unpredictable (стол - столы, стул - стулья, человек - люди). English is regular: almost everything takes -s (car - cars, book - books). Only a few endings need care: after -s/-sh/-ch/-x you add -es (bus - buses), after consonant + y it becomes -ies (city - cities), and a handful are irregular: man - men, child - children, person - people."
+   },
+   "contrast": {
+    "ru": "Русский: много вариантов окончаний (-ы, -и, -ья, -а) без четкого правила. Английский: стандартное -s и короткий список исключений.",
+    "en": "Russian: many possible plural endings with no single rule. English: a default -s and a short list of irregulars."
+   },
+   "examples": [
+    {
+     "l1": "одна книга - две книги",
+     "l2": "one book - two books",
+     "hint": {
+      "ru": "просто -s",
+      "en": "just -s"
+     }
+    },
+    {
+     "l1": "один город - пять городов",
+     "l2": "one city - five cities",
+     "hint": {
+      "ru": "y становится -ies",
+      "en": "y becomes -ies"
+     }
+    },
+    {
+     "l1": "один ребенок - трое детей",
+     "l2": "one child - three children",
+     "hint": {
+      "ru": "неправильное мн. число",
+      "en": "irregular plural"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Two childrens.",
+    "correct": "Two children.",
+    "why": {
+     "ru": "children уже является множественным числом; второе -s не добавляется.",
+     "en": "children is already the plural; no second -s is added."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Образуйте множественное число: 'one person – three ___'",
+     "en": "Form the plural: 'one person – three ___'"
+    },
+    "solution": "people",
+    "accepted": []
+   },
+   "tags": [
+    "plurals",
+    "irregular_plurals",
+    "countability"
+   ]
+  },
+  {
+   "id": "gr_a1_en_art_001",
+   "level": "A1",
+   "category": "articles_usage",
+   "order": 10,
+   "title": {
+    "ru": "Артикли a/an и the: то, чего нет в русском",
+    "en": "Articles a/an and the: missing in Russian"
+   },
+   "summary": {
+    "ru": "В русском нет артиклей, в английском they decide the meaning.",
+    "en": "Russian has no articles; English uses a/an/the to mark specificity."
+   },
+   "explanation": {
+    "ru": "В русском языке определенность и неопределенность передаются контекстом или порядком слов: 'Я вижу собаку' (какую-то) и 'Собака лает' (конкретная). В английском для этого нужны артикли: 'a' или 'an' для чего-то нового или неопределенного ('I see a dog'), 'the' для известного или конкретного ('The dog is barking'). Перед согласным звуком ставится 'a', перед гласным — 'an' (an apple). Во множественном числе и с неисчисляемыми существительными в общем смысле артикль не нужен ('Dogs are smart').",
+    "en": "Russian expresses definiteness through context or word order. English requires articles: 'a' or 'an' for something new or non-specific ('I see a dog'), 'the' for something known or specific ('The dog is barking'). Use 'a' before a consonant sound and 'an' before a vowel sound (an apple). General plurals and uncountable nouns take no article ('Dogs are smart')."
+   },
+   "contrast": {
+    "ru": "Русский: смысл ясен из контекста. Английский: a/an для первого упоминания, the для известного, без артикля для общих понятий.",
+    "en": "Russian: context defines specificity. English: a/an for first mention, the for known, zero article for general concepts."
+   },
+   "examples": [
+    {
+     "l1": "Я купил книгу. Книга интересная.",
+     "l2": "I bought a book. The book is interesting.",
+     "hint": {
+      "ru": "a -> the",
+      "en": "a -> the"
+     }
+    },
+    {
+     "l1": "Он врач.",
+     "l2": "He is a doctor.",
+     "hint": {
+      "ru": "профессии требуют a/an",
+      "en": "jobs take a/an"
+     }
+    },
+    {
+     "l1": "Я люблю музыку.",
+     "l2": "I love music.",
+     "hint": {
+      "ru": "без артикля",
+      "en": "no article"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I am teacher.",
+    "correct": "I am a teacher.",
+    "why": {
+     "ru": "В английском профессии всегда требуют артикля a/an, в отличие от русского 'Я учитель'.",
+     "en": "Jobs take a/an in English, unlike Russian."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Дополните: 'She is ___ engineer.'",
+     "en": "Fill in: 'She is ___ engineer.'"
+    },
+    "solution": "an",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_en_nou_001"
+   ],
+   "tags": [
+    "articles",
+    "definiteness",
+    "a_an_the"
+   ]
+  },
+  {
+   "id": "gr_a1_en_det_001",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 10,
+   "title": {
+    "ru": "some и any: 'немного' в зависимости от типа предложения",
+    "en": "some and any: 'some' vs 'any' by sentence type"
+   },
+   "summary": {
+    "ru": "some в утверждении, any в вопросе и отрицании — русский часто опускает слово.",
+    "en": "some in positive statements, any in questions and negatives – Russian often drops the word."
+   },
+   "explanation": {
+    "ru": "Для неопределенных количеств ('немного', 'какие-то') английский использует 'some' в утверждении и 'any' в вопросах и отрицаниях. 'I have some bread.' – 'Do you have any bread?' – 'I don't have any bread.' В русском слово часто вообще не используется: 'У меня есть хлеб.' Важно: 'some' стоит и в вежливых просьбах: 'Can I have some water?'",
+    "en": "For indefinite quantities ('some', 'a few'), English uses 'some' in positive statements and 'any' in questions and negatives. 'I have some bread.' – 'Do you have any bread?' – 'I don't have any bread.' Russian often uses no word at all: 'У меня есть хлеб.' Note that 'some' also appears in polite requests: 'Can I have some water?'"
+   },
+   "contrast": {
+    "ru": "Русский: часто без слова ('У меня есть хлеб'). Английский: some в утверждении, any в вопросе и отрицании.",
+    "en": "Russian: often no word ('У меня есть хлеб'). English: some in statements, any in questions and negatives."
+   },
+   "examples": [
+    {
+     "l1": "У меня есть хлеб.",
+     "l2": "I have some bread.",
+     "hint": {
+      "ru": "утверждение: some",
+      "en": "positive: some"
+     }
+    },
+    {
+     "l1": "У тебя есть деньги?",
+     "l2": "Do you have any money?",
+     "hint": {
+      "ru": "вопрос: any",
+      "en": "question: any"
+     }
+    },
+    {
+     "l1": "У меня нет времени.",
+     "l2": "I don't have any time.",
+     "hint": {
+      "ru": "отрицание: any",
+      "en": "negative: any"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I have any bread.",
+    "correct": "I have some bread.",
+    "why": {
+     "ru": "'any' принадлежит вопросам и отрицаниям; в утверждении стоит 'some'.",
+     "en": "'any' belongs in questions and negatives; positive statements take 'some'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Вставьте some или any: 'Do you have ___ brothers?'",
+     "en": "Fill in some or any: 'Do you have ___ brothers?'"
+    },
+    "solution": "any",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_en_nou_001"
+   ],
+   "tags": [
+    "some_any",
+    "quantifiers",
+    "articles"
+   ]
+  },
+  {
+   "id": "gr_a1_en_det_002",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 20,
+   "title": {
+    "ru": "much и many: исчисляемое или неисчисляемое",
+    "en": "much and many: countable or uncountable"
+   },
+   "summary": {
+    "ru": "many + мн. число (many books), much + вещество (much water) — в русском 'много' для обоих.",
+    "en": "many + plural (many books), much + substance (much water) – Russian uses 'много' for both."
+   },
+   "explanation": {
+    "ru": "Английский разделяет исчисляемые существительные во мн. числе и неисчисляемые вещества. Для исчисляемых стоит 'many': 'many books', 'many people'. Для неисчисляемых — 'much': 'much water', 'much time'. В русском в обоих случаях используется 'много': 'много книг', 'много воды'. В утверждениях 'much' и 'many' могут звучать сухо, естественнее 'a lot of'.",
+    "en": "English separates countable plurals from uncountable substances. Countable plurals take 'many': 'many books', 'many people'. Uncountable substances take 'much': 'much water', 'much time'. Russian uses 'много' for both. Both work in questions and negatives; in positive statements 'a lot of' is more natural."
+   },
+   "contrast": {
+    "ru": "Русский: 'много' и для веществ, и для предметов. Английский: much только для веществ, many только для исчисляемых.",
+    "en": "Russian: 'много' for both. English: much only for substances, many only for countable plurals."
+   },
+   "examples": [
+    {
+     "l1": "У меня много книг.",
+     "l2": "I have many books.",
+     "hint": {
+      "ru": "исчисляемое мн.ч.: many",
+      "en": "countable plural: many"
+     }
+    },
+    {
+     "l1": "У меня не так много времени.",
+     "l2": "I don't have much time.",
+     "hint": {
+      "ru": "неисчисляемое: much",
+      "en": "uncountable: much"
+     }
+    },
+    {
+     "l1": "У нее много друзей.",
+     "l2": "She has a lot of friends.",
+     "hint": {
+      "ru": "в утверждении естественнее: a lot of",
+      "en": "more natural in statements: a lot of"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I have much books.",
+    "correct": "I have many books.",
+    "why": {
+     "ru": "'much' используется только с неисчисляемыми. Для исчисляемых мн.ч. нужно 'many'.",
+     "en": "'much' goes only with uncountable substances. Countable plurals take 'many'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Вставьте much или many: 'How ___ people live here?'",
+     "en": "Fill in much or many: 'How ___ people live here?'"
+    },
+    "solution": "many",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_en_det_001"
+   ],
+   "tags": [
+    "much_many",
+    "quantifiers",
+    "countability"
+   ]
+  },
+  {
+   "id": "gr_a1_en_pro_001",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 10,
+   "title": {
+    "ru": "Местоимения: you для всех, субъект не равен объекту",
+    "en": "Pronouns: one you for everyone, subject is not object"
+   },
+   "summary": {
+    "ru": "Нет разницы ты/Вы, но есть два ряда форм: I/me, he/him.",
+    "en": "No ты/Вы distinction, but two sets of forms: I/me, he/him."
+   },
+   "explanation": {
+    "ru": "Русский различает ты / Вы / вы и падежные формы меня/мне, тебя/тебе. Английский проще: you работает для одного лица, для нескольких, вежливо и неформально. Зато английский разделяет формы подлежащего и дополнения: I – me, he – him, she – her, we – us, they – them. После предлогов всегда стоит объектная форма: 'with me', 'for him'.",
+    "en": "Russian distinguishes ты / Вы / вы and adds case forms such as меня/мне, тебя/тебе. English is leaner: you works for one person or several, formally and informally. In exchange, English separates subject and object forms: I – me, he – him, she – her, we – us, they – them. After prepositions always use the object form: 'with me', 'for him'."
+   },
+   "contrast": {
+    "ru": "Русский: вежливое Вы, падежи меня/мне. Английский: одно you для всех, но ряды I/me; меня и мне сливаются в me.",
+    "en": "Russian: polite Вы, case forms меня/мне. English: a single you, but I/me sets; меня and мне merge into me."
+   },
+   "examples": [
+    {
+     "l1": "Он видит меня. / Он дает мне книгу.",
+     "l2": "He sees me. / He gives me the book.",
+     "hint": {
+      "ru": "меня и мне = me",
+      "en": "меня and мне = me"
+     }
+    },
+    {
+     "l1": "Ты идешь с нами?",
+     "l2": "Are you coming with us?",
+     "hint": {
+      "ru": "объектная форма после with",
+      "en": "object form after with"
+     }
+    },
+    {
+     "l1": "Как Ваши дела?",
+     "l2": "How are you?",
+     "hint": {
+      "ru": "нет отдельной формы для Вы",
+      "en": "no separate polite form"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "She gave it to I.",
+    "correct": "She gave it to me.",
+    "why": {
+     "ru": "После предлогов (to, for, with) всегда используется me/him/her/us/them.",
+     "en": "After prepositions (to, for, with) always use me/him/her/us/them."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Она помогает нам.'",
+     "en": "Translate: 'Она помогает нам.'"
+    },
+    "solution": "She helps us.",
+    "accepted": [
+     "She is helping us."
+    ]
+   },
+   "tags": [
+    "personal_pronouns",
+    "object_forms",
+    "politeness"
+   ]
+  },
+  {
+   "id": "gr_a1_en_pro_002",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 20,
+   "title": {
+    "ru": "Притяжательные местоимения: my/mine, без согласования с предметом",
+    "en": "Possessives: my/mine, no agreement with the thing"
+   },
+   "summary": {
+    "ru": "мой – my, мое – mine; форма зависит от владельца, а не от предмета.",
+    "en": "my and mine depend on the owner, never on the object's gender or number."
+   },
+   "explanation": {
+    "ru": "В русском притяжательное местоимение согласуется с предметом: 'мой муж', 'моя жена', 'мое окно' — один владелец, три формы. В английском оно остается неизменным: 'my husband', 'my wife', 'my window'. Перед существительным стоит краткая форма (my, your, his, her, its, our, their). Без существительного — полная: 'This book is mine.'",
+    "en": "Russian possessives agree with the object: 'мой муж', 'моя жена', 'мое окно' – one owner, three forms. English keeps one form: 'my husband', 'my wife', 'my window'. Before a noun use the short form (my, your, his, her, its, our, their). Without a noun use the long form: 'This book is mine.'"
+   },
+   "contrast": {
+    "ru": "Русский: мой/моя/мое зависит от рода и падежа предмета. Английский: одна форма на человека; my перед словом, mine отдельно.",
+    "en": "Russian: мой/моя/мое varies with the object's gender and case. English: one form per person; my before a noun, mine alone."
+   },
+   "examples": [
+    {
+     "l1": "Это моя сумка.",
+     "l2": "This is my bag.",
+     "hint": {
+      "ru": "my перед существительным, независимо от рода",
+      "en": "my before the noun, regardless of gender"
+     }
+    },
+    {
+     "l1": "Чья это книга? – Его.",
+     "l2": "Whose book is this? – It's his.",
+     "hint": {
+      "ru": "полная форма без существительного",
+      "en": "long form without a noun"
+     }
+    },
+    {
+     "l1": "Дети никогда не забывают свои (их) домашние задания.",
+     "l2": "The children never forget their homework.",
+     "hint": {
+      "ru": "свой (для них) = their",
+      "en": "reflexive 'свой' maps to their here"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Its mine.",
+    "correct": "It's mine.",
+    "why": {
+     "ru": "its = притяжательное ('его' для вещей); it's = сокращение от it is. Апостроф часто забывают.",
+     "en": "its is the possessive; it's is short for it is. The missing apostrophe is a very common error."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Это его жена (жена Макса).'",
+     "en": "Translate: 'Это его жена (жена Макса).'"
+    },
+    "solution": "This is his wife.",
+    "accepted": [
+     "That is his wife."
+    ]
+   },
+   "tags": [
+    "possessives",
+    "my_mine",
+    "its_vs_its"
+   ]
+  },
+  {
+   "id": "gr_a1_en_pro_003",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 30,
+   "title": {
+    "ru": "this/that, these/those: близость и дальность без рода",
+    "en": "this/that, these/those: near and far without gender"
+   },
+   "summary": {
+    "ru": "Русский 'этот/эта/это' зависит от рода; английский только от близости и числа.",
+    "en": "Russian 'этот/эта/это' agrees with the noun; English only marks near/far and number."
+   },
+   "explanation": {
+    "ru": "С помощью 'this' (близко) и 'that' (далеко) указывают на единичные предметы: 'this book', 'that car'. Для нескольких используются 'these' (близко) и 'those' (далеко): 'these books', 'those cars'. В отличие от русского 'этот/эта/это', здесь нет форм рода — 'this' остается одинаковым перед любым существительным.",
+    "en": "'This' (near) and 'that' (far) point at single things: 'this book', 'that car'. For several, 'these' (near) and 'those' (far) are used: 'these books', 'those cars'. Unlike Russian 'этот/эта/это', there are no gender forms – 'this' stays the same in front of any noun."
+   },
+   "contrast": {
+    "ru": "Русский: этот/эта/это по роду. Английский: this/that по близости, these/those добавляют мн. число.",
+    "en": "Russian: этот/эта/это agrees with gender. English: this/that mark near/far only, these/those add plural."
+   },
+   "examples": [
+    {
+     "l1": "Эта книга хорошая.",
+     "l2": "This book is good.",
+     "hint": {
+      "ru": "нет рода: this для всех",
+      "en": "no gender: this for all"
+     }
+    },
+    {
+     "l1": "Эти книги хорошие.",
+     "l2": "These books are good.",
+     "hint": {
+      "ru": "мн. число близко: these",
+      "en": "near plural: these"
+     }
+    },
+    {
+     "l1": "Та машина (вон там) дорогая.",
+     "l2": "That car is expensive.",
+     "hint": {
+      "ru": "далеко: that",
+      "en": "far: that"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "These book is good.",
+    "correct": "This book is good.",
+    "why": {
+     "ru": "'these' — это множественное число; для единственного используется 'this'.",
+     "en": "'these' is plural; a single noun takes 'this'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Эти стулья новые.'",
+     "en": "Translate: 'Эти стулья новые.'"
+    },
+    "solution": "These chairs are new.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_en_nou_001"
+   ],
+   "tags": [
+    "demonstratives",
+    "this_that",
+    "pronouns"
+   ]
+  },
+  {
+   "id": "gr_a1_en_adj_001",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 10,
+   "title": {
+    "ru": "Прилагательные без окончаний и отличие от наречий",
+    "en": "Adjectives without endings – and the adverb difference"
+   },
+   "summary": {
+    "ru": "Нет окончаний прилагательных, но отдельная форма наречия с -ly: quick -> quickly.",
+    "en": "No adjective endings, but a separate adverb with -ly: quick becomes quickly."
+   },
+   "explanation": {
+    "ru": "В русском прилагательные имеют окончания: 'быстрая машина', 'быстрый мужчина'. В английском они не меняются: 'a fast car', 'the fast man'. Прилагательные стоят перед существительным или после be: 'The car is fast.' Для описания образа действия английский использует наречие с -ly: 'He drives quickly.' Русский использует ту же форму ('Он едет быстро'). Запомните исключение: good становится well.",
+    "en": "Russian adjectives take endings: 'быстрая машина', 'быстрый мужчина'. English adjectives never change: 'a fast car', 'the fast man'. They stand before a noun or after be: 'The car is fast.' To describe how an action is done, English normally uses an adverb in -ly: 'He drives quickly.' Russian uses the same word form. Note the exception: good becomes well."
+   },
+   "contrast": {
+    "ru": "Русский: окончания по роду и падежу; 'быстро' — и прилагательное, и наречие. Английский: нет окончаний, наречие с -ly.",
+    "en": "Russian: endings agree with gender and case; 'быстро' works as both. English: no endings, but adverbs in -ly."
+   },
+   "examples": [
+    {
+     "l1": "интересная книга",
+     "l2": "an interesting book"
+    },
+    {
+     "l1": "Она красиво поет.",
+     "l2": "She sings beautifully.",
+     "hint": {
+      "ru": "-ly для образа действия",
+      "en": "-ly for manner"
+     }
+    },
+    {
+     "l1": "Он хорошо водит.",
+     "l2": "He drives well.",
+     "hint": {
+      "ru": "good становится well",
+      "en": "good becomes well"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "She sings beautiful.",
+    "correct": "She sings beautifully.",
+    "why": {
+     "ru": "После полнозначного глагола нужно наречие. В русском форма совпадает, здесь кроется ловушка.",
+     "en": "After a full verb you need the adverb. Russian has the same form, which creates the trap."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Вставьте: 'He speaks English very ___ (good).'",
+     "en": "Fill in: 'He speaks English very ___ (good).'"
+    },
+    "solution": "well",
+    "accepted": []
+   },
+   "tags": [
+    "adjective_endings",
+    "adverbs",
+    "good_vs_well"
+   ]
+  },
+  {
+   "id": "gr_a1_en_adj_002",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 20,
+   "title": {
+    "ru": "Степени сравнения: -er/more и 'the' в превосходной",
+    "en": "Comparison: -er/more and 'the' for the superlative"
+   },
+   "summary": {
+    "ru": "больше чем = taller than; самый большой = the tallest — с 'the'.",
+    "en": "Russian 'самый большой' becomes the tallest – the article the is compulsory."
+   },
+   "explanation": {
+    "ru": "При сравнении: короткие прилагательные получают -er: 'taller than me', длинные берут more: 'more expensive than'. Превосходная степень идет с the: 'the tallest', 'the most expensive' — в отличие от русского 'самый высокий', где артикля нет. Для сравнения используется 'than' (чем). Никогда не удваивайте: 'more taller' не существует.",
+    "en": "For comparison: short adjectives add -er: 'taller than me'; longer ones take more: 'more expensive than'. The superlative comes with the: 'the tallest', 'the most expensive' – unlike Russian 'самый высокий', which needs no article. Comparisons use than. Never double up: 'more taller' does not exist."
+   },
+   "contrast": {
+    "ru": "Русский: больше – самый большой, без артикля, 'чем' при сравнении. Английский: taller – the tallest, с 'the' в превосходной, 'than'.",
+    "en": "Russian: больше – самый большой, no article. English: taller – the tallest, 'the' in the superlative, 'than' for comparison."
+   },
+   "examples": [
+    {
+     "l1": "Москва больше, чем Тула.",
+     "l2": "Moscow is bigger than Tula.",
+     "hint": {
+      "ru": "-er + than",
+      "en": "-er + than"
+     }
+    },
+    {
+     "l1": "Этот отель дороже.",
+     "l2": "This hotel is more expensive.",
+     "hint": {
+      "ru": "длинное прилагательное: more",
+      "en": "longer adjective: more"
+     }
+    },
+    {
+     "l1": "Это самая высокая гора.",
+     "l2": "It is the highest mountain.",
+     "hint": {
+      "ru": "the в превосходной",
+      "en": "the with the superlative"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "She is more taller than me.",
+    "correct": "She is taller than me.",
+    "why": {
+     "ru": "Только один маркер сравнения: либо -er, либо more, никогда оба сразу.",
+     "en": "Only one comparison marker: either -er or more, never both."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Он самый молодой в классе.'",
+     "en": "Translate: 'Он самый молодой в классе.'"
+    },
+    "solution": "He is the youngest in the class.",
+    "accepted": []
+   },
+   "tags": [
+    "comparatives",
+    "superlatives",
+    "than"
+   ]
+  },
+  {
+   "id": "gr_a1_en_adj_003",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 30,
+   "title": {
+    "ru": "Наречия частотности: always перед основным глаголом",
+    "en": "Adverbs of frequency: always before the main verb"
+   },
+   "summary": {
+    "ru": "always, usually, often, sometimes, never стоят перед основным глаголом, но после 'be'.",
+    "en": "always, usually, often, sometimes, never go before the main verb but after 'be'."
+   },
+   "explanation": {
+    "ru": "Наречия частотности говорят, как часто что-то происходит: 'always' (всегда), 'usually' (обычно), 'often' (часто), 'sometimes' (иногда), 'never' (никогда). Их позиция фиксирована: перед основным глаголом ('I always drink coffee'), но после 'be' ('I am always tired'). В русском 'всегда' часто стоит в конце или перед глаголом; в английском наречие встает между подлежащим и глаголом.",
+    "en": "Adverbs of frequency say how often something happens: 'always', 'usually', 'often', 'sometimes', 'never'. Their position is fixed: before the main verb ('I always drink coffee') but after 'be' ('I am always tired'). Russian 'всегда' often sits at the end or before the verb; in English the adverb moves between subject and verb."
+   },
+   "contrast": {
+    "ru": "Русский: 'всегда' часто в конце. Английский: always/usually/often/sometimes/never между подлежащим и основным глаголом, после 'be'.",
+    "en": "Russian: 'всегда' often at the end. English: always/usually/often/sometimes/never sit between subject and main verb, after 'be'."
+   },
+   "examples": [
+    {
+     "l1": "Я всегда пью кофе.",
+     "l2": "I always drink coffee.",
+     "hint": {
+      "ru": "перед основным глаголом",
+      "en": "before the main verb"
+     }
+    },
+    {
+     "l1": "Я всегда устаю.",
+     "l2": "I am always tired.",
+     "hint": {
+      "ru": "после 'be'",
+      "en": "after 'be'"
+     }
+    },
+    {
+     "l1": "Она никогда не опаздывает.",
+     "l2": "She is never late.",
+     "hint": {
+      "ru": "'never' уже отрицательное",
+      "en": "'never' is already negative"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I drink always coffee.",
+    "correct": "I always drink coffee.",
+    "why": {
+     "ru": "Наречие частотности стоит между подлежащим и основным глаголом, а не после него.",
+     "en": "The adverb of frequency sits between subject and main verb, not after it."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Вставьте 'often': 'She ___ reads books.'",
+     "en": "Insert 'often': 'She ___ reads books.'"
+    },
+    "solution": "often",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_en_syn_001"
+   ],
+   "tags": [
+    "adverbs_frequency",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_en_prp_001",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 10,
+   "title": {
+    "ru": "in / on / at: место и время разделены",
+    "en": "in / on / at: place and time are separate systems"
+   },
+   "summary": {
+    "ru": "Русский часто использует 'в' или 'на'; английский разделяет контейнер, поверхность и точку.",
+    "en": "Russian often says 'в' or 'на'; English splits container, surface and point in time."
+   },
+   "explanation": {
+    "ru": "Место: in для закрытых пространств и регионов ('in the kitchen', 'in Russia'), on для поверхностей ('on the table', 'on the wall'), at для точек и учреждений ('at school', 'at the bus stop', 'at home'). Время: at перед часами ('at 8 o'clock'), on перед днями ('on Monday'), in перед месяцами, сезонами и годами ('in May', 'in winter', 'in 2026'). Русские соответствия не всегда совпадают: 'в школе' — это 'at school', 'в понедельник' — 'on Monday'.",
+    "en": "Place: in for enclosed spaces and areas ('in the kitchen', 'in Russia'), on for surfaces ('on the table', 'on the wall'), at for points and institutions ('at school', 'at the bus stop', 'at home'). Time: at with clock times ('at 8 o'clock'), on with days ('on Monday'), in with months, seasons and years ('in May', 'in winter', 'in 2026'). Russian does not map neatly: 'в школе' is 'at school', 'в понедельник' is 'on Monday'."
+   },
+   "contrast": {
+    "ru": "Русский: в/на/к работают как одна семья. Английский: in = внутри, on = на, at = в точке; три разные картинки.",
+    "en": "Russian: в/на/к feel like one family. English: in = inside, on = on top, at = at the point; three different pictures."
+   },
+   "examples": [
+    {
+     "l1": "Я на кухне.",
+     "l2": "I am in the kitchen."
+    },
+    {
+     "l1": "Книга на столе.",
+     "l2": "The book is on the table.",
+     "hint": {
+      "ru": "поверхность: on",
+      "en": "surface: on"
+     }
+    },
+    {
+     "l1": "Мы встречаемся в половине восьмого.",
+     "l2": "We meet at half past seven.",
+     "hint": {
+      "ru": "время: at",
+      "en": "clock time: at"
+     }
+    },
+    {
+     "l1": "Я работаю в школе.",
+     "l2": "I work at school.",
+     "hint": {
+      "ru": "учреждение: at",
+      "en": "institution: at"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I get up on 7 o'clock.",
+    "correct": "I get up at 7 o'clock.",
+    "why": {
+     "ru": "Время на часах всегда требует at, даже если русский подсказывает 'в'.",
+     "en": "Clock times always take at, even though Russian suggests 'в'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Вставьте: 'My birthday is ___ March.'",
+     "en": "Fill in: 'My birthday is ___ March.'"
+    },
+    "solution": "in",
+    "accepted": []
+   },
+   "tags": [
+    "prepositions",
+    "place",
+    "time"
+   ]
+  },
+  {
+   "id": "gr_a1_en_prp_002",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 20,
+   "title": {
+    "ru": "Направление: to для целей, но home без предлога",
+    "en": "Direction: mostly to, but 'home' needs nothing"
+   },
+   "summary": {
+    "ru": "Русский строит направление с в/на/к; английский использует to, кроме 'home'.",
+    "en": "Russian builds direction with в/на/к; English mostly uses to, but 'home' needs nothing."
+   },
+   "explanation": {
+    "ru": "Русский использует 'в' или 'на' для направлений ('в Москву', 'на работу', 'домой'). Английский почти всегда использует to: 'to Moscow', 'to work', 'to school'. Но с home предлог исчезает: 'I go home', 'She comes home at five.' 'Home' здесь выступает как наречие направления.",
+    "en": "Russian uses 'в' or 'на' for directions ('в Москву', 'на работу', 'домой'). English almost always uses to: 'to Moscow', 'to work', 'to school'. But at home the preposition disappears: 'I go home', 'She comes home at five.' 'Home' acts as a direction adverb here."
+   },
+   "contrast": {
+    "ru": "Русский: в/на/к зависят от цели. Английский: почти всегда to; только home содержит направление в самом слове.",
+    "en": "Russian: в/на/к vary by target. English: mostly to; only home contains the direction in the word itself."
+   },
+   "examples": [
+    {
+     "l1": "Я еду в Москву.",
+     "l2": "I drive to Moscow."
+    },
+    {
+     "l1": "Пойдем на рынок?",
+     "l2": "Shall we go to the market?"
+    },
+    {
+     "l1": "Я иду домой.",
+     "l2": "I am going home now.",
+     "hint": {
+      "ru": "нет 'to' перед home",
+      "en": "no 'to' before home"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I go to home.",
+    "correct": "I go home.",
+    "why": {
+     "ru": "home в английском — это наречие направления и не требует 'to'.",
+     "en": "home is a direction adverb in English and does not take 'to'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "ru": "Переведите: 'Она приходит домой в пять.'",
+     "en": "Translate: 'Она приходит домой в пять.'"
+    },
+    "solution": "She comes home at five.",
+    "accepted": []
+   },
+   "tags": [
+    "prepositions",
+    "direction",
+    "home"
+   ]
+  }
+ ]
+}
