@@ -1,0 +1,19 @@
+# Sprachuebergreifende Konsistenzpruefung (Ticket #155).
+#
+# Ruft den zentralen Workflow im Tooling-Repo auf, sobald sich in diesem
+# Sprach-Repo Daten aendern (language_dict, audio, manifest). Kein
+# Secret/Token noetig; Details im Tooling-Repo
+# (.github/workflows/validate-cross.yml, README "Cross-language order and
+# groups (Ticket #155)").
+name: Cross-language validation
+
+on:
+  push:
+    paths:
+      - 'language_dict/**'
+      - 'audio/**'
+      - 'manifest/**'
+
+jobs:
+  validate:
+    uses: fl-tech-design/learn_A_language_packs/.github/workflows/validate-cross.yml@main
