@@ -2,9 +2,11 @@
 //
 // Build pipeline for the learn_A_language course packs (Ticket #108).
 //
-// Creates one ZIP per course (`pack_<lang>_<level>.zip`) inside
-// `build/dist/<level>/` and regenerates `manifest/manifest.json` with
-// SHA-256 checksums and immutable GitHub-Release download URLs.
+// Creates TWO ZIPs per course inside `build/dist/<level>/` (Ticket #168) and
+// regenerates `manifest/manifest.json` with SHA-256 checksums and immutable
+// GitHub-Release download URLs:
+//   pack_<lang>_<level>.zip          TEXT pack (dictionaries + grammar)
+//   pack_<lang>_<level>-audio.zip    AUDIO pack (`audio/<lang>/...`)
 //
 // Requirements: Dart SDK plus `zip` and `sha256sum` (Linux/macOS).
 //
@@ -15,16 +17,19 @@
 //   pack.json
 //   language_dict/<lang>_<category>/...          only this course's level
 //                                                (flat layout, Ticket #125)
-//   audio/<lang>/...                             audio referenced by the level
 //   grammar/grammar_<lang>/...                   grammar of this level
+//   audio/<lang>/...                             audio referenced by the level
+//                                                (own pack)
 //
-// A course is language + CEFR level. A course pack contains every file that
-// belongs to that course: its dictionary files, the audio files referenced by
-// them and its grammar files. Audio files that are NOT referenced by any
-// dictionary file of the language are assigned to the lowest level (A1), so no
-// data is lost. Referenced audio files that are missing on disk are reported
-// (build/missing-audio.txt) but do not block the release - the app treats a
-// missing file as "no audio".
+// A course is language + CEFR level. The TEXT pack (`<lang>_<level>`) carries
+// its dictionary files and grammar; the AUDIO pack (`<lang>_<level>_audio`)
+// carries the audio files referenced by those dictionaries. The app needs the
+// text pack for every role (mother tongue as well: translations + grammar) and
+// the audio pack only for courses it actually plays. Audio files that are NOT
+// referenced by any dictionary file of the language are assigned to the lowest
+// level (A1), so no data is lost. Referenced audio files that are missing on
+// disk are reported (build/missing-audio.txt) but do not block the release -
+// the app treats a missing file as "no audio".
 
 import 'dart:convert';
 import 'dart:io';
@@ -45,10 +50,11 @@ const List<String> levelTokens = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
 
 /// Minimum app version required to install these course packs.
 ///
-/// 1.28.0 is the first app version that reads the flat dictionary layout
-/// (Ticket #125). Older versions would install these packs without any usable
-/// dictionaries, so they must be refused (Ticket #126).
-const String minAppVersion = '1.28.0';
+/// `1.48.0` is the first app version that knows the separate audio pack
+/// (`<lang>_<level>_audio`, Ticket #168) and reads the flat dictionary layout
+/// (Ticket #125). Older versions would drop the audio or install packs without
+/// usable dictionaries, so they are refused (Ticket #126).
+const String minAppVersion = '1.48.0';
 
 /// Base URL for the immutable release assets
 /// (`<level>-v<version>/pack_<lang>_<level>.zip` per GitHub Release).
@@ -148,85 +154,42 @@ Future<void> main() async {
     }
 
     for (final lvl in levels) {
-      final stage = Directory('${buildDir.path}/stage_${lang}_$lvl');
-      await stage.create(recursive: true);
-      final included = <String>{};
+      // Ticket #168: ZWEI Packs je Kurs - Text (Woerterbuecher + Grammatik) und
+      // Audio. Die Muttersprachen-Rolle laedt nur das Text-Pack; ein Kurs-Klick
+      // zieht das Audio-Pack mit.
+      await _buildPack(
+        root: root,
+        buildDir: buildDir,
+        outRoot: outRoot,
+        lang: lang,
+        level: lvl,
+        isAudio: false,
+        dictUnits: dictByLevel[lvl] ?? const <_DictUnit>[],
+        grammarFiles: grammarByLevel[lvl] ?? const <String>[],
+        audioFiles: const <String>[],
+        hashByPath: hashByPath,
+        packs: packs,
+      );
 
-      for (final unit in dictByLevel[lvl] ?? const <_DictUnit>[]) {
-        included.addAll(await _copyDictUnit(root, stage, unit));
-      }
       final audio = refsByLevel[lvl]!
           .where((ref) => !missingRefs.contains(ref))
           .toList()
         ..sort();
-      await _copyFiles(root, stage, audio);
-      included.addAll(audio);
-      final grammar = grammarByLevel[lvl] ?? const <String>[];
-      await _copyFiles(root, stage, grammar);
-      included.addAll(grammar);
-
-      // Regression guard (Ticket #126): the app (>= 1.28.0) reads ONLY the
-      // flat layout `language_dict/<lang>_<category>/...`. A pack containing
-      // `language_dict/<lang>/...` would install "successfully" but stay
-      // empty, so such a pack must never be built.
-      for (final rel in included) {
-        if (rel.startsWith('language_dict/$lang/')) {
-          _fail('${lang}_$lvl: legacy dictionary path in pack: $rel');
-        }
+      if (audio.isNotEmpty) {
+        await _buildPack(
+          root: root,
+          buildDir: buildDir,
+          outRoot: outRoot,
+          lang: lang,
+          level: lvl,
+          isAudio: true,
+          dictUnits: const <_DictUnit>[],
+          grammarFiles: const <String>[],
+          audioFiles: audio,
+          hashByPath: hashByPath,
+          packs: packs,
+        );
       }
-
-      final contents = <String>[
-        if (await Directory('${stage.path}/language_dict').exists())
-          'language_dict',
-        if (await Directory('${stage.path}/$audioRoot').exists()) audioRoot,
-        if (await Directory('${stage.path}/grammar').exists()) 'grammar',
-      ];
-
-      final packJson = <String, dynamic>{
-        'id': '${lang}_$lvl',
-        'lang': lang,
-        'level': lvl,
-        'version': packVersion,
-        'schema_version': schemaVersion,
-        'contents': contents,
-        'license': licenseNote,
-      };
-      await File('${stage.path}/pack.json').writeAsString(
-          const JsonEncoder.withIndent('  ').convert(packJson));
-
-      for (final rel in included) {
-        final sha = await _sha256File('${stage.path}/$rel');
-        final previous = hashByPath[rel];
-        if (previous != null && previous != sha) {
-          _fail('path $rel differs between course packs');
-        }
-        hashByPath[rel] = sha;
-      }
-
-      final outDir = Directory('${outRoot.path}/$lvl');
-      await outDir.create(recursive: true);
-      final zipName = 'pack_${lang}_$lvl.zip';
-      final zipPath = '${outDir.path}/$zipName';
-      await _run(['zip', '-r', '-q', zipPath, '.'],
-          workingDirectory: stage.path);
-      final sha = (await _run(['sha256sum', zipPath])).trim().split(' ').first;
-      final size = await File(zipPath).length();
-
-      packs.add(<String, dynamic>{
-        'id': '${lang}_$lvl',
-        'lang': lang,
-        'level': lvl,
-        'version': packVersion,
-        'url': '$downloadUrlBase/$lvl-v$packVersion/$zipName',
-        'size_bytes': size,
-        'sha256': sha,
-        'min_app_version': minAppVersion,
-        'contents': contents,
-      });
-
-      stdout.writeln('  -> packs_$lang/$zipName '
-          '(${_human(size)}, ${included.length} files, sha256 $sha)');
-      await stage.delete(recursive: true);
     }
   }
 
@@ -475,4 +438,112 @@ String _human(int bytes) {
   }
   if (bytes >= 1024) return '${(bytes / 1024).toStringAsFixed(1)} KB';
   return '$bytes B';
+}
+
+/// Baut EIN Pack eines Kurses (Ticket #168).
+///
+/// [isAudio] = false: Text-Pack `<lang>_<level>` (Woerterbuecher + Grammatik).
+/// [isAudio] = true:  Audio-Pack `<lang>_<level>_audio` (`audio/<lang>/...`).
+///
+/// Beide landen als eigenes ZIP in `build/dist/<level>/` und bekommen ihre
+/// eigene Manifest-Zeile (eigene ID, Groesse, SHA-256, `min_app_version`).
+Future<void> _buildPack({
+  required Directory root,
+  required Directory buildDir,
+  required Directory outRoot,
+  required String lang,
+  required String level,
+  required bool isAudio,
+  required List<_DictUnit> dictUnits,
+  required List<String> grammarFiles,
+  required List<String> audioFiles,
+  required Map<String, String> hashByPath,
+  required List<Map<String, dynamic>> packs,
+}) async {
+  final stage = Directory(
+      '${buildDir.path}/stage_${lang}_$level${isAudio ? '_audio' : ''}');
+  await stage.create(recursive: true);
+  final included = <String>{};
+
+  if (isAudio) {
+    await _copyFiles(root, stage, audioFiles);
+    included.addAll(audioFiles);
+  } else {
+    for (final unit in dictUnits) {
+      included.addAll(await _copyDictUnit(root, stage, unit));
+    }
+    await _copyFiles(root, stage, grammarFiles);
+    included.addAll(grammarFiles);
+
+    // Regression guard (Ticket #126): the app reads ONLY the flat layout
+    // `language_dict/<lang>_<category>/...`. A pack containing
+    // `language_dict/<lang>/...` would install "successfully" but stay empty,
+    // so such a pack must never be built.
+    for (final rel in included) {
+      if (rel.startsWith('language_dict/$lang/')) {
+        _fail('${lang}_$level: legacy dictionary path in pack: $rel');
+      }
+    }
+  }
+
+  final contents = <String>[
+    if (await Directory('${stage.path}/language_dict').exists())
+      'language_dict',
+    if (await Directory('${stage.path}/grammar').exists()) 'grammar',
+    if (await Directory('${stage.path}/$audioRoot').exists()) audioRoot,
+  ];
+  if (isAudio && !contents.contains(audioRoot)) {
+    _fail('${lang}_$level: audio pack without audio/ directory');
+  }
+  if (!isAudio && contents.contains(audioRoot)) {
+    _fail('${lang}_$level: text pack must not contain audio/');
+  }
+
+  final packId = isAudio ? '${lang}_${level}_audio' : '${lang}_$level';
+  final packJson = <String, dynamic>{
+    'id': packId,
+    'lang': lang,
+    'level': level,
+    'version': packVersion,
+    'schema_version': schemaVersion,
+    'contents': contents,
+    'license': licenseNote,
+  };
+  await File('${stage.path}/pack.json').writeAsString(
+      const JsonEncoder.withIndent('  ').convert(packJson));
+
+  for (final rel in included) {
+    final sha = await _sha256File('${stage.path}/$rel');
+    final previous = hashByPath[rel];
+    if (previous != null && previous != sha) {
+      _fail('path $rel differs between course packs');
+    }
+    hashByPath[rel] = sha;
+  }
+
+  final outDir = Directory('${outRoot.path}/$level');
+  await outDir.create(recursive: true);
+  final zipName =
+      isAudio ? 'pack_${lang}_$level-audio.zip' : 'pack_${lang}_$level.zip';
+  final zipPath = '${outDir.path}/$zipName';
+  await _run(['zip', '-r', '-q', zipPath, '.'],
+      workingDirectory: stage.path);
+  final sha = (await _run(['sha256sum', zipPath])).trim().split(' ').first;
+  final size = await File(zipPath).length();
+
+  packs.add(<String, dynamic>{
+    'id': packId,
+    'lang': lang,
+    'level': level,
+    'version': packVersion,
+    'url': '$downloadUrlBase/$level-v$packVersion/$zipName',
+    'size_bytes': size,
+    'sha256': sha,
+    'min_app_version': minAppVersion,
+    'contents': contents,
+  });
+
+  stdout.writeln('  -> packs_$lang/$zipName '
+      '(${_human(size)}, ${included.length} files, sha256 $sha)');
+  await stage.delete(recursive: true);
 }
