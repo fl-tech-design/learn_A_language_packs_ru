@@ -37,7 +37,7 @@ import 'dart:io';
 /// Pack version. Bump for every content change. The matching GitHub Release
 /// tag is `<level>-v<version>` (e.g. `a1-v1.8.0`); all download URLs derive
 /// from it (immutable).
-const String packVersion = '1.10.0';
+const String packVersion = '1.11.0';
 
 /// Format version of `pack.json` and `manifest/v2/manifest.json`.
 const int schemaVersion = 2;

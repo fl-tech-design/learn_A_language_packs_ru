@@ -1,20 +1,32 @@
 {
   "schema_version": 2,
-  "version": "1.10.0",
+  "version": "1.11.0",
   "packs": [
     {
       "id": "ru_a1",
       "lang": "ru",
       "level": "a1",
-      "version": "1.10.0",
-      "url": "https://github.com/fl-tech-design/learn_A_language_packs_ru/releases/download/a1-v1.10.0/pack_ru_a1.zip",
-      "size_bytes": 144725197,
-      "sha256": "c2f5f2c66ed7b5f437c237a842161906412e2c9fac29205c7affc98d7e65644d",
-      "min_app_version": "1.28.0",
+      "version": "1.11.0",
+      "url": "https://github.com/fl-tech-design/learn_A_language_packs_ru/releases/download/a1-v1.11.0/pack_ru_a1.zip",
+      "size_bytes": 239842,
+      "sha256": "c08ee186af8b41c899b7569d53f4157cce82d80bd34b89dcecc872711c3298e9",
+      "min_app_version": "1.48.0",
       "contents": [
         "language_dict",
-        "audio",
         "grammar"
+      ]
+    },
+    {
+      "id": "ru_a1_audio",
+      "lang": "ru",
+      "level": "a1",
+      "version": "1.11.0",
+      "url": "https://github.com/fl-tech-design/learn_A_language_packs_ru/releases/download/a1-v1.11.0/pack_ru_a1-audio.zip",
+      "size_bytes": 144485673,
+      "sha256": "d8ac8e535257e82c779540aed2b65e01621d7cf3378500503da82a485171480b",
+      "min_app_version": "1.48.0",
+      "contents": [
+        "audio"
       ]
     }
   ]
